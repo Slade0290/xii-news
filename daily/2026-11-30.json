@@ -1,0 +1,359 @@
+{
+ "dateLabel": "Lundi 30 novembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Espagne · Législatives",
+   "title": "La droite remporte les législatives espagnoles",
+   "body": "À 99,7 % du dépouillement (ministère de l'Intérieur), le PP de Feijóo obtient 134 sièges et Vox 52. Le PSOE tombe à 116 sièges et Pedro Sánchez a reconnu sa défaite.",
+   "why": "Une majorité PP-Vox ouvrirait la porte du gouvernement à l'extrême droite.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/madrid_spain/24382831-1-eng-GB/Madrid_Spain.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "186",
+    "label": "sièges PP + Vox sur 350 (majorité : 176)"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Iran · Ormuz",
+   "title": "Ormuz : l'Iran annonce trois pétroliers minés",
+   "body": "Selon les Gardiens de la révolution, trois pétroliers ont sauté dimanche sur des mines dans le détroit. L'armée américaine dit avoir détruit un drone marin iranien poseur de mines.",
+   "why": "Une grande partie du pétrole mondial transite par Ormuz : chaque incident pèse sur les prix.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Israël · Gaza",
+   "title": "Israël ouvre Gaza à une force internationale",
+   "body": "Dimanche, le cabinet israélien a approuvé l'entrée « pilote » à Rafah de la force de stabilisation soutenue par Washington. Un premier contingent d'environ 200 soldats ougandais et marocains est prévu.",
+   "why": "C'est la première étape concrète du plan de paix américain pour Gaza.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/06/earth_from_space_eastern_mediterranean/24921267-1-eng-GB/Earth_from_Space_Eastern_Mediterranean.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "20 000",
+    "label": "soldats étrangers prévus à terme dans la force"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · Russie",
+   "title": "Zelensky prêt à geler la ligne de front",
+   "body": "Dans un entretien diffusé dimanche, Volodymyr Zelensky se dit prêt à un cessez-le-feu sur la ligne de front actuelle, sans reconnaître l'annexion des territoires occupés.",
+   "why": "Kyiv fixe ses lignes rouges alors que la médiation américaine piétine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "19 %",
+    "label": "du territoire ukrainien occupé par la Russie"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "SpaceX · Tesla",
+   "title": "SpaceX et Tesla proches d'une fusion géante",
+   "body": "D'après le Wall Street Journal, les deux groupes d'Elon Musk négocient une fusion en actions, qui pourrait être conclue d'ici fin décembre ou peu après.",
+   "why": "Ce serait l'une des plus grosses opérations de l'histoire, centrée sur l'IA et les data centers.",
+   "source": "Investing.com (d'après le WSJ)",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/02/houston_texas/21850737-1-eng-GB/Houston_Texas.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Clariant · Ashland",
+   "title": "Le suisse Clariant s'offre l'américain Ashland",
+   "body": "Clariant rachète Ashland 74 $ par action, en cash. Le fonds CD&R prend 30 % de Clariant, qui cède sa branche adsorbants pour 957 M$.",
+   "why": "Une grosse consolidation de la chimie de spécialité, des cosmétiques à la pharmacie.",
+   "source": "swissinfo.ch (Bloomberg)",
+   "url": "https://www.swissinfo.ch/eng/clariants-$4.7-billion-ashland-deal-brings-cd&r-as-new-investor/92459182",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2016/12/switzerland/16544370-1-eng-GB/Switzerland.jpg",
+    "credit": "Copernicus Sentinel (2016), GeoVille / ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "4,7 Md$",
+    "label": "valeur d'entreprise d'Ashland"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Nvidia · Congrès",
+   "title": "Jensen Huang attendu par des élus méfiants",
+   "body": "Réintégré après l'intervention de Donald Trump, le patron de Nvidia est entendu mardi par trois commissions de la Chambre. Dimanche, le républicain Michael McCaul a jugé cette intervention inappropriée.",
+   "why": "La confiance envers le leader mondial des puces IA est en jeu.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google · Belgique",
+   "title": "Google stoppe son data center IA en Wallonie",
+   "body": "Google a arrêté les travaux de son data center de Farciennes, près de Charleroi. La Région wallonne lui a refusé un permis pour refroidir les serveurs avec l'eau de la Sambre.",
+   "why": "La soif d'eau de l'IA se heurte aux règles locales. Le recours est examiné le 7 janvier.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2026/01/brussels_and_snowy_surroundings/27057201-1-eng-GB/Brussels_and_snowy_surroundings.jpg",
+    "credit": "ESA (Copernicus Sentinel 2026) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "1 Md€",
+    "label": "budget du campus de Farciennes"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Black Friday · Agents",
+   "title": "Les agents IA ont fait leurs courses",
+   "body": "Selon des données Stripe, les achats passés par des agents IA ont presque doublé au Black Friday par rapport au vendredi précédent. Un utilisateur sur trois en essayait un pour la première fois.",
+   "why": "Le commerce délégué à l'IA décolle, même si son volume reste faible.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "+95 %",
+    "label": "achats via agents IA vs le vendredi précédent"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "UBTech · Humanoïde",
+   "title": "UBTech dévoile son robot d'usine Walker S3",
+   "body": "Le chinois UBTech a présenté dimanche le Walker S3, un humanoïde industriel plus léger et plus réactif, conçu pour la logistique et la manutention de précision.",
+   "why": "La Chine accélère la course aux humanoïdes d'usine face à Tesla et Samsung.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Tesla · Optimus",
+   "title": "Tesla vise un machiniste allemand pour Optimus",
+   "body": "Tesla a notifié à l'autorité allemande de la concurrence un projet de rachat d'actifs d'EMAG, fabricant de machines-outils près de Stuttgart, pour produire des pièces de robots humanoïdes.",
+   "why": "Pour produire Optimus en série, Tesla achète du savoir-faire industriel européen.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/11/28/tesla-files-to-buy-german-machine-maker-emags-assets-to-build-optimus-robots/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/05/rhine_river_germany/24050015-1-eng-GB/Rhine_River_Germany.jpg",
+    "credit": "ESA (Copernicus Sentinel 2018-21) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Chine · Shenzhou-23",
+   "title": "Le premier astronaute pakistanais est rentré",
+   "body": "La capsule Shenzhou-23 s'est posée dimanche vers 22h20 (Paris) en Mongolie-Intérieure, avec Zeeshan Ali après environ 5 jours sur Tiangong et Lai Ka-ying, première astronaute de Hong Kong.",
+   "why": "La Chine ouvre sa station spatiale à des astronautes étrangers.",
+   "source": "Reuters",
+   "url": "https://www.yahoo.com/news/articles/chinas-shenzhou-23-spacecraft-carrying-162453460.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151333/iss067e122535.jpg",
+    "credit": "NASA / ISS Crew Earth Observations / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Exoplanètes · Paris",
+   "title": "Paris planche sur le télescope chasseur de vie",
+   "body": "Du 30 novembre au 4 décembre, des experts se réunissent près de Paris autour du Habitable Worlds Observatory, futur télescope phare de la NASA prévu au début des années 2040.",
+   "why": "Il doit être le premier télescope conçu pour chercher la vie sur des planètes comme la Terre.",
+   "source": "Observatoire de Paris",
+   "url": "https://indico.obspm.fr/event/2977",
+   "image": {
+    "url": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020394/HWO_Glamour_1.jpg",
+    "credit": "NASA Goddard / domaine public"
+   },
+   "stat": {
+    "value": "6 à 8 m",
+    "label": "diamètre prévu de son miroir"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "RD Congo · Ebola",
+   "title": "Ebola : plus de 6 000 morts en RDC",
+   "body": "Selon des chiffres officiels publiés samedi, l'épidémie a fait 6 025 morts et 12 254 cas confirmés dans huit provinces. C'est la pire épidémie d'Ebola de l'histoire du pays.",
+   "why": "La souche Bundibugyo n'a ni vaccin ni traitement homologué, et le virus a franchi les frontières.",
+   "source": "Al Jazeera / Reuters",
+   "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2013/07/virunga_mountains/12952043-1-eng-GB/Virunga_Mountains.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "6 025",
+    "label": "morts d'Ebola recensés en RD Congo"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Vieillissement · Régime",
+   "title": "Manger moins freine une protéine du vieillissement",
+   "body": "Chez 42 adultes ayant réduit leurs calories de 11 à 14 % pendant 2 ans, la protéine inflammatoire C3 a baissé, indépendamment de la perte de poids. Le mécanisme a été confirmé chez la souris.",
+   "why": "De futurs médicaments pourraient imiter ces effets, sans régime.",
+   "source": "ScienceDaily / Nature Aging",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Agenda jeux",
+   "title": "Dawn of War IV et Thief arrivent cette semaine",
+   "body": "Après GTA VI, la semaine reste chargée : le retour d'une saga de stratégie, un classique de l'infiltration remastérisé et Monster Hunter Wilds sur Switch 2.",
+   "why": "Une semaine dense de sorties juste avant les fêtes.",
+   "source": "Screen Rant",
+   "url": "https://screenrant.com/december-2026-video-games-releases-schedule-lineup/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   },
+   "list": [
+    [
+     "Jeu. 3",
+     "Warhammer 40,000: Dawn of War IV (PC)"
+    ],
+    [
+     "Jeu. 3",
+     "Thief: The Dark Project Remastered"
+    ],
+    [
+     "Ven. 4",
+     "Monster Hunter Wilds sur Switch 2"
+    ]
+   ]
+  },
+  {
+   "cat": "games",
+   "kicker": "Rockstar · Steam",
+   "title": "Red Dead Redemption 2 bat son record sur Steam",
+   "body": "Faute de GTA VI sur PC, Red Dead Redemption 2 a atteint 105 033 joueurs simultanés sur Steam, son record, aidé par une promotion du Black Friday.",
+   "why": "Les joueurs PC se rabattent sur le western de Rockstar en attendant GTA VI.",
+   "source": "Tech4Gamers",
+   "url": "https://tech4gamers.com/red-dead-redemption-2-new-steam-player-count-record-gta-6/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   },
+   "stat": {
+    "value": "105 033",
+    "label": "joueurs simultanés, record du jeu sur Steam"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "F1 · GP du Qatar",
+   "title": "Antonelli gagne, doublé Mercedes à Lusail",
+   "body": "Déjà champion du monde, Kimi Antonelli s'impose au Qatar devant George Russell, à 31,5 s. Isack Hadjar (Red Bull) finit 8e. Dernière course à Abu Dhabi dimanche.",
+   "why": "Le duel Red Bull-McLaren pour la 3e place des constructeurs se jouera à la finale.",
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/150000/150630/qatar_oli2_2022317_lrg.jpg",
+    "credit": "NASA Earth Observatory / Landsat (USGS) / domaine public"
+   },
+   "stat": {
+    "value": "427 pts",
+    "label": "Antonelli au championnat, 111 de plus que Verstappen"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Biathlon · Kontiolahti",
+   "title": "Perrot écrase le sprint, Braisaz-Bouchet 2e",
+   "body": "Sans faute au tir, Éric Perrot remporte le sprint de dimanche avec 26,8 s d'avance sur Campbell Wright. Chez les femmes, Justine Braisaz-Bouchet termine 2e, à 1,5 s d'Elvira Öberg.",
+   "why": "Avec cinq podiums, les Bleus réussissent leur entrée dans la saison.",
+   "source": "Équipe de France",
+   "url": "https://www.equipe-france.fr/biathlon/coupe-du-monde-2026-2027-perrot-vainqueur-cinq-podiums-francais-a-kontiolahti",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/02/sodankylae_finnish_lapland/26567929-1-eng-GB/Sodankylae_Finnish_Lapland.jpg",
+    "credit": "ESA (Copernicus Sentinel 2024) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "5",
+    "label": "podiums français à Kontiolahti"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ligue 1",
+   "title": "L'OM gagne à Auxerre, Lyon chute",
+   "body": "Marseille s'impose 2-0 à Auxerre et remonte 3e. Lyon perd 1-3 à domicile contre Monaco et Toulouse bat Rennes 3-2.",
+   "why": "Le PSG reste en tête avec 29 points, devant le Paris FC et l'OM.",
+   "source": "Maxifoot",
+   "url": "https://www.maxifoot.fr/football/article-66714.htm",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/10/bouches-du-rhone_france/24502939-1-eng-GB/Bouches-du-Rhone_France.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "0-2",
+    "label": "Auxerre - OM, dimanche"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Mercredi",
+   "title": "Pawlikowski et Gilroy à l'affiche mercredi",
+   "body": "Ce mercredi 2 décembre sortent Fatherland de Pawel Pawlikowski, prix de la mise en scène à Cannes, avec Sandra Hüller, et Behemoth! de Tony Gilroy, avec Pedro Pascal.",
+   "why": "En plus d'Astérix, deux films d'auteur très attendus arrivent en salles.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/agenda/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "19h",
+     "Tirage des 32es de finale de la Coupe de France, à Lens"
+    ],
+    [
+     "Cyber Monday",
+     "Adobe prévoit plus de 15 Md$ d'achats en ligne aux États-Unis"
+    ],
+    [
+     "Las Vegas",
+     "Ouverture d'AWS re:Invent, grand salon cloud et IA d'Amazon"
+    ]
+   ]
+  }
+ ]
+}
