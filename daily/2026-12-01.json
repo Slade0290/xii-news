@@ -1,0 +1,261 @@
+{
+ "dateLabel": "Mardi 1er décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "France · Justice",
+   "title": "Sarkozy : cinq ans de prison confirmés en appel",
+   "body": "La cour d'appel de Paris a confirmé lundi sa condamnation pour association de malfaiteurs dans le dossier du financement libyen de 2007, avec 100 000 € d'amende.",
+   "why": "Son pourvoi en cassation suspend la peine, mais sa privation de droit de vote s'applique tout de suite.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case",
+   "stat": {
+    "value": "5 ans",
+    "label": "de prison, peine confirmée en appel"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Corée du Nord · Chine",
+   "title": "Kim Jong-un à Pékin en visite d'État",
+   "body": "Parti lundi soir de Pyongyang en train, Kim Jong-un est arrivé mardi à Pékin pour trois jours, à l'invitation de Xi Jinping.",
+   "why": "C'est la première visite d'État d'un dirigeant nord-coréen en Chine depuis 1982.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china",
+   "stat": {
+    "value": "44 ans",
+    "label": "depuis la dernière visite d'État nord-coréenne"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Estonie · Russie",
+   "title": "L'Estonie ferme sa frontière avec la Russie",
+   "body": "Tallinn a fermé lundi soir tous ses points de passage routiers et piétons vers la Russie, pour au moins six mois. Seul le fret ferroviaire passe encore.",
+   "why": "L'Estonie accuse Moscou d'un projet d'incendie contre un fabricant de drones ; la Russie dément.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+   "stat": {
+    "value": "760 000",
+    "label": "passages de frontière enregistrés en 2026"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/tallinn_estonia/24383281-1-eng-GB/Tallinn_Estonia.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · OTAN",
+   "title": "Zelensky négocie ses garanties avec l'OTAN",
+   "body": "Volodymyr Zelensky a reçu lundi à Kyiv le commandant suprême de l'OTAN en Europe, avec des responsables de l'UE, pour parler garanties de sécurité.",
+   "why": "Kyiv prépare une nouvelle rencontre avec Donald Trump pour avancer vers la fin de la guerre.",
+   "source": "Reuters (via Arab News)",
+   "url": "https://www.arabnews.com/world/ukraines-zelensky-discusses-security-guarantees-with-top-nato-commander-3014681",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Lindblad · Advance",
+   "title": "Le propriétaire de Condé Nast s'offre Lindblad",
+   "body": "Advance rachète le croisiériste d'expédition Lindblad à 41 $ par action, soit 26 % de prime. Clôture prévue au printemps 2027.",
+   "why": "Le groupe médias familial américain se diversifie dans le voyage haut de gamme.",
+   "source": "Lindblad (communiqué, SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm",
+   "stat": {
+    "value": "3,2 Md$",
+    "label": "valeur d'entreprise de Lindblad"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Earth_from_Space-_Columbia_Glacier,_Alaska_ESA25438805.jpg/1600px-Earth_from_Space-_Columbia_Glacier,_Alaska_ESA25438805.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Accenture · Volkswagen",
+   "title": "Accenture prend 70 % de l'ingénieriste IAV",
+   "body": "Accenture va racheter 70 % d'IAV, bureau d'ingénierie allemand lié à Volkswagen, qui garde 30 % et reste son grand client. Prix non dévoilé.",
+   "why": "Le consultant mise sur l'IA pour relancer un ingénieriste automobile déficitaire.",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/accenture-bets-ai-can-revive-iav-as-it-buys-70-of-the-vw-engineering-firm/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2015/09/berlin_germany/15628971-1-eng-GB/Berlin_Germany.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Anthropic",
+   "title": "Anthropic freine son prochain modèle d'IA",
+   "body": "Anthropic repousse d'au moins six semaines, à janvier, le pré-entraînement de son prochain modèle pour renforcer sécurité et alignement.",
+   "why": "Son patron Dario Amodei réclame des lois pour ralentir la course aux IA les plus puissantes.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "stat": {
+    "value": "6 semaines",
+    "label": "de délai minimum avant l'entraînement"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI",
+   "title": "OpenAI propose des limites évolutives",
+   "body": "Quelques heures après Anthropic, Sam Altman et Greg Brockman ont proposé des seuils de capacités à franchir seulement avec des garde-fous prouvés.",
+   "why": "Contrairement à Anthropic, OpenAI ne prévoit ni contrôle ni rôle pour l'État.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Chine · Export",
+   "title": "Pékin contrôle l'export des robots à pattes",
+   "body": "La Chine exigera dès le 29 décembre une licence pour exporter certains robots à pattes, articulations et logiciels associés. Les humanoïdes bipèdes sont exclus.",
+   "why": "Pékin y voit des usages militaires et fait de son avance en robotique un levier.",
+   "source": "AI Weekly (d'après Nikkei Asia)",
+   "url": "https://aiweekly.co/alerts/china-to-license-exports-of-heavy-legged-robots-from-dec-29",
+   "stat": {
+    "value": "80 kg",
+    "label": "seuil de poids des robots à pattes visés"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel de décembre",
+   "title": "Vénus, Lune et Géminides au programme",
+   "body": "La Lune entre dans son dernier quartier ce 1er décembre. Elle frôlera Vénus le 5, avant le pic des Géminides autour du 14.",
+   "why": "Un mois idéal pour lever les yeux, avec une nouvelle Lune le 9 pour des nuits bien noires.",
+   "source": "Star Walk",
+   "url": "https://starwalk.space/fr/news/night-sky-tonight-december",
+   "list": [
+    [
+     "5 déc.",
+     "Lune près de Vénus"
+    ],
+    [
+     "9 déc.",
+     "Nouvelle Lune"
+    ],
+    [
+     "13-14 déc.",
+     "Pic des Géminides"
+    ]
+   ],
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Évolution humaine",
+   "title": "Notre évolution, moins dirigée que prévu",
+   "body": "En comparant en 3D 87 crânes fossiles du genre Homo, des chercheurs de Tübingen et du Tennessee concluent que le hasard et les contraintes ont plus pesé que la sélection.",
+   "why": "La culture aurait servi de tampon, facilitant la croissance du cerveau.",
+   "source": "ScienceDaily / Nature Communications",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+   "stat": {
+    "value": "87",
+    "label": "fossiles du genre Homo analysés en 3D"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2016/11/virunga_mountains/16484309-1-eng-GB/Virunga_Mountains.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Xbox · Gears of War",
+   "title": "Gears of War : E-Day lance sa saison 2",
+   "body": "La saison 2, « Legacy », démarre ce 1er décembre avec Cole, Baird, la reine Myrrah, le général RAAM, une classe Horde et une nouvelle carte.",
+   "why": "Microsoft relance son jeu de tir phare avant les fêtes.",
+   "source": "Gaming Route (d'après Xbox Wire)",
+   "url": "https://gamingroute.com/gaming-news-today-november-30-2026/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Sorties",
+   "title": "Rayman et Dawn of War IV cette semaine",
+   "body": "Rayman Legends Retold, Warhammer 40,000 : Dawn of War IV, Petit Planet et Thief remasterisé arrivent cette première semaine de décembre.",
+   "why": "Une semaine chargée juste avant les Game Awards du 10 décembre.",
+   "source": "Big-N",
+   "url": "https://big-n.fr/switch-2/72204-sorties-jeux-video-semaine-30-novembre-2026/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Coupe de France",
+   "title": "Le PSG à Milizac, l'OM à Castanet",
+   "body": "Le tirage des 32es, lundi soir à Lens, envoie le PSG et l'OM chez des clubs de N2. Nice-Toulouse est le seul choc entre clubs de Ligue 1.",
+   "why": "Les matchs se joueront les 19 et 20 décembre, l'heure des exploits amateurs.",
+   "source": "beIN Sports",
+   "url": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles/coupe-de-france-des-clubs-de-n2-pour-le-psg-et-l-om-en-32es-de-finale-2026-11-30",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/11/from_ushant_to_brest_in_big/26970721-1-eng-GB/From_Ushant_to_Brest_in_big.png",
+    "credit": "ESA/NASA–T. Pesquet / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Mercredi",
+   "title": "Astérix part en Nubie mercredi",
+   "body": "Astérix - Le Royaume de Nubie sort le 2 décembre, avec aussi Fatherland de Pawel Pawlikowski et Behemoth! de Tony Gilroy.",
+   "why": "Le grand film d'animation français des fêtes lance la saison de Noël en salles.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000233803.html",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/03/lake_nasser_egypt/24001599-1-eng-GB/Lake_Nasser_Egypt.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Washington",
+     "Jensen Huang (Nvidia) entendu par trois commissions de la Chambre"
+    ],
+    [
+     "Pékin",
+     "Entretiens Kim Jong-un – Xi Jinping"
+    ],
+    [
+     "19 h",
+     "Fin du vote du public pour les Game Awards"
+    ]
+   ]
+  }
+ ]
+}
