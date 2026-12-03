@@ -1,0 +1,355 @@
+{
+ "dateLabel": "Jeudi 3 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine · Russie",
+   "title": "Un drone russe touche l'ambassade d'Allemagne",
+   "body": "Mercredi, en pleine heure de pointe, un drone a frappé l'entrée de l'ambassade d'Allemagne à Kiev et endommagé l'Opéra national voisin. Les frappes russes ont fait au moins 10 morts dans la capitale et 19 dans tout le pays.",
+   "why": "Après la résidence de l'ambassadeur britannique la veille, une ambassade européenne est visée : la pression diplomatique sur Moscou monte.",
+   "source": "ABC News Australie (AP, Reuters)",
+   "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
+   "stat": {
+    "value": "19 morts",
+    "label": "bilan des frappes russes en Ukraine mercredi"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Epstein",
+   "title": "Le Congrès vote une 2e loi Epstein",
+   "body": "Après la Chambre mardi (419 voix contre 4), le Sénat a adopté mercredi à l'unanimité l'Epstein Files Transparency Act II. Le texte empêcherait le ministère de la Justice de cacher aux victimes les passages caviardés des dossiers.",
+   "why": "Un vote quasi unanime des deux camps : la loi arrive maintenant sur le bureau de Donald Trump, alors que la Justice s'y oppose.",
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/",
+   "stat": {
+    "value": "419-4",
+    "label": "le vote de la Chambre des représentants"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Soudan · Émirats",
+   "title": "Les Émirats claquent la porte de la médiation",
+   "body": "Abu Dhabi s'est retiré mercredi « avec effet immédiat » du Quad (États-Unis, Arabie saoudite, Égypte, Émirats), qui tente de mettre fin à la guerre entre l'armée soudanaise et les paramilitaires des FSR.",
+   "why": "La principale médiation pour le Soudan, l'une des pires crises humanitaires du monde, perd un de ses quatre piliers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+   "stat": {
+    "value": "14 millions",
+    "label": "de déplacés environ depuis le début de la guerre"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/03/lake_nasser_egypt/24001599-1-eng-GB/Lake_Nasser_Egypt.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Israël · Coalition",
+   "title": "Bennett refuse un gouvernement minoritaire",
+   "body": "Au lendemain de son accord avec Gadi Eisenkot, Naftali Bennett a exclu un gouvernement minoritaire qui dépendrait du soutien de partis arabes. L'alliance d'Eisenkot compte 48 sièges sur 120, il en faut 61.",
+   "why": "Eisenkot a jusqu'à dimanche pour former un gouvernement : sans majorité, la sortie de l'ère Netanyahu reste incertaine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+   "stat": {
+    "value": "48/120",
+    "label": "sièges pour la coalition d'Eisenkot, il en faut 61"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/84000/84209/iss040e74022_lrg.jpg",
+    "credit": "NASA Earth Observatory (ISS040-E-74022) / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Cisjordanie",
+   "title": "Israël rase six avant-postes de colons",
+   "body": "L'armée israélienne dit avoir démoli six avant-postes près de Ramallah, arrêté 13 colons et saisi 6 véhicules, après l'incendie de deux églises et d'un monastère par des colons.",
+   "why": "Une opération rare contre la violence des colons, sous forte pression internationale.",
+   "source": "Reuters (via Cyprus Mail)",
+   "url": "https://cyprus-mail.com/2026/12/02/israel-demolishes-six-settler-outposts-in-rare-crackdown-on-violence",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/06/earth_from_space_eastern_mediterranean/24921267-1-eng-GB/Earth_from_Space_Eastern_Mediterranean.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Safran · Theon",
+   "title": "Safran s'offre la vision nocturne de Theon",
+   "body": "Safran rachète 70,1 % du spécialiste gréco-chypriote des lunettes de vision nocturne, à 47 € par action, puis lancera une offre sur le reste. Theon est valorisé 3,65 Md€, avec une prime de 62 %.",
+   "why": "Un rachat géant pour le motoriste français, en pleine course au réarmement européen. Finalisation attendue au 2e semestre 2027.",
+   "source": "Safran (communiqué)",
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-12-3-safran-to-acquire-701-stake-in-theon-with-intention-to-acquire-full-ownership",
+   "stat": {
+    "value": "3,65 Md€",
+    "label": "la valeur des titres de Theon dans l'offre"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Salesforce · Bourse",
+   "title": "Salesforce chute malgré un trimestre record",
+   "body": "Le chiffre d'affaires trimestriel a grimpé de 13 % à 11,63 Md$, mais la prévision pour le trimestre suivant reste sous les attentes. L'action a perdu environ 11 % après la clôture mercredi soir à Wall Street.",
+   "why": "Les investisseurs doutent que l'IA relance la croissance des éditeurs de logiciels : le titre recule d'environ 28 % depuis janvier.",
+   "source": "Reuters (via The Star)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/salesforce-shares-slide-on-weaker-than-expected-revenue-forecast",
+   "stat": {
+    "value": "-11 %",
+    "label": "l'action Salesforce après Bourse"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Société Générale",
+   "title": "La Société Générale rachète 1,25 Md€ d'actions",
+   "body": "Le conseil d'administration a validé mercredi un rachat d'actions exceptionnel de 1,25 Md€, avec le feu vert de la BCE. Les titres rachetés seront annulés, à partir du 4 décembre au plus tôt.",
+   "why": "La banque redistribue son excédent de capital à ses actionnaires, signe de son redressement.",
+   "source": "Société Générale (communiqué)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/fr/soci%C3%A9t%C3%A9-g%C3%A9n%C3%A9rale-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros.html"
+  },
+  {
+   "cat": "ia",
+   "kicker": "Europe · Élysée",
+   "title": "Huit géants européens s'allient sur l'IA",
+   "body": "Au sommet organisé mercredi à l'Élysée, Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens se sont engagés sur des projets communs : calcul européen avec Mistral et ASML, centres de conception de puces.",
+   "why": "L'Europe veut réduire sa dépendance aux puces et aux modèles américains ; l'Élysée évoque jusqu'à 150 Md€ de PIB en plus par an d'ici 2030-2035.",
+   "source": "Maddyness (AFP)",
+   "url": "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/",
+   "stat": {
+    "value": "8",
+    "label": "industriels européens engagés, dont Mistral AI et ASML"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/9000/9098/europe_AMO_2008243_lrg.jpg",
+    "credit": "NASA / Jeff Schmaltz, MODIS / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Discovery Loop",
+   "title": "Jeff Dean lève 1,2 Md$ dès l'amorçage",
+   "body": "L'ex-scientifique en chef de Google a levé 1,2 Md$ pour Discovery Loop, sa start-up de 43 personnes, auprès de Radical Ventures, Khosla Ventures et Alphabet. Elle mise sur des agents qui améliorent eux-mêmes les modèles d'IA.",
+   "why": "L'un des plus gros tours d'amorçage de l'histoire, sur le pari d'une IA qui s'améliore toute seule.",
+   "source": "Reuters (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html",
+   "stat": {
+    "value": "1,2 Md$",
+    "label": "levés en amorçage par Discovery Loop"
+   },
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "AI Act · UE",
+   "title": "Les chatbots doivent signer leurs contenus",
+   "body": "Depuis le 2 décembre, les IA génératives déjà sur le marché européen doivent marquer leurs textes, images, sons et vidéos d'un filigrane lisible par machine. Le délai de grâce de l'AI Act a expiré.",
+   "why": "Première obligation concrète de l'AI Act pour ChatGPT, Gemini ou Le Chat : l'amende peut atteindre 3 % du chiffre d'affaires mondial.",
+   "source": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/02/ai-act-a-partir-de-demain-chatgpt-gemini-et-claude-vont-devoir-signer-tout-ce-quils-produisent/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/brussels_belgium/24382245-1-eng-GB/Brussels_Belgium.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Enchanted Tools",
+   "title": "Le robot français Mirokaï en liquidation",
+   "body": "Faute d'avoir bouclé une nouvelle levée de fonds, la start-up parisienne fondée par Jérôme Monceaux, cofondateur d'Aldebaran, est placée en liquidation judiciaire. Les offres de reprise sont attendues jusqu'au 11 décembre.",
+   "why": "Un coup dur pour la robotique de service française, quand les humanoïdes chinois et américains lèvent des centaines de millions.",
+   "source": "Maddyness",
+   "url": "https://www.maddyness.com/2026/12/03/robotique-la-startup-enchanted-tools-placee-en-liquidation-judiciaire/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Waymo · Robotaxis",
+   "title": "Les ados montent seuls dans les Waymo",
+   "body": "Waymo ouvre ses robotaxis aux 13-17 ans dans six villes de plus, dont Dallas, Houston et Miami, soit huit au total. Le compte de l'adolescent doit être relié à celui d'un parent.",
+   "why": "Confier des mineurs à une voiture sans chauffeur marque un nouveau palier de confiance pour la conduite autonome.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities"
+  },
+  {
+   "cat": "space",
+   "kicker": "NASA · Europa Clipper",
+   "title": "Europa Clipper frôle la Terre ce soir",
+   "body": "La sonde de la NASA passe au plus près de la Terre ce jeudi à 21 h 14 (heure de Paris), à un peu plus de 3 000 km d'altitude. Cette assistance gravitationnelle la lance vers Jupiter, où elle arrivera en avril 2030.",
+   "why": "Dernier coup de pouce avant d'explorer Europe, une lune dont l'océan caché pourrait être habitable.",
+   "source": "NASA JPL",
+   "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+   "stat": {
+    "value": "21 h 14",
+    "label": "heure du survol de la Terre, ce jeudi (Paris)"
+   },
+   "image": {
+    "url": "https://science.nasa.gov/wp-content/uploads/2024/09/pia26068-europa-clipper-artists-concept.jpg",
+    "credit": "NASA/JPL-Caltech / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel de décembre",
+   "title": "Les rendez-vous du ciel",
+   "body": "Après les Géminides, décembre offre encore de beaux spectacles visibles depuis la France.",
+   "why": "De quoi lever les yeux pendant les longues nuits d'hiver.",
+   "source": "Sky at Night Magazine",
+   "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026",
+   "list": [
+    [
+     "Avant l'aube",
+     "Mars et Jupiter côte à côte près de Régulus, au sud-est"
+    ],
+    [
+     "21 déc., 21 h 50",
+     "Solstice d'hiver, la nuit la plus longue"
+    ],
+    [
+     "24 déc., 2 h 28",
+     "Pleine Lune de Noël"
+    ]
+   ],
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Climat · Copernicus",
+   "title": "Novembre franchit pour la 1re fois +2 °C",
+   "body": "Selon les données préliminaires de Copernicus, novembre 2026 a été 2,05 °C plus chaud que l'ère préindustrielle (1850-1900). Aucun mois n'avait jamais atteint ce seuil, dopé par un El Niño très puissant.",
+   "why": "Un seuil symbolique de l'Accord de Paris, même si celui-ci vise une moyenne sur le long terme, pas un mois isolé.",
+   "source": "The Copenhagen Post (AFP)",
+   "url": "https://cphpost.dk/2026-12-02/global/november-becomes-first-month-more-than-2-degrees-above-preindustrial-average/",
+   "stat": {
+    "value": "+2,05 °C",
+    "label": "novembre 2026 par rapport à 1850-1900"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss074e0573516/iss074e0573516~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Xbox · Arkane Lyon",
+   "title": "Arkane Lyon serait sauvé par une vente",
+   "body": "Selon The Verge, Xbox est proche de vendre le studio lyonnais de Dishonored, menacé de fermeture depuis juin, à un acheteur non nommé. Rien ne sera signé avant la fin de la consultation des salariés, plus tard en décembre.",
+   "why": "Un grand studio français et son jeu Marvel « Blade » pourraient échapper à la fermeture.",
+   "source": "Video Games Chronicle",
+   "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Rockstar · GTA VI",
+   "title": "Chez Rockstar, le syndicat recalé",
+   "body": "Selon Bloomberg, plus de 75 % des quelque 1 600 salariés de Rockstar appelés à voter ont rejeté en novembre la reconnaissance du syndicat IWGB, citant notamment la crainte de perdre leurs bonus GTA VI.",
+   "why": "L'envers social du plus gros lancement de l'histoire du jeu vidéo.",
+   "source": "Kotaku (Bloomberg)",
+   "url": "https://kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
+   "stat": {
+    "value": "75 %",
+    "label": "de « non » au syndicat, sur environ 1 600 votants"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/09/miami_melange/23476891-2-eng-GB/Miami_melange.jpg",
+    "credit": "ESA/NASA–T. Pesquet/W. Harold / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Natation · Pékin",
+   "title": "Grousset et Gastaldello visent l'or ce midi",
+   "body": "Aux Mondiaux en petit bassin à Pékin, Maxime Grousset s'est qualifié pour la finale du 100 m nage libre avec le 2e temps des demies (45\"30). Béryl Gastaldello y sera aussi, 6e temps (51\"54).",
+   "why": "Après le titre mondial de Léon Marchand mardi, les Bleus visent de nouvelles médailles ce jeudi vers midi.",
+   "source": "equipe-france.fr",
+   "url": "https://www.equipe-france.fr/natation/championnats-du-monde-en-petit-bassin-2026-maxime-grousset-et-beryl-gastaldello-en-finale-du-100-m-nage-libre",
+   "stat": {
+    "value": "45\"30",
+    "label": "Grousset, 2e temps des demi-finales du 100 m"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Liga · Real Madrid",
+   "title": "Camavinga lance la démonstration du Real",
+   "body": "Le Real Madrid a écrasé la Real Sociedad 4-0 mercredi à San Sebastián. Eduardo Camavinga a ouvert le score à la 51e minute, Mbappé n'a pas marqué.",
+   "why": "Avec 36 points, Madrid reste à trois longueurs du Barça, vainqueur de l'Atlético 2-1.",
+   "source": "Infobae (agence)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/02/cronica-del-real-sociedad-real-madrid-0-4/",
+   "stat": {
+    "value": "0-4",
+    "label": "Real Sociedad - Real Madrid"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Spotify Wrapped",
+   "title": "Jul, roi du streaming pour la 6e année",
+   "body": "Jul reste l'artiste le plus écouté sur Spotify en France, devant Ninho, Werenoi, GIMS et PLK, avec un top 10 100 % francophone. « melodrama » de Disiz et Theodora est le titre de l'année.",
+   "why": "Le classement musical que tout le monde partage, et la preuve de la domination du rap français.",
+   "source": "The Media Leader FR",
+   "url": "https://fr.themedialeader.com/jul-en-tete-du-spotify-wrapped-pour-la-sixieme-annee-consecutive/",
+   "stat": {
+    "value": "6e",
+    "label": "année d'affilée en tête pour Jul"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/stockholm_sweden/24383236-1-eng-GB/Stockholm_Sweden.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Vers 10 h",
+     "Emmanuel Macron s'exprime au sommet Adopt AI au Grand Palais, à Paris"
+    ],
+    [
+     "Vers midi",
+     "Finales du 100 m nage libre avec Grousset et Gastaldello aux Mondiaux de Pékin"
+    ],
+    [
+     "Washington",
+     "Jensen Huang (Nvidia) entendu en public par la commission bancaire du Sénat"
+    ]
+   ]
+  }
+ ]
+}
