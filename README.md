@@ -8,8 +8,9 @@ Le monde en 12 infos, chaque matin sur Instagram : [@xii.news](https://www.insta
 2. Ce dépôt déclenche le robot **Publier XII News** (`.github/workflows/publish.yml`), qui :
    - fabrique les visuels (`scripts/render.py`) : un carrousel de 13 images (sommaire + 12 infos sourcées) et 12 stories ;
    - les met en ligne sur la branche `media` (Instagram a besoin d'images accessibles publiquement) ;
-   - publie le carrousel avec la légende et les sources, puis les 12 stories (`scripts/publish.py`), via l'API officielle d'Instagram.
-3. L'avancement est noté dans `published/`. Une édition n'est jamais publiée deux fois.
+   - publie le carrousel avec la légende, puis les liens des sources en commentaire (`scripts/publish.py`), via l'API officielle d'Instagram.
+3. Un second passage du même robot, vers 9 h 37 (heure de Paris en hiver), publie les 12 stories si le post du jour est bien parti. Les séparer ménage le quota d'appels de Meta.
+4. L'avancement est noté dans `published/` (`post_done`, puis `done` une fois les stories parties ; `last_error` en cas d'échec). Une édition n'est jamais publiée deux fois.
 
 Un second robot, **Renouveler le jeton Instagram**, prolonge le jeton d'accès chaque lundi.
 
@@ -25,7 +26,7 @@ Dans **Settings → Secrets and variables → Actions** :
 
 ## Lancer à la main
 
-Onglet **Actions → Publier XII News → Run workflow** : choisis la date, coche « Essai à blanc » pour tout vérifier sans publier, ou « Republier » pour forcer.
+Onglet **Actions → Publier XII News → Run workflow** : choisis la date et quoi publier (tout, le post seul ou les stories seules), coche « Essai à blanc » pour tout vérifier sans publier, ou « Republier » pour forcer.
 
 ## Tester les visuels en local
 
