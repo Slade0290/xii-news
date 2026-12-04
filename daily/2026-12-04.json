@@ -1,0 +1,296 @@
+{
+ "dateLabel": "Vendredi 4 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Venezuela",
+   "title": "Edmundo González rentre enfin à Caracas",
+   "body": "Exilé en Espagne depuis septembre 2024, l'ex-candidat de l'opposition, 77 ans, a atterri à Caracas, accueilli par María Corina Machado et des partisans.",
+   "why": "Washington et de nombreux pays l'avaient reconnu vainqueur de la présidentielle de 2024, contestée par Maduro.",
+   "source": "RTÉ (avec Reuters)",
+   "url": "https://www.rte.ie/news/world/2026/1204/1601662-gonzalez-venezuela-return/",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss015e07771/iss015e07771~large.jpg",
+    "credit": "NASA (ISS015-E-7771, Venezuela) / domaine public"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "OTAN · Ukraine",
+   "title": "Rubio doute de la Russie devant l'OTAN",
+   "body": "Selon le Wall Street Journal, le secrétaire d'État américain a confié aux alliés, à Bruxelles, que Moscou n'est pas sérieux dans les pourparlers de paix.",
+   "why": "Un ton qui tranche avec celui des émissaires Witkoff et Kushner, plus optimistes.",
+   "source": "Kyiv Independent (d'après le WSJ)",
+   "url": "https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/brussels_belgium/24382245-1-eng-GB/Brussels_Belgium.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Arabie saoudite · Yémen",
+   "title": "Un missile houthi abattu au-dessus de Riyad",
+   "body": "La coalition menée par Riyad dit avoir détruit vendredi un missile de croisière houthi. La veille, des débris d'un autre engin avaient blessé quatre personnes dans la capitale.",
+   "why": "Les tirs sur Riyad s'enchaînent et la coalition promet une riposte ferme.",
+   "source": "Kuwait Times (KUNA)",
+   "url": "https://kuwaittimes.com/article/54937/world/coalition-intercepts-another-houthi-cruise-missile-over-riyadh/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_riyadh_saudi_arabia/26376673-1-eng-GB/Earth_from_Space_Riyadh_Saudi_Arabia.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2024) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Russie · Sanctions",
+   "title": "Paris mobilise contre la flotte fantôme",
+   "body": "La France et le Royaume-Uni coprésident ce vendredi à Paris une conférence ministérielle contre la flotte fantôme russe et le contournement des sanctions.",
+   "why": "Ces pétroliers financent l'effort de guerre russe et menacent la sécurité maritime.",
+   "source": "Ministère des Affaires étrangères",
+   "url": "https://at.diplomatie.gouv.fr/fr/conference-ministerielle-consacree-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement-des",
+   "stat": {
+    "value": "≈ 670",
+    "label": "navires déjà sanctionnés par l'UE"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/tallinn_estonia/24383281-1-eng-GB/Tallinn_Estonia.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Character.AI",
+   "title": "Character.AI vendu aux enchères",
+   "body": "En faillite depuis octobre, la start-up de chatbots cède sa marque et son activité à Smirks and Pangs Acquisition. Une filiale de Disney obtient une licence de propriété intellectuelle pour 20 M$.",
+   "why": "La société était valorisée plus d'un milliard de dollars ; la vente doit encore être validée par le tribunal.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+   "stat": {
+    "value": "32 M$",
+    "label": "prix de cession, contre plus de 1 Md$ de valorisation passée"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Boeing · Archer",
+   "title": "Boeing devient 1er actionnaire d'Archer",
+   "body": "Archer a bouclé le rachat en actions de Wisk, Insitu et SkyGrid. Boeing reçoit 155,3 millions d'actions, valant environ 545 M$ au 1er décembre.",
+   "why": "C'est 44 % de moins qu'à l'annonce du deal en août : un pari coûteux sur les taxis volants.",
+   "source": "Leeham News",
+   "url": "https://leehamnews.com/2026/12/03/boeing-becomes-archers-top-shareholder-after-closing-wisk-deal/",
+   "stat": {
+    "value": "−44 %",
+    "label": "valeur des titres reçus par Boeing depuis août"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Mistral AI",
+   "title": "Mistral simule les crash-tests par IA",
+   "body": "Le français dévoile Crashtral, son premier modèle d'IA physique, entraîné sur plus de 40 000 simulations de chocs. Stellantis le teste déjà.",
+   "why": "Les crash-tests virtuels pèsent environ 30 % du temps de développement d'une voiture.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "stat": {
+    "value": "40 000",
+    "label": "simulations de crash utilisées pour l'entraîner"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Cybersécurité · IA",
+   "title": "Huit géants pressent de changer le chiffrement",
+   "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle soutiennent l'appel de Washington à migrer vite vers la cryptographie post-quantique.",
+   "why": "Les autorités craignent que l'IA ne finisse par affaiblir les chiffrements actuels.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/anthropic-publishes-eight-company-call-for-post-quantum-migration/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Chine · Défense",
+   "title": "La Chine dévoile un robot humanoïde militaire",
+   "body": "La télévision militaire chinoise a montré un humanoïde grandeur nature qui rampe et pose une charge de démolition factice. Il fera ses débuts publics au salon aéronautique de Zhuhai.",
+   "why": "Une première : Pékin assume l'usage militaire des humanoïdes.",
+   "source": "TimesLIVE (Reuters)",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-03-china-unveils-humanoid-military-robot/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "LG · CES 2027",
+   "title": "LG fera marcher son robot CLOiD",
+   "body": "LG présentera une version bipède de son humanoïde CLOiD au CES de Las Vegas, le 5 janvier. Aucun détail technique ni prix pour l'instant.",
+   "why": "Les géants de l'électroménager entrent dans la course aux humanoïdes domestiques.",
+   "source": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/47000/47687/ISS026-E-006255_lrg.jpg",
+    "credit": "NASA (ISS026-E-6255, Las Vegas) / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel · Géminides",
+   "title": "Les Géminides arrivent dans dix jours",
+   "body": "La plus belle pluie d'étoiles filantes de l'année culmine dans la nuit du 13 au 14 décembre. Le croissant de Lune se couchera tôt : ciel bien noir.",
+   "why": "Un rendez-vous facile à observer depuis la France, sans matériel.",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "stat": {
+    "value": "13-14 déc.",
+    "label": "nuit du pic des Géminides"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/geminids_main.jpg",
+    "credit": "NASA/MSFC/Danielle Moser / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel de décembre",
+   "title": "Les rendez-vous du ciel",
+   "body": "Les dates à noter pour lever les yeux ces prochains jours.",
+   "why": "Une Lune discrète offre de belles nuits d'observation.",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "list": [
+    [
+     "Ce week-end",
+     "Galaxie d'Andromède bien placée en soirée"
+    ],
+    [
+     "8-9 déc.",
+     "Nouvelle Lune, ciel sombre"
+    ],
+    [
+     "13-14 déc.",
+     "Pic des Géminides"
+    ]
+   ],
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Énergie solaire",
+   "title": "Un matériau qui défie le solaire",
+   "body": "Des chercheurs d'Oxford montrent dans Nature que le sulfure de bismuth réduit d'environ 75 % les pertes de charges à température ambiante.",
+   "why": "De quoi imaginer des cellules solaires plus efficaces et moins chères.",
+   "source": "ScienceDaily (Univ. d'Oxford)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+   "stat": {
+    "value": "−75 %",
+    "label": "de pertes de charges électriques"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/KSC-07pd1625/KSC-07pd1625~large.jpg",
+    "credit": "NASA / Kim Shiflett / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Astronomie",
+   "title": "Un système triple qui « ne devrait pas exister »",
+   "body": "Des astronomes de Montréal ont repéré, à 28 années-lumière, deux naines blanches et une naine rouge réunies dans un même système.",
+   "why": "Sa configuration bouscule les modèles d'évolution des étoiles.",
+   "source": "ScienceDaily (Univ. de Montréal)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJQWS2TX2REXHGQ32X7EJ7V1.jpg/jcr:content/renditions/2000x2000.jpg",
+    "credit": "NASA, ESA, STScI, W. Blair (JHU) / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "The Witcher 4",
+   "title": "The Witcher 4 attendu aux Game Awards",
+   "body": "Geoff Keighley a teasé une surprise pour les fans de The Witcher, et CD Projekt a répondu avec un GIF de Ciri. La cérémonie a lieu le 10 décembre.",
+   "why": "Le jeu, prévu pour 2028, pourrait enfin se remontrer.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_blooming_california/24853620-1-eng-GB/Earth_from_Space_Blooming_California.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Sorties de la semaine",
+   "title": "Monster Hunter Wilds débarque sur Switch 2",
+   "body": "Le hit de Capcom sort ce vendredi sur Switch 2, comme Petit Planet (PC, mobile). Jeudi : Dawn of War IV, Rayman Legends Retold et Thief Remastered.",
+   "why": "Une semaine chargée avant le rush de Noël.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/10/kyoto_and_osaka/17836143-2-eng-GB/Kyoto_and_Osaka.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Biathlon",
+   "title": "Les Bleus attaquent Hochfilzen",
+   "body": "Après cinq podiums à Kontiolahti, dont la victoire d'Éric Perrot au sprint, la Coupe du monde reprend en Autriche : sprints ce vendredi à 11 h 25 (femmes) et 14 h 15 (hommes).",
+   "why": "La France veut confirmer sa domination en début de saison.",
+   "source": "Équipe de France",
+   "url": "https://www.equipe-france.fr/biathlon/coupe-du-monde-2026-2027-perrot-vainqueur-cinq-podiums-francais-a-kontiolahti",
+   "stat": {
+    "value": "5",
+    "label": "podiums français la semaine dernière à Kontiolahti"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2015/07/southern_bavaria/15524903-1-eng-GB/Southern_Bavaria.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Sorties",
+   "title": "Astérix part en Nubie",
+   "body": "Le film d'animation « Astérix – Le Royaume de Nubie » est en salles depuis mercredi, aux côtés de « Behemoth! » de Tony Gilroy avec Pedro Pascal.",
+   "why": "Les grosses sorties familiales s'installent avant les fêtes.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/guides/67450-cinema-releases-on-december-2-2026-asterix-pedro-pascal-and-the-return-of-spider-man",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/03/lake_nasser_egypt/24001599-1-eng-GB/Lake_Nasser_Egypt.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Paris",
+     "Conférence ministérielle contre la flotte fantôme russe"
+    ],
+    [
+     "11 h 25 et 14 h 15",
+     "Sprints de biathlon à Hochfilzen (femmes puis hommes)"
+    ],
+    [
+     "Jeux vidéo",
+     "Monster Hunter Wilds sort sur Switch 2"
+    ]
+   ]
+  }
+ ]
+}
