@@ -1,0 +1,300 @@
+{
+ "dateLabel": "Samedi 5 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine",
+   "title": "Missiles balistiques sur Kyiv, morts et blessés",
+   "body": "Des missiles balistiques ont frappé Kyiv vendredi soir : au moins 2 morts et 11 blessés selon l'administration militaire. La veille, une frappe sur un centre commercial avait fait au moins 4 morts.",
+   "why": "Les attaques sur la capitale se poursuivent à la veille de possibles pourparlers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "2 morts",
+    "label": "au moins, frappe de missiles sur Kyiv"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Iran · Ormuz",
+   "title": "Un F-16 américain s'écrase près d'Ormuz",
+   "body": "Un F-16 américain s'est écrasé vendredi près du détroit d'Ormuz en pleine mission. Le pilote a été secouru ; Donald Trump dit ignorer si l'appareil a été touché ou s'il a eu une panne.",
+   "why": "Les avions américains font respecter le blocus naval des navires iraniens.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Gaza",
+   "title": "500 soldats attendus à Gaza sous 60 jours",
+   "body": "Le général américain Jasper Jeffers annonce le déploiement de 500 soldats de la force internationale de stabilisation d'ici 60 jours, venant notamment du Kosovo, du Maroc et d'Albanie.",
+   "why": "Premier déploiement d'une force étrangère dans l'enclave, au mandat encore flou.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/06/earth_from_space_eastern_mediterranean/24921267-1-eng-GB/Earth_from_Space_Eastern_Mediterranean.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "500",
+    "label": "soldats à déployer sous 60 jours"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "OTAN · Ukraine",
+   "title": "Rubio ouvert à intercepter des missiles russes",
+   "body": "À l'OTAN, Marco Rubio juge non controversée l'idée polonaise d'abattre des missiles russes au-dessus de l'Ukraine, en coordination avec Kyiv. Mark Rutte note l'absence de consensus entre les 32 alliés.",
+   "why": "Le plan polonais pourrait changer la défense aérienne à la frontière.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/brussels_belgium/24382245-1-eng-GB/Brussels_Belgium.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Liban",
+   "title": "Grenade contre des soldats libanais à Beyrouth",
+   "body": "Trois soldats libanais ont été blessés vendredi par une grenade et des tirs près d'une manifestation du Hezbollah, vers l'aéroport de Beyrouth, contre le renvoi d'une affaire devant la Cour de justice.",
+   "why": "Les tensions montent entre le Hezbollah et l'État libanais.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2011/03/middle_eastern_terrain/9737505-3-eng-GB/Middle_Eastern_terrain.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Marchés",
+   "title": "Nasdaq -2,4 %, le bitcoin sous 50 000 $",
+   "body": "Wall Street a reculé vendredi : Nasdaq -2,37 %, S&P 500 -1,47 %. Nvidia a perdu environ 7,8 % et le bitcoin est passé sous 50 000 dollars, une première en deux ans.",
+   "why": "Le recul de l'IA et un emploi américain à -6 000 postes en novembre inquiètent les investisseurs.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "-2,37 %",
+    "label": "Nasdaq Composite vendredi"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Paramount · Warner",
+   "title": "Jusqu'à 8 000 licenciements chez Skydance",
+   "body": "Selon le Los Angeles Times, Skydance préparerait jusqu'à 8 000 suppressions de postes après sa fusion avec Warner Bros. Discovery, soit environ la moitié des effectifs aux États-Unis et au Canada.",
+   "why": "La plupart des départs seraient attendus début 2027.",
+   "source": "Awful Announcing (d'après le LA Times)",
+   "url": "https://awfulannouncing.com/paramount-skydance/preparing-for-massive-layoffs.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   },
+   "stat": {
+    "value": "8 000",
+    "label": "postes menacés, selon le LA Times"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI",
+   "title": "OpenAI : un procès pour droits d'auteur relancé",
+   "body": "La cour d'appel fédérale du 2e circuit a relancé la plainte de Raw Story et d'AlterNet, qui accusent OpenAI d'avoir copié leurs articles en effaçant les noms des auteurs. Aucune infraction n'est encore établie.",
+   "why": "L'affaire retourne devant un tribunal de première instance.",
+   "source": "Business Upturn",
+   "url": "https://businessupturn.com/usa/business/openai-loses-appeals-court-victory-copyright-lawsuit-by-news-publishers-is-revived",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Washington · Chine",
+   "title": "Le Congrès vise les puces IA vendues à la Chine",
+   "body": "Selon N Globe, trois mesures sur les puces IA seraient rattachées à la loi de défense : blocage de puces type Blackwell, suivi de localisation et alignement des alliés. Jensen Huang a admis des détournements vers la Chine.",
+   "why": "Le texte de la loi de défense doit être dévoilé la semaine prochaine.",
+   "source": "N Globe",
+   "url": "https://nglobenews.com/en/article/us-congress-ndaa-chip-export-controls-china-2026-12-04",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "3",
+    "label": "mesures sur les puces IA dans la loi de défense"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google",
+   "title": "MedGemma 2, l'IA médicale ouverte de Google",
+   "body": "Google lance MedGemma 2, modèle ouvert pour la santé bâti sur Gemma 4, avec une version 26B et une version E4B pour téléphones et ordinateurs. Le premier MedGemma a dépassé 10 millions de téléchargements.",
+   "why": "Les développeurs peuvent créer des outils médicaux hors ligne.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   },
+   "stat": {
+    "value": "10 M+",
+    "label": "téléchargements du premier MedGemma"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Défense",
+   "title": "L'US Air Force teste le robot Digit",
+   "body": "L'armée de l'air américaine teste l'humanoïde Digit d'Agility pour inspecter des avions à Robins Air Force Base (Géorgie), via Asylon Robotics, dans un contrat de 18 mois.",
+   "why": "L'objectif : ramener des inspections de jours ou semaines à quelques heures.",
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   },
+   "stat": {
+    "value": "18 mois",
+    "label": "de test pour l'humanoïde Digit"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX",
+   "title": "Falcon 9 lance les satellites radar Chorus",
+   "body": "Un Falcon 9 a décollé vendredi à 13 h 55 (Paris) de Cap Canaveral avec deux satellites radar MDA Chorus et trois satellites partagés, déployés sur environ deux heures.",
+   "why": "Le système canadien doit entrer en service commercial en 2027.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force, Tech. Sgt. Jim Araos / domaine public"
+   },
+   "stat": {
+    "value": "5",
+    "label": "satellites lancés, dont 2 radars MDA"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel",
+   "title": "Géminides : pic dans la nuit du 13 au 14",
+   "body": "Les Géminides sont actives du 4 au 20 décembre, avec un pic dans la nuit du 13 au 14. Jusqu'à 150 météores par heure sous un ciel parfait, selon l'American Meteor Society.",
+   "why": "Le fin croissant de Lune gêne peu l'observation.",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/geminids_main.jpg",
+    "credit": "NASA/MSFC/Danielle Moser / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Santé",
+   "title": "La glucosamine liée à un risque accru de démence",
+   "body": "Chez des patients au déclin cognitif léger, la prise de glucosamine va de pair avec un risque de démence supérieur de 25 % (Nature Metabolism, UF Health). Étude observationnelle.",
+   "why": "Les auteurs jugent ces résultats préliminaires : pas de preuve de causalité.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "+25 %",
+    "label": "risque de démence, étude observationnelle"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Astronomie",
+   "title": "Un système triple inédit à 28 années-lumière",
+   "body": "Des astronomes décrivent Welopō'ai : une naine rouge, une naine blanche proche et une seconde naine blanche plus lointaine. Aucun système comparable n'est connu à moins de 100 années-lumière.",
+   "why": "Étude publiée dans Astronomy & Astrophysics.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJQWS2TX2REXHGQ32X7EJ7V1.jpg/jcr:content/renditions/2000x2000.jpg",
+    "credit": "NASA, ESA, STScI, W. Blair (JHU) / domaine public"
+   },
+   "stat": {
+    "value": "28 al",
+    "label": "distance du système triple"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Marvel",
+   "title": "Marvel's Iron Man dévoile son premier trailer",
+   "body": "Electronic Arts a présenté jeudi 3 décembre le premier trailer officiel de Marvel's Iron Man, développé par le studio Motive.",
+   "why": "Les Game Awards ont lieu le 10 décembre.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/marvels-iron-man-trailer-reveal-728183",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Biathlon",
+   "title": "Michelon et Perrot sur le podium à Hochfilzen",
+   "body": "Vendredi, Océane Michelon a pris la 3e place du sprint dames, gagné par Lisa Vittozzi. Chez les hommes, Éric Perrot est 3e derrière Einar Hedegart et Philipp Nawrath.",
+   "why": "Les poursuites se courent ce samedi.",
+   "source": "Biathlon Live",
+   "url": "https://biathlonlive.com/coupe-du-monde/hochfilzen-les-resultats-complets-et-le-programme-2026/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2006/03/white_scandinavia_as_seen_by_envisat/10187859-2-eng-GB/White_Scandinavia_as_seen_by_Envisat.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma",
+   "title": "Jeunet et Wildwood en salles mercredi",
+   "body": "Mercredi 9 décembre sortent Changer l'eau des fleurs de Jean-Pierre Jeunet (avec Leïla Bekhti et Matthias Schoenaerts), Wildwood et Le Chat chapeauté.",
+   "why": "Une semaine avant Avengers: Doomsday et Dune : Troisième partie.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/agenda/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "body": "",
+   "why": "",
+   "list": [
+    [
+     "12 h 15",
+     "Poursuite dames de biathlon à Hochfilzen"
+    ],
+    [
+     "14 h 30",
+     "Poursuite hommes de biathlon à Hochfilzen"
+    ],
+    [
+     "Dimanche",
+     "Échéance de Gadi Eisenkot pour former un gouvernement"
+    ]
+   ]
+  }
+ ]
+}
