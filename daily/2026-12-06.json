@@ -1,0 +1,260 @@
+{
+ "dateLabel": "Dimanche 6 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Armée",
+   "title": "Première exécution militaire américaine depuis 1961",
+   "body": "Nidal Hasan, auteur de la fusillade de Fort Hood en 2009 (13 morts, 32 blessés), a été exécuté samedi 5 décembre au Texas. Il avait été condamné en 2013.",
+   "why": "Euronews souligne que c'est la première exécution menée par l'armée américaine depuis 1961, après l'aval de Donald Trump à la peine en octobre.",
+   "stat": {
+    "value": "1961",
+    "label": "dernière exécution militaire américaine avant celle-ci"
+   },
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/02/houston_texas/21850737-1-eng-GB/Houston_Texas.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Justice",
+   "title": "John Bolton condamné à six mois de prison",
+   "body": "L'ancien conseiller à la sécurité nationale a été condamné vendredi par un tribunal fédéral du Maryland, dans l'affaire de documents classifiés.",
+   "why": "Euronews rappelle que le ministère de la Justice a aussi engagé des poursuites contre d'autres critiques du président, dont Letitia James et James Comey.",
+   "stat": {
+    "value": "6 mois",
+    "label": "de prison pour l'ancien conseiller de Trump"
+   },
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · UE",
+   "title": "L'UE évoque des crimes de guerre en Ukraine",
+   "body": "L'Union européenne estime que les récentes attaques russes pourraient constituer des crimes de guerre. La Russie intensifie ses frappes aériennes à l'approche de l'hiver, sur le réseau énergétique, les ponts et d'autres infrastructures.",
+   "why": "Ces cibles touchent directement les civils à l'entrée de l'hiver.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Qatar · Iran",
+   "title": "Doha : le Qatar poursuit sa médiation États-Unis–Iran",
+   "body": "À l'ouverture du Forum de Doha, le Premier ministre qatari a promis de continuer à médier entre Washington et Téhéran, malgré les difficultés pour conclure un accord. Le chef de l'ONU a réclamé la liberté de navigation dans le détroit d'Ormuz.",
+   "why": "Le détroit d'Ormuz reste au cœur des tensions et aucun accord n'est annoncé.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/150000/150630/qatar_oli2_2022317_lrg.jpg",
+    "credit": "NASA Earth Observatory / Landsat (USGS) / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Maison-Blanche",
+   "title": "Trump nomme Mike Waltz porte-parole",
+   "body": "Donald Trump a nommé Mike Waltz, présenté comme ambassadeur des États-Unis auprès de l'ONU, nouveau porte-parole de la Maison-Blanche.",
+   "why": "Euronews relie cette nomination à l'arrivée d'un Congrès à majorité démocrate, qui prépare des enquêtes sur l'administration.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/President%27s_Park_(The_White_House_WHHO8571.jpg/1600px-President%27s_Park_(The_White_House_WHHO8571.jpg",
+    "credit": "National Park Service / domaine public"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Nvidia · Congrès",
+   "title": "Huang : 138 « je ne me souviens pas »",
+   "body": "Selon la commission des affaires étrangères de la Chambre, le patron de Nvidia a répondu 138 fois « je ne me souviens pas » et 122 fois « je ne sais pas » lors de son audition à huis clos, notamment sur la société Megaspeed.",
+   "why": "Nvidia a aussi reporté un dépôt réglementaire pour avoir plus de temps d'enquête ; Jensen Huang a été entendu jeudi par la commission bancaire du Sénat.",
+   "stat": {
+    "value": "138",
+    "label": "« je ne me souviens pas » lors de l'audition"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "IA · Cybersécurité",
+   "title": "OpenAI et Anthropic alertent sur la cryptographie",
+   "body": "Dans une déclaration commune, OpenAI et Anthropic disent avoir trouvé des faiblesses dans une partie de la cryptographie en testant des modèles non publiés, et les avoir signalées au gouvernement américain.",
+   "why": "Elles avancent leur passage à la cryptographie post-quantique à la première moitié de 2027, tout en jugeant la menace non immédiate.",
+   "stat": {
+    "value": "S1 2027",
+    "label": "échéance de leur migration post-quantique"
+   },
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI · Revenus",
+   "title": "OpenAI plafonne à 50 Md$ de revenu annualisé",
+   "body": "Selon le Wall Street Journal, repris par TechCrunch, le revenu annualisé d'OpenAI atteint environ 50 milliards de dollars fin novembre, presque autant qu'il y a deux mois.",
+   "why": "La croissance est sous les attentes du trimestre ; la publicité, elle, atteindrait 3 Md$ annualisés selon la directrice financière.",
+   "stat": {
+    "value": "50 Md$",
+    "label": "de revenu annualisé fin novembre, selon le WSJ"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "LG · Humanoïde",
+   "title": "LG dévoilera un CLOiD bipède au CES 2027",
+   "body": "LG présentera une version bipède de son robot humanoïde CLOiD au CES 2027 de Las Vegas, lors d'une conférence le 5 janvier à 8 h (heure du Pacifique).",
+   "why": "LG n'a encore communiqué ni caractéristiques techniques, ni prix, ni date de disponibilité.",
+   "stat": {
+    "value": "5 janv.",
+    "label": "conférence LG au CES 2027"
+   },
+   "source": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · NRO",
+   "title": "Falcon 9 lance NROL-132 depuis la Californie",
+   "body": "Un Falcon 9 a décollé samedi 5 décembre de Vandenberg avec des satellites de reconnaissance pour le NRO, à 21 h UTC (22 h à Paris). Le premier étage, à son 21e vol, a atterri sur un navire.",
+   "why": "C'est la 16e mission de la constellation « proliferated » du NRO ; le nombre de satellites n'est pas communiqué.",
+   "stat": {
+    "value": "21e",
+    "label": "vol de ce booster Falcon 9"
+   },
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force, Tech. Sgt. Jim Araos / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Arctique · Nature",
+   "title": "Arctique : les microbes du sol restent stables",
+   "body": "Sept ans de suivi dans le marais de Stordalen, en Suède, montrent que les microbes du sol ont peu changé malgré le réchauffement, selon une étude publiée dans Nature.",
+   "why": "Le risque de méthane viendrait surtout de la transformation des paysages : les fens ont doublé de superficie en 50 ans.",
+   "stat": {
+    "value": "13 290",
+    "label": "génomes microbiens reconstruits (1 806 espèces)"
+   },
+   "source": "EurekAlert (UNH)",
+   "url": "https://www.eurekalert.org/news-releases/1154305",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2006/03/white_scandinavia_as_seen_by_envisat/10187859-2-eng-GB/White_Scandinavia_as_seen_by_Envisat.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Game Awards · 11 déc.",
+   "title": "Game Awards : six jeux visent le GOTY",
+   "body": "La 12e cérémonie des Game Awards aura lieu le 11 décembre. GTA 6, Resident Evil Requiem, 007 First Light, Control Resonant, Phantom Blade Zero et Zelda: Ocarina of Time sont nommés au jeu de l'année.",
+   "why": "Les résultats du vote du public seront annoncés le 11 décembre.",
+   "stat": {
+    "value": "6",
+    "label": "jeux nommés pour le jeu de l'année"
+   },
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/game-awards-2026-liste-nommes-726771",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ligue 1",
+   "title": "Ligue 1 : Lens s'incline 0-1 contre Le Havre",
+   "body": "Samedi, Lens perd 0-1 contre Le Havre. Monaco bat Angers 2-1, Lorient s'impose 2-0 contre Strasbourg, Lille et Auxerre font match nul 1-1.",
+   "why": "Cinq rencontres de Ligue 1 se sont jouées samedi, selon Foot Mercato.",
+   "stat": {
+    "value": "0-1",
+    "label": "Lens – Le Havre"
+   },
+   "source": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/6072183947016012208-lens-vs-le-havre",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/9000/9098/europe_AMO_2008243_lrg.jpg",
+    "credit": "NASA / Jeff Schmaltz, MODIS / domaine public"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Sorties",
+   "title": "Jeunet, Laika et Dr Seuss en salles mercredi",
+   "body": "Mercredi 9 décembre : « Changer l'eau des fleurs » de Jean-Pierre Jeunet avec Leïla Bekhti, « Wildwood » du studio Laika et « Le Chat chapeauté », adapté de Dr. Seuss.",
+   "why": "Dune : troisième partie et Avengers : Doomsday suivent le 16 décembre, selon Pathé.",
+   "list": [
+    [
+     "Drame",
+     "Changer l'eau des fleurs"
+    ],
+    [
+     "Animation",
+     "Wildwood"
+    ],
+    [
+     "Animation",
+     "Le Chat chapeauté"
+    ]
+   ],
+   "source": "Pathé",
+   "url": "https://www.pathe.fr/actualites/les-films-de-decembre-2026-a-voir-au-cinema",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "10 h · Liban",
+     "Rassemblement à Nabatiyé el-Faouqa contre les destructions de maisons"
+    ],
+    [
+     "Doha",
+     "Suite du Forum de Doha, ouvert samedi"
+    ],
+    [
+     "Cinéma",
+     "Sortie du documentaire « Le Pape en France »"
+    ]
+   ]
+  }
+ ]
+}
