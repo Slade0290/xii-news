@@ -1,0 +1,336 @@
+{
+ "dateLabel": "Mardi 8 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Tesla · SpaceX",
+   "title": "Tesla et SpaceX renoncent à fusionner",
+   "body": "Tesla indique dans un dépôt réglementaire que les discussions avec SpaceX sont terminées, faute d'accord sur les conditions, dont la valorisation. Son comité spécial est dissous.",
+   "why": "TechCrunch note que l'action Tesla devait ouvrir en baisse d'environ 9 % après l'annonce.",
+   "stat": {
+    "value": "−9 %",
+    "label": "baisse attendue de l'action Tesla à l'ouverture"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/02/houston_texas/21850737-1-eng-GB/Houston_Texas.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "France · Jeunesse",
+   "title": "Colère des étudiants : mesures du gouvernement",
+   "body": "Face à la colère des lycéens et étudiants, mobilisés depuis deux mois, le gouvernement devait présenter des annonces lundi 7 décembre. Selon un document consulté par Les Échos, 60 000 places supplémentaires dans le supérieur sont envisagées d'ici 2029.",
+   "why": "Les organisations de jeunesse réclament 250 000 places et la suppression de Parcoursup.",
+   "stat": {
+    "value": "60 000",
+    "label": "places supplémentaires envisagées dans le supérieur (2027-2029)"
+   },
+   "source": "Paris Match Belgique (AFP)",
+   "url": "https://www.parismatch.be/actualites/monde/2026/12/07/colere-des-lyceens-et-etudiants-en-france-le-gouvernement-devoile-de-nouvelles-mesures-UWVZNJZ7PZAXFPYF3LZPPFXXGY/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Israël · Politique",
+   "title": "Eisenkot dit pouvoir former un gouvernement",
+   "body": "L'opposant Gadi Eisenkot a indiqué au président Herzog disposer d'assez de soutiens pour former un gouvernement minoritaire et remplacer Benyamin Netanyahou. Il doit le présenter à la Knesset dans les prochains jours.",
+   "why": "Le Likud critique un possible appui des partis arabes (19 sièges), dont l'abstention suffirait à ce gouvernement.",
+   "stat": {
+    "value": "19",
+    "label": "sièges des partis arabes, dont l'abstention peut suffire"
+   },
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/06/earth_from_space_eastern_mediterranean/24921267-1-eng-GB/Earth_from_Space_Eastern_Mediterranean.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Iran · Ormuz",
+   "title": "F-16 près d'Ormuz : « ciblage erroné »",
+   "body": "Le Centcom estime que le F-16 américain tombé près du détroit d'Ormuz a probablement été touché par erreur par un autre appareil américain. Le pilote, éjecté, a été secouru. L'Iran affirmait aussi un tir d'un autre F-16.",
+   "why": "Le Pentagone n'emploie plus le terme « tir ami » mais « ciblage erroné » ; une enquête est en cours.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/11/the_gulf/18905683-2-eng-GB/The_Gulf.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Malaisie · MH370",
+   "title": "Les recherches du vol MH370 reprennent",
+   "body": "La Malaisie confirme la reprise des recherches du Boeing 777 disparu en 2014 avec 239 personnes à bord. Le navire Armada 86-05 opère dans une zone de l'océan Indien sud.",
+   "why": "Les recherches doivent être menées de façon intermittente sur 60 jours cumulés ; la dernière campagne, en mars 2025, était restée sans résultat.",
+   "stat": {
+    "value": "239",
+    "label": "personnes à bord du vol disparu le 8 mars 2014"
+   },
+   "source": "Paris Match Belgique (Belga)",
+   "url": "https://www.parismatch.be/actualites/monde/2026/12/07/malaisie-les-recherches-pour-retrouver-lavion-du-vol-mh370-disparu-il-y-a-plus-de-douze-ans-ont-repris-DVZCIHCZRBAZ3KYGO6AQW7EOCE/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/07/gulf_of_martaban_myanmar/23385922-1-eng-GB/Gulf_of_Martaban_Myanmar.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "NYT · Letterboxd",
+   "title": "Le New York Times rachète Letterboxd",
+   "body": "Le quotidien acquiert le réseau social de cinéma pour 330 M$ en numéraire. Letterboxd reste gratuit, avec des abonnements optionnels ; clôture attendue au premier trimestre 2027.",
+   "why": "Plus de 35 millions de membres : le NYT étend ses produits au-delà de l'information.",
+   "stat": {
+    "value": "330 M$",
+    "label": "prix du rachat de Letterboxd"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Accenture · Direction",
+   "title": "Accenture licencie son patron des Amériques",
+   "body": "John Walsh est licencié pour faute après une enquête indépendante sur une relation personnelle non déclarée avec une salariée. Manish Sharma lui succède immédiatement.",
+   "why": "Les Amériques sont le premier marché du groupe, avec 74,2 Md$ de revenus sur l'exercice 2026.",
+   "stat": {
+    "value": "74,2 Md$",
+    "label": "revenus des Amériques sur l'exercice 2026"
+   },
+   "source": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/it-direction/accenture-licencie-son-patron-des-ameriques-pour-une-relation-non-declaree",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/12/dublin_ireland/24642724-2-eng-GB/Dublin_Ireland.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "DoorDash · Cyberattaque",
+   "title": "DoorDash : 273 millions de clients touchés",
+   "body": "Selon Have I Been Pwned, plus de 273 millions de clients sont concernés par une fuite : noms, e-mails, téléphones et adresses. DoorDash dit que les pirates ont utilisé des outils d'IA.",
+   "why": "L'entreprise ne précise ni la faille ni le nombre de personnes notifiées.",
+   "stat": {
+    "value": "273 M",
+    "label": "clients concernés par la fuite"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI · Superintelligence",
+   "title": "Altman veut des limites communes aux labos d'IA",
+   "body": "Sur le podcast de a16z, Sam Altman estime l'humanité « à la veille de la singularité » et plaide pour des limites partagées entre grands laboratoires, sans suspendre la recherche.",
+   "why": "Il s'inquiète de l'auto-amélioration des modèles ; aucun accord contraignant n'est annoncé.",
+   "source": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Apple · Agents IA",
+   "title": "Apple étudie un App Store pour agents IA",
+   "body": "Selon Bloomberg, Apple réfléchit à une boutique dédiée aux agents IA, installables avec les apps iPhone et capables d'agir à la place de l'utilisateur.",
+   "why": "Les commissions pourraient rapporter plus de 20 Md$ par an ; ce ne sont que des réflexions internes, sans calendrier.",
+   "stat": {
+    "value": "20 Md$",
+    "label": "commissions annuelles possibles selon Bloomberg"
+   },
+   "source": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/apple-reflechit-a-un-app-store-pour-les-agents-ia-afin-de-preserver-son-modele-economique",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Cohere · Open source",
+   "title": "Cohere lance Transcribe 2 et une version nano",
+   "body": "Le modèle de transcription ouvert de Cohere passe à 2 milliards de paramètres, avec horodatage au mot et détection de langue. La version Nano (450 M) tourne sur appareils grand public.",
+   "why": "Cohere affirme que Transcribe 2 est premier des modèles ouverts du classement OpenASR de Hugging Face.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "cat": "robot",
+   "kicker": "Humanoïdes · Livraisons",
+   "title": "AGIBOT en tête des humanoïdes livrés",
+   "body": "Au 3e trimestre 2026, AGIBOT domine les livraisons de robots humanoïdes (28,8 %), devant Unitree (26,1 %) et UBTECH (19,8 %), selon Counterpoint.",
+   "why": "Plus de 16 000 unités livrées sur le trimestre ; Counterpoint ne définit pas précisément « humanoïde ».",
+   "stat": {
+    "value": "28,8 %",
+    "label": "part d'AGIBOT dans les livraisons du T3 2026"
+   },
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/counterpoint-q3-2026-humanoid-shipments-agibot-ubtech",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Proception · Pro-1",
+   "title": "Proception livre son Pro-1 à 65 000 $",
+   "body": "La start-up a commencé à expédier son robot Pro-1, vendu 65 000 $ avec deux mains ProHand. Elle vise un prix sous 20 000 $ sans donner d'échéance.",
+   "why": "Aucun nombre de livraisons n'est publié ; les nouvelles commandes ont un délai d'environ un mois.",
+   "stat": {
+    "value": "65 000 $",
+    "label": "prix du robot Pro-1"
+   },
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/proception-pro-1-robot-shipping-price-interview"
+  },
+  {
+   "cat": "space",
+   "kicker": "NASA · Roman",
+   "title": "Roman dévoile ses premières images",
+   "body": "La NASA a présenté le 7 décembre sept premières images du télescope spatial Nancy Grace Roman, dont la nébuleuse Carina et le centre de la Voie lactée (300 millions d'étoiles).",
+   "why": "Son instrument infrarouge de 300 mégapixels est conçu pour de très vastes champs du ciel.",
+   "stat": {
+    "value": "1,3 Md",
+    "label": "de pixels pour l'image de la nébuleuse Carina"
+   },
+   "source": "Space.com",
+   "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJQWS2TX2REXHGQ32X7EJ7V1.jpg/jcr:content/renditions/2000x2000.jpg",
+    "credit": "NASA, ESA, STScI, W. Blair (JHU) / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Chine · Tianwen-2",
+   "title": "Tianwen-2 a prélevé un échantillon d'astéroïde",
+   "body": "La sonde chinoise a collecté des échantillons sur l'astéroïde Kamo'oalewa le samedi 5 décembre, selon Space.com. La Chine devient le troisième pays à y parvenir.",
+   "why": "La sonde doit rester sur place jusqu'en avril 2027 avant de renvoyer la capsule vers la Terre.",
+   "stat": {
+    "value": "3e",
+    "label": "pays à prélever un échantillon d'astéroïde"
+   },
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Cancer · Enfants",
+   "title": "Un vaccin ARNm contre le neuroblastome",
+   "body": "Des chercheurs du RCSI (Irlande) rapportent chez la souris un vaccin à ARNm qui retarde l'apparition des tumeurs de 10 à 11 jours et réduit leur taille de 70 %.",
+   "why": "Stade préclinique : pas encore testé chez l'humain. Le neuroblastome représente environ 15 % des décès par cancer pédiatrique.",
+   "stat": {
+    "value": "−70 %",
+    "label": "taille des tumeurs chez la souris"
+   },
+   "source": "ScienceDaily (RCSI)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Path of Exile 2",
+   "title": "Path of Exile 2 : 1.0 le 11 décembre",
+   "body": "Le jeu de rôle d'action quitte l'accès anticipé le 11 décembre, en free-to-play avec microtransactions. Deux nouvelles classes, Shadow et Duelist, et deux actes supplémentaires sont prévus.",
+   "why": "Les actes 5 et 6 ajoutent 24 zones et 18 boss uniques, plus une nouvelle fin de jeu.",
+   "stat": {
+    "value": "11 déc.",
+    "label": "sortie de la version 1.0"
+   },
+   "source": "Epic Games Store",
+   "url": "https://store.epicgames.com/news/path-of-exile-2-1-0-release-date-free-to-play-december-11",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Layton · Switch",
+   "title": "Layton : Nouveau Monde à vapeur, le 10 décembre",
+   "body": "Selon l'agenda de Gameblog, Professeur Layton et le Nouveau Monde à vapeur sort le 10 décembre sur PC, PS5, Switch 2 et Switch.",
+   "why": "Le jeu arrive enfin sur les deux Switch, PS5 et PC.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/10/kyoto_and_osaka/17836143-2-eng-GB/Kyoto_and_Osaka.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "PSG · Ligue des champions",
+   "title": "Aston Villa – PSG ce soir, 21 h",
+   "body": "Le PSG, 2e de la phase de ligue avec 13 points, joue à Villa Park (Aston Villa, 9 points). Fabián Ruiz est absent.",
+   "why": "Selon Sortiraparis, une victoire porterait le PSG à 16 points et lui garantirait au moins une place dans les 24 premiers.",
+   "stat": {
+    "value": "21 h",
+    "label": "coup d'envoi, heure de Paris (Canal+)"
+   },
+   "source": "Sortiraparis",
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/283221-champions-league-aston-villa-vs-paris-saint-germain-which-channel-is-it-on-and-what-time-does-it-start",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/9000/9098/europe_AMO_2008243_lrg.jpg",
+    "credit": "NASA / Jeff Schmaltz, MODIS / domaine public"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Mercredi 9",
+   "title": "Au cinéma mercredi : Jeunet, Honoré et Wildwood",
+   "body": "Sortent le 9 décembre « Changer l'eau des fleurs » de Jean-Pierre Jeunet, « Mariage au goût d'orange » de Christophe Honoré, et les animations « Wildwood » et « Le Chat chapeauté ».",
+   "why": "Au programme aussi : « Hot Spot » avec Noomi Rapace et « Everybody Digs Bill Evans ».",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/agenda/sem-2026-12-09/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "21 h",
+     "Aston Villa – PSG, Ligue des champions (Canal+)"
+    ],
+    [
+     "Ce soir",
+     "Géminides actives, pic dans la nuit du 13 au 14 décembre"
+    ],
+    [
+     "Israël",
+     "Eisenkot doit présenter son gouvernement à la Knesset dans les prochains jours"
+    ]
+   ]
+  }
+ ]
+}
