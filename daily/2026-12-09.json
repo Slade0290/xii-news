@@ -1,0 +1,349 @@
+{
+ "dateLabel": "Mercredi 9 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Allemagne · AfD",
+   "title": "L'AfD prend la tête de la Saxe-Anhalt",
+   "body": "Ulrich Siegmund (AfD) a été élu ministre-président mardi, avec 44 voix au second tour, puis investi dans la foulée.",
+   "why": "Euronews le présente comme le premier chef de gouvernement régional d'extrême droite en Allemagne depuis 1945.",
+   "stat": {
+    "value": "44 voix",
+    "label": "obtenues par Siegmund au second tour"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/video/2026/12/08/ulrich-siegmund-afd-elu-et-investi-ministre-president-de-saxe-anhalt",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2015/09/berlin_germany/15628971-1-eng-GB/Berlin_Germany.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "France · Budget",
+   "title": "Lecornu dégaine le 49.3 sur la Sécu",
+   "body": "Le Premier ministre engage la responsabilité du gouvernement sur la première partie du budget de la Sécurité sociale 2027. Deux motions de censure ont aussitôt été déposées.",
+   "why": "Renverser le gouvernement exige 288 voix et tout dépend du RN, qui ne devrait pas voter la censure sous conditions.",
+   "stat": {
+    "value": "288",
+    "label": "voix nécessaires pour faire tomber le gouvernement"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/france-sebastien-lecornu-engage-la-responsabilite-du-gouvernement-sur-le-budget-de-la-secu",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · Russie",
+   "title": "Frappe russe près de Vinnytsia : 3 morts",
+   "body": "Une frappe russe a tué au moins trois personnes et en a blessé 13 sur un site civil en périphérie de Vinnytsia. Le Premier ministre ukrainien dit que 11 régions ont été visées cette nuit, surtout l'énergie.",
+   "why": "Les attaques contre les infrastructures énergétiques continuent en plein hiver.",
+   "stat": {
+    "value": "11",
+    "label": "régions ukrainiennes visées en une nuit"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/frappe-russe-au-moins-trois-morts-et-13-blesses-dans-le-centre-de-lukraine",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Serbie · PPE",
+   "title": "Le PPE suspend le parti de Vučić",
+   "body": "L'assemblée du PPE a suspendu à l'unanimité le SNS serbe, pour ses liens avec Moscou et Pékin et la répression des médias et des manifestations. Réexamen dans un an.",
+   "why": "Le SNS pourrait être réintégré s'il remplit sept conditions.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/parlement-europeen-le-ppe-exclut-le-sns-de-lex-president-serbe-aleksandar-vucic",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss034e061717/iss034e061717~large.jpg",
+    "credit": "NASA (ISS034-E-61717) / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis · Budget",
+   "title": "Trump menace de couper l'aide étrangère",
+   "body": "En cas de shutdown, Trump dit vouloir retirer des troupes de plusieurs régions et stopper toute aide étrangère, Ukraine comprise. L'échéance budgétaire est fixée au 11 décembre.",
+   "why": "Les démocrates veulent peser sur l'administration à propos de la guerre en Iran.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/donald-trump-menace-de-reduire-encore-laide-a-kyiv-en-cas-de-shutdown",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "UE · Cloud",
+   "title": "Bruxelles encadre les clouds d'Amazon et Microsoft",
+   "body": "La Commission désigne AWS et Microsoft Azure comme contrôleurs d'accès au titre du DMA. Ils ont six mois pour se conformer ; AWS annonce faire appel.",
+   "why": "Les amendes peuvent atteindre 10 % du chiffre d'affaires mondial.",
+   "stat": {
+    "value": "6 mois",
+    "label": "délai pour se conformer au DMA"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/ue-soumet-les-clouds-damazon-et-microsoft-aux-regles-du-dma",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/brussels_belgium/24382245-1-eng-GB/Brussels_Belgium.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Nvidia · Justice",
+   "title": "Puces Nvidia détournées : 3 hommes inculpés",
+   "body": "Des procureurs new-yorkais accusent trois hommes d'avoir acheté environ 2,5 Md$ de serveurs, dont des GPU B200 et H200, pour les revendre à Megaspeed en violation des contrôles à l'export.",
+   "why": "L'acte d'accusation ne vise personne chez Nvidia ni chez Megaspeed.",
+   "stat": {
+    "value": "2,5 Md$",
+    "label": "de serveurs concernés selon l'accusation"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "SpaceXAI · Presse",
+   "title": "Le New York Times attaque SpaceXAI",
+   "body": "Le journal a déposé plainte lundi soir, estimant que Grok a été entraîné sur ses articles protégés. SpaceXAI n'avait pas encore réagi.",
+   "why": "Le Times a déjà des procédures contre OpenAI, Microsoft et Perplexity.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1600px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Steve Jurvetson / CC BY 2.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Microsoft · Régulation",
+   "title": "Microsoft réclame des lois sur les agents IA",
+   "body": "Son président Brad Smith publie un plan en cinq points et avertit que des agents IA échappent au contrôle humain. Satya Nadella plaide pour des limites légales aux capacités les plus dangereuses.",
+   "why": "Le plan prévoit des évaluations publiques des modèles de pointe et l'obligation pour les clouds de connaître leurs clients.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google · Images",
+   "title": "Nano Banana 3 édite l'image par calques",
+   "body": "Google lance son nouveau modèle d'image : édition par objet, calques, fonds transparents et export SVG. Il arrive dans Gemini, Search et l'API.",
+   "why": "Toutes les images portent un filigrane SynthID.",
+   "stat": {
+    "value": "50 Md",
+    "label": "d'images générées avec les modèles Nano Banana"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI · Anthropic",
+   "title": "Quand faut-il freiner l'IA ? Ils ne s'accordent pas",
+   "body": "OpenAI et Anthropic publient des chiffres sur la vitesse de progression de leurs modèles, mais divergent sur l'unité de mesure et sur le moment de freiner.",
+   "why": "Dario Amodei n'envisage une pause mondiale que si la Chine s'y joint, ce qu'il juge très improbable.",
+   "source": "Euronews (AFP)",
+   "url": "https://fr.euronews.com/2026/12/08/openai-et-anthropic-debattent-des-metriques-pour-decider-dun-ralentissement-de-lia",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "AMD · Robotique",
+   "title": "AMD rachète Robotec.ai, simulation de robots",
+   "body": "AMD acquiert la société varsovienne Robotec.ai, spécialisée en simulation, sans révéler le prix. Elle servira à comparer l'exécution du code robotique sur ses processeurs.",
+   "why": "Le rachat suit celui de World Labs, finalisé il y a trois semaines.",
+   "stat": {
+    "value": "8,2 Md$",
+    "label": "valeur de World Labs à son annonce, rachetée par AMD"
+   },
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ESA · Astronautes",
+   "title": "L'ESA veut lancer ses astronautes depuis l'Europe",
+   "body": "Avant la réunion ministérielle de Rome le 15 décembre, l'agence demande aux 23 États membres de réaffecter 260 M€ pour une capacité de vol habité européen d'ici 2036.",
+   "why": "Ariane 6 servirait de référence aux premières études ; le choix final du lanceur n'est pas attendu avant 2031.",
+   "stat": {
+    "value": "260 M€",
+    "label": "à réaffecter par les États membres"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/esa-veut-lancer-ses-astronautes-depuis-leurope-et-affirmer-son-autonomie-lunaire-et-martie",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Eutelsat",
+   "title": "Falcon 9 lance 32 satellites OneWeb",
+   "body": "Lundi depuis Vandenberg, un Falcon 9 a déployé 32 satellites, premier lot du renouvellement de la constellation d'Eutelsat. Le booster a atterri pour sa 9e mission.",
+   "why": "C'est le 21e lot OneWeb lancé.",
+   "stat": {
+    "value": "32",
+    "label": "satellites déployés en trois vagues"
+   },
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force, Tech. Sgt. Jim Araos / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Climat · Antarctique",
+   "title": "Le trou d'ozone s'est refermé",
+   "body": "Copernicus confirme la fermeture du trou d'ozone antarctique le 5 décembre. À son pic en septembre, il couvrait environ 27,4 millions de km², le 3e plus vaste depuis 1979.",
+   "why": "99 % des substances contrôlées par le protocole de Montréal sont éliminées ; la Commission vise un retour aux niveaux de 1980 en 2066 sur l'Antarctique.",
+   "stat": {
+    "value": "27,4 M km²",
+    "label": "surface maximale en septembre, 3e plus grande"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/antarctique-le-trou-dozone-se-referme-avec-laffaiblissement-du-vortex-polaire",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Earth_from_Space-_Columbia_Glacier,_Alaska_ESA25438805.jpg/1600px-Earth_from_Space-_Columbia_Glacier,_Alaska_ESA25438805.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Santé · Lancet",
+   "title": "Le mal de dos touche 635 millions de personnes",
+   "body": "Un rapport de Lancet Rheumatology estime à 635 millions les personnes concernées par la lombalgie, avec 843 millions attendues en 2050. Les femmes sont plus touchées que les hommes.",
+   "why": "L'Europe centrale affiche la prévalence la plus élevée, notamment la Hongrie et la Tchéquie.",
+   "stat": {
+    "value": "843 M",
+    "label": "cas attendus en 2050"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/rapport-mondial-la-lombalgie-en-forte-hausse-touche-surtout-les-femmes",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss063e107043/iss063e107043~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Hollow Knight · Silksong",
+   "title": "Silksong : extension gratuite vendredi",
+   "body": "« Sea of Sorrow », extension gratuite de Hollow Knight: Silksong, sort le 11 décembre sur PC, PlayStation, Xbox et Switch.",
+   "why": "Elle arrive le même jour que Path of Exile 2 en version 1.0.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Nintendo · Switch 2",
+   "title": "Pokopia, Riders Republic : Switch 2 aujourd'hui",
+   "body": "Le DLC Dazzling Decorations de Pokémon Pokopia et Riders Republic sortent aujourd'hui sur Switch 2.",
+   "why": "Attack on Titan 3 et Layton suivent demain.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/10/kyoto_and_osaka/17836143-2-eng-GB/Kyoto_and_Osaka.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ligue des champions",
+   "title": "Le PSG arrache le nul à Aston Villa",
+   "body": "Mené après un but de Goretzka (35e), Paris égalise à la 89e minute : Pacho reprend de la tête un centre de Vitinha (1-1).",
+   "why": "Selon le club, Paris reste invaincu dans la compétition et sur le podium du classement.",
+   "stat": {
+    "value": "1-1",
+    "label": "Aston Villa – PSG, mardi soir"
+   },
+   "source": "PSG.fr",
+   "url": "https://www.psg.fr/content/compte-rendu-paris-arrache-le-nul-a-aston-villa-paris-saint-germain-uefa-champions-league-2026-2027",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/9000/9098/europe_AMO_2008243_lrg.jpg",
+    "credit": "NASA / Jeff Schmaltz, MODIS / domaine public"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Lens · Lille",
+   "title": "Lens et Lille en Ligue des champions ce soir",
+   "body": "Lens reçoit Bodo/Glimt et Lille se déplace à Stuttgart, tous deux à 21 h, pour la 6e journée.",
+   "why": "Arsenal – Real Madrid et Liverpool – Porto sont aussi au programme à 21 h.",
+   "source": "UEFA",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2015/07/southern_bavaria/15524903-1-eng-GB/Southern_Bavaria.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Musique · Pink Floyd",
+   "title": "Dark Side of the Moon : 1 000 semaines au Billboard",
+   "body": "L'album de 1973 devient le premier à passer 1 000 semaines au classement américain Billboard 200. Il devance Legend de Bob Marley (968 semaines).",
+   "why": "Il n'a été n° 1 qu'une semaine, en avril 1973.",
+   "stat": {
+    "value": "1 000",
+    "label": "semaines au Billboard 200, un record"
+   },
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/08/pink-floyd-the-dark-side-of-the-moon-premier-album-a-passer-1-000-semaines-au-classement-u",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Assemblée",
+     "Motions de censure après le 49.3 sur la Sécu"
+    ],
+    [
+     "21 h",
+     "Ligue des champions : Lens–Bodo/Glimt, Stuttgart–Lille"
+    ],
+    [
+     "Switch 2",
+     "Riders Republic et DLC Pokopia disponibles"
+    ]
+   ]
+  }
+ ]
+}
