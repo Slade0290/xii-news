@@ -1,0 +1,298 @@
+{
+ "dateLabel": "Samedi 12 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Israël · Gouvernement",
+   "title": "Eisenkot succède à Netanyahou",
+   "body": "La Knesset a accordé sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50. Cet ancien général devient le 15e Premier ministre d'Israël, à la tête d'un gouvernement minoritaire.",
+   "why": "Netanyahou passe dans l'opposition et le nouveau pouvoir ne tient qu'avec des soutiens extérieurs à sa coalition.",
+   "source": "AP (via OPB)",
+   "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/84000/84209/iss040e74022_lrg.jpg",
+    "credit": "NASA Earth Observatory (ISS040-E-74022) / domaine public"
+   },
+   "stat": {
+    "value": "58-50",
+    "label": "voix pour et contre à la Knesset"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Budget",
+   "title": "Le Sénat fait avancer le budget provisoire",
+   "body": "Le Sénat a adopté vendredi une étape de procédure sur le texte voté par la Chambre. Il prolonge le financement fédéral jusqu'au 19 mars et doit éviter un « shutdown » à minuit.",
+   "why": "Le texte part ensuite chez Trump après le vote final ; il ne contient pas l'amendement sur les opérations en Iran.",
+   "source": "Government Executive",
+   "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Russie · Ukraine",
+   "title": "Poutine ne donne aucune date de fin",
+   "body": "Lors de sa conférence annuelle, Poutine a vanté les gains russes et l'arsenal nucléaire tactique de son pays. Il n'a fixé aucun calendrier pour terminer la guerre.",
+   "why": "Les chiffres avancés par Moscou sont jugés gonflés par des analystes, selon CNN.",
+   "source": "CNN (via CP24)",
+   "url": "https://www.cp24.com/news/world/2026/12/10/putin-boasts-about-russias-gains-in-ukraine-and-its-nuclear-arsenal-in-his-year-end-news-conference",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis · Justice",
+   "title": "10 ans de plus pour l'agresseur de Rushdie",
+   "body": "Hadi Matar, 28 ans, a été condamné à 10 ans de prison par un tribunal fédéral de New York pour l'attaque de 2022 contre Salman Rushdie. Il purge déjà 25 ans au niveau de l'État.",
+   "why": "Les jurés avaient qualifié l'attaque d'acte de terrorisme ; l'Iran nie toute implication.",
+   "source": "Reuters (via Arab News)",
+   "url": "https://www.arabnews.pk/world/author-salman-rushdies-attacker-gets-10-year-prison-term-in-federal-case-over-the-onstage-stabbing-3009618",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Nvidia · SEC",
+   "title": "Nvidia dévoile ses ennuis judiciaires",
+   "body": "Nvidia a déposé en retard son rapport trimestriel. Le patron Jensen Huang voit son salaire de base ramené à 1 dollar, sur fond d'enquêtes sur Megaspeed et le respect des contrôles à l'export.",
+   "why": "Nvidia juge « raisonnablement possible » des pénalités, qui pourraient être importantes, mais ne peut pas les chiffrer.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   },
+   "stat": {
+    "value": "1 $",
+    "label": "salaire de base de Jensen Huang"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Samsung · Modexus",
+   "title": "Samsung rachète Modexus pour 14,5 Md$",
+   "body": "Samsung Electronics acquiert l'Américain Modexus (ex-Modine), spécialiste du refroidissement de data centers, à 267,35 $ l'action en numéraire. Finalisation attendue mi-2027.",
+   "why": "C'est la plus grosse acquisition de Samsung, qui mise sur le refroidissement de l'IA.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/samsung-modexus-14-5bn-data-centre-cooling-deal",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_seoul_south_korea/24817240-1-eng-GB/Earth_from_Space_Seoul_South_Korea.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "14,5 Md$",
+    "label": "prix du rachat, payé en numéraire"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Exa · Levée de fonds",
+   "title": "Exa lève 500 M$ pour l'IA",
+   "body": "Exa, moteur de recherche conçu pour les agents IA, a levé 500 millions de dollars (série D, menée par Menlo Ventures). Elle est valorisée 7 milliards, trois fois plus qu'il y a sept mois.",
+   "why": "La recherche pour agents IA devient un marché très disputé.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "7 Md$",
+    "label": "valorisation d'Exa après sa série D"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google · Gemini",
+   "title": "Google lance les « Minis », sous-agents IA",
+   "body": "Google déploie dans Workspace les Gemini Minis, des assistants IA auxquels on délègue des tâches. Il existe des versions personnelles et d'équipe, avec leur propre adresse e-mail.",
+   "why": "Les agents IA s'installent dans les outils de bureau du quotidien.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/02/the-cities-of-southeast-china-glitter-brightly-49644009528-o.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Wandercraft · Calvin",
+   "title": "Calvin déplace 2 tonnes sans erreur",
+   "body": "Le robot humanoïde Calvin de Wandercraft a transféré 2 000 kg de bacs pendant 2 heures, sans cycle raté selon l'entreprise. La précision de pose est annoncée inférieure au centimètre.",
+   "why": "Le test vient de l'entreprise : le nombre de cycles et l'autonomie totale ne sont pas précisés.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   },
+   "stat": {
+    "value": "2 t",
+    "label": "de charge déplacée en 2 heures"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel · Géminides",
+   "title": "Les Géminides culminent le 14 décembre",
+   "body": "La pluie d'étoiles filantes des Géminides atteint son pic vers 14 h UTC le 14 décembre. Les nuits des 13 et 14 sont les plus propices, surtout après minuit.",
+   "why": "La Lune est un mince croissant qui se couche tôt : conditions favorables, jusqu'à 120 météores par heure en théorie.",
+   "source": "EarthSky",
+   "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/geminids_main.jpg",
+    "credit": "NASA/MSFC/Danielle Moser / domaine public"
+   },
+   "stat": {
+    "value": "120/h",
+    "label": "taux théorique de météores"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Cancer · Sucre",
+   "title": "Faire « manger » du sucre aux tumeurs",
+   "body": "Des chercheurs de l'Université du Texas à Austin accélèrent la consommation de sucre de cellules cancéreuses pour mieux les détruire. Chez la souris atteinte d'un mélanome agressif, la plupart des cellules cancéreuses ont été tuées.",
+   "why": "Stade précoce : beaucoup de tests en laboratoire sont nécessaires avant tout essai chez l'humain.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Game Awards · GTA VI",
+   "title": "GTA VI rafle 8 trophées aux Game Awards",
+   "body": "GTA VI est sacré jeu de l'année et remporte huit récompenses majeures. The Witcher 4 est désigné jeu le plus attendu.",
+   "why": "Le jeu de Rockstar domine le palmarès avant même sa sortie.",
+   "source": "Jeuxvideo.com",
+   "url": "https://www.jeuxvideo.com/news/2119805/game-awards-2026-les-resultats-palmares-complet-des-meilleurs-jeux-video.htm",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/09/miami_melange/23476891-2-eng-GB/Miami_melange.jpg",
+    "credit": "ESA/NASA–T. Pesquet/W. Harold / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "8",
+    "label": "trophées pour GTA VI"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Sorties · Semaine",
+   "title": "Les sorties jeux de la semaine",
+   "body": "Frostpunk 2 reçoit son extension The Surge le 14 décembre, et Haul Yeah sort le 16.",
+   "why": "Calendrier Gameblog publié le 1er décembre, susceptible d'évoluer.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   },
+   "list": [
+    [
+     "14 déc.",
+     "Frostpunk 2 : The Surge (DLC)"
+    ],
+    [
+     "14 déc.",
+     "Silver Palace"
+    ],
+    [
+     "16 déc.",
+     "Haul Yeah"
+    ]
+   ]
+  },
+  {
+   "cat": "sport",
+   "kicker": "Handball · Euro féminin",
+   "title": "Les Bleues claquent 41 buts aux Pays-Bas",
+   "body": "À Katowice, la France s'impose 41-31 face aux Pays-Bas pour son entrée dans le tour principal de l'Euro. Léna Grandveau, 7 buts, est élue joueuse du match.",
+   "why": "C'est un record de buts pour les Bleues ; elles affrontent l'Allemagne dimanche à 18 h.",
+   "source": "L'Équipe France",
+   "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-les-bleues-battent-les-pays-bas-et-portent-leur-record-a-41-buts",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss023e050542/iss023e050542~large.jpg",
+    "credit": "NASA / S. Noguchi / domaine public"
+   },
+   "stat": {
+    "value": "41-31",
+    "label": "score de France - Pays-Bas"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ligue 1 · Week-end",
+   "title": "Ligue 1 : PSG, Nice-Lens, OL-OM",
+   "body": "Samedi, le PSG reçoit Paris FC à 17 h 15 et Nice accueille Lens à 20 h 45. Dimanche, Lyon reçoit Marseille à 20 h 45.",
+   "why": "Les horaires viennent d'un calendrier consulté vendredi.",
+   "source": "Sport Flash",
+   "url": "https://www.sport-flash.com/sports/football/fr/calendar/2026-12-12/ligue-1-2026-2027",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "list": [
+    [
+     "Sam. 17 h 15",
+     "PSG - Paris FC"
+    ],
+    [
+     "Sam. 20 h 45",
+     "Nice - Lens"
+    ],
+    [
+     "Dim. 20 h 45",
+     "OL - OM"
+    ]
+   ]
+  },
+  {
+   "cat": "culture",
+   "kicker": "Streaming · 18 décembre",
+   "title": "Dickens, Brad Bird et Damiens le 18",
+   "body": "Le 18 décembre, Netflix sort le film Ray Gunn de Brad Bird et la série de caméras cachées de François Damiens. Prime Video lance Le Conte de deux cités, avec François Civil et Kit Harington.",
+   "why": "Le coup d'envoi des sorties de fin d'année en streaming.",
+   "source": "Journal du Geek",
+   "url": "https://www.journaldugeek.com/2026/12/10/nouveautes-netflix-prime-et-hbo-max-les-series-et-les-films-a-voir-en-decembre-2026/",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "body": "",
+   "why": "",
+   "list": [
+    [
+     "10 h",
+     "Ski alpin : géant à Val-d'Isère"
+    ],
+    [
+     "17 h 15",
+     "Ligue 1 : PSG - Paris FC"
+    ],
+    [
+     "20 h 45",
+     "Ligue 1 : Nice-Lens, Brest, Le Havre, Angers"
+    ],
+    [
+     "Dim. 13",
+     "Handball : France-Allemagne, 18 h"
+    ]
+   ]
+  }
+ ]
+}
