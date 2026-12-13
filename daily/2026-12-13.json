@@ -1,0 +1,242 @@
+{
+ "dateLabel": "Dimanche 13 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Belgique",
+   "title": "Le Premier ministre belge démissionne",
+   "body": "Bart De Wever a présenté la démission de son gouvernement samedi, faute d'accord budgétaire. Le roi Philippe l'a acceptée et demande de gérer les affaires courantes.",
+   "why": "La Belgique, très endettée, reste sans issue sur la réduction du déficit de 10 Md€ d'ici 2029.",
+   "source": "Euronews (AFP, AP)",
+   "url": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire",
+   "stat": {
+    "value": "10 Md€",
+    "label": "de réduction du déficit visée d'ici 2029"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss058e005276/iss058e005276~medium.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine",
+   "title": "Trump annonce deux trêves de fêtes",
+   "body": "Selon Donald Trump, Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier et du 6 au 8 janvier. Un échange de 3 404 prisonniers est aussi évoqué.",
+   "why": "Le conseiller Ouchakov a confirmé, selon les médias russes ; Kyiv n'a pas confirmé publiquement.",
+   "source": "Euronews (AP)",
+   "url": "https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Allemagne",
+   "title": "Marches anti-AfD dans 40 villes",
+   "body": "Des rassemblements ont eu lieu samedi après l'élection d'Ulrich Siegmund (AfD) à la tête de la Saxe-Anhalt. La police compte environ 28 000 personnes à Hambourg.",
+   "why": "C'est la première fois qu'un élu AfD devient ministre-président d'un Land.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/12/en-allemagne-des-manifestations-dans-plus-de-40-villes-contre-lafd",
+   "stat": {
+    "value": "28 000",
+    "label": "manifestants à Hambourg selon la police"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA23915/PIA23915~medium.jpg",
+    "credit": "NASA/METI/AIST/ASTER / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Espagne",
+   "title": "Puigdemont de retour après neuf ans",
+   "body": "L'indépendantiste est arrivé à Barcelone samedi, après la levée du mandat d'arrêt et l'amnistie accordée en novembre par la Cour suprême.",
+   "why": "Il reste favorable à l'indépendance de la Catalogne.",
+   "source": "Euronews (AP)",
+   "url": "https://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss072e000922/iss072e000922~medium.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Amazon · Relativity",
+   "title": "Amazon réserve 28 vols sur Terran R",
+   "body": "Amazon a signé pour 28 lancements de satellites Leo sur la fusée Terran R de Relativity, à partir de 2028. Au total, 70 vols au moins sont mis à sa disposition.",
+   "why": "Le premier vol du lanceur, jamais encore volé, est prévu en 2027.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+   "stat": {
+    "value": "28",
+    "label": "lancements Terran R commandés par Amazon"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/200907110003HQ/200907110003HQ~medium.jpg",
+    "credit": "NASA / Bill Ingalls / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI",
+   "title": "OpenAI lance GPT-6.3 Astra",
+   "body": "Le modèle traite directement l'audio et la vidéo et propose un mode persistant pouvant travailler plusieurs heures, voire plus d'un jour.",
+   "why": "Les abonnés Plus, Pro et Business ont trois fois plus d'usage que sur GPT-6.2 Astra.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "stat": {
+    "value": "3×",
+    "label": "d'usage en plus pour les abonnés payants"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/GRC-2015-C-00595/GRC-2015-C-00595~medium.jpg",
+    "credit": "NASA GRC / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Midjourney",
+   "title": "Midjourney passe tous ses comptes en V9",
+   "body": "La version 9 gère mieux les prompts longs et le texte dans les images, avec un mode Thinking et un upscaler 4K.",
+   "why": "L'interface web est refaite, avec aperçu en direct de l'image.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/02/the-cities-of-southeast-china-glitter-brightly-49644009528-o.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Black Forest Labs",
+   "title": "Black Forest Labs rachète mimic robotics",
+   "body": "Le créateur de FLUX absorbe la start-up zurichoise mimic, qui devient sa division robotique. Plus de 60 salariés rejoignent l'entreprise.",
+   "why": "Les deux sociétés ont déjà un modèle de robotique utilisé chez Audi ; le prix n'est pas communiqué.",
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+   "stat": {
+    "value": "60+",
+    "label": "salariés de mimic qui rejoignent BFL"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "NASA · Voyager 1",
+   "title": "Voyager 1 envoie de nouveau ses données",
+   "body": "La sonde a repris la télémétrie le 8 décembre après une coupure depuis le 14 novembre. Les équipes ont réinitialisé son ordinateur de bord.",
+   "why": "La cause du dérèglement reste inconnue ; Voyager 1 est à un jour-lumière de la Terre.",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+   "stat": {
+    "value": "25,9 Md km",
+    "label": "distance de Voyager 1, soit un jour-lumière"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/ARC-1977-A77-0849/ARC-1977-A77-0849~medium.jpg",
+    "credit": "NASA/JPL / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel · France",
+   "title": "Géminides : le pic arrive cette nuit",
+   "body": "Le pic est attendu de la nuit du 13 au 14 décembre, à partir de 22 h environ en France. La Lune, un fin croissant, se couche tôt.",
+   "why": "C'est la plus forte pluie d'étoiles filantes de l'année ; une 2e chance existe la nuit suivante.",
+   "source": "Cité de l'espace",
+   "url": "https://www.cite-espace.com/actualites-spatiales/pluie-de-meteores-des-geminides-nos-conseils-dobservation-pour-2026/",
+   "stat": {
+    "value": "150/h",
+    "label": "maximum théorique, ciel parfait (bien moins en pratique)"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/geminids_main.jpg",
+    "credit": "NASA/MSFC/Danielle Moser / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Google DeepMind",
+   "title": "AlphaFold Kinome prédit 150 M de signaux",
+   "body": "Le modèle prédit quelle kinase active chaque site de protéine, sur six espèces. Les résultats sont publiés dans la base AlphaFold.",
+   "why": "Pour plus de 95 % des sites connus, la kinase responsable est inconnue.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "stat": {
+    "value": "150 M",
+    "label": "de prédictions, sur six espèces"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/0300202/0300202~medium.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Capcom",
+   "title": "Resident Evil Veronica Remake : automne 2027",
+   "body": "Capcom a montré son gameplay aux Game Awards : vue à la 3e personne uniquement, sur PS5, Xbox Series, Switch 2 et PC.",
+   "why": "Le jeu est sorti de la phase d'annonce, mais le jour exact de sortie reste inconnu.",
+   "source": "Jeuxvideo.com",
+   "url": "https://www.jeuxvideo.com/news/2119786/resident-evil-veronica-remake-a-une-date-de-sortie-et-met-le-feu-aux-game-awards-avec-son-gameplay.htm",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Boxe",
+   "title": "Joshua bat Fury aux points à Cardiff",
+   "body": "Anthony Joshua l'emporte par décision majoritaire et décroche la ceinture WBA « super » vacante des poids lourds, son 3e titre mondial.",
+   "why": "Il devra affronter le champion « regular » Murat Gassiev d'ici neuf mois.",
+   "source": "Euronews (AP)",
+   "url": "https://fr.euronews.com/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-et-remporte-la-ceinture-vacante-wba-super",
+   "stat": {
+    "value": "116-112",
+    "label": "score de deux juges sur trois (le 3e : 114-114)"
+   },
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma",
+   "title": "Les sorties ciné de la semaine",
+   "body": "Au programme : Le Chat chapeauté, Wildwood : La Prophétie de la forêt, Changer l'eau des fleurs, et Le lac des cygnes de l'Opéra de Paris ce dimanche.",
+   "why": "Les nouveautés sortent chaque mercredi ; la prochaine fournée arrive le 16 décembre.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/sorties-semaine/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Cette nuit",
+     "Pic des Géminides, dès 22 h environ"
+    ],
+    [
+     "Dimanche 13",
+     "Le lac des cygnes (Opéra de Paris) au cinéma"
+    ],
+    [
+     "Belgique",
+     "Gouvernement démissionnaire, affaires courantes"
+    ]
+   ]
+  }
+ ]
+}
