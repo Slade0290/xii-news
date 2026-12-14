@@ -1,0 +1,212 @@
+{
+ "dateLabel": "Lundi 14 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Serbie",
+   "title": "Explosions meurtrières dans une usine serbe",
+   "body": "L'usine d'explosifs Prva Iskra, à Barič, a explosé samedi peu après 3 h. Le bilan annoncé est d'au moins 11 morts, et plus de 1 700 personnes ont été soignées.",
+   "why": "La cause est inconnue : le ministre de la Défense par intérim n'exclut pas un sabotage. Environ 6 000 habitants ont été évacués.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/13/serbie-deuil-national-apres-lexplosion-de-lusine-dexplosifs-11-morts",
+   "stat": {
+    "value": "1 700+",
+    "label": "personnes ayant demandé des soins à l'hôpital"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/9000/9098/europe_AMO_2008243_lrg.jpg",
+    "credit": "NASA / Jeff Schmaltz, MODIS / domaine public"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "G20 · Miami",
+   "title": "Trump reçoit le G20, Poutine à distance",
+   "body": "Le sommet se tient lundi et mardi près de Miami. Vladimir Poutine participe par visioconférence ; Volodymyr Zelensky n'est pas invité.",
+   "why": "L'Ukraine et les tensions commerciales sont au programme ; Xi Jinping dîne avec Donald Trump mardi.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/13/trump-accueille-le-sommet-du-g20-a-miami-poutine-participera-a-distance",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/09/miami_melange/23476891-2-eng-GB/Miami_melange.jpg",
+    "credit": "ESA/NASA–T. Pesquet/W. Harold / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Israël · Espagne",
+   "title": "Israël renoue avec Madrid et Dublin",
+   "body": "Le nouveau gouvernement de Gadi Eisenkot annonce le retour d'un ambassadeur à Madrid et la réouverture de l'ambassade en Irlande, fermée depuis décembre 2024.",
+   "why": "Les relations s'étaient tendues après la reconnaissance de l'État palestinien par l'Espagne en mai 2024.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/13/israel-annonce-le-retour-de-son-ambassadeur-a-madrid-pour-renouer-les-relations-diplomatiq",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/madrid_spain/24382831-1-eng-GB/Madrid_Spain.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "France · 2027",
+   "title": "Les Écologistes se rallient à Mélenchon",
+   "body": "Environ 67 % des votants internes approuvent l'accord avec LFI pour 2027. Marine Tondelier retire sa candidature à la présidentielle.",
+   "why": "À un peu plus de quatre mois du 1er tour, Marine Le Pen est en tête des sondages, Jean-Luc Mélenchon deuxième.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/13/presidentielle-2027-les-ecologistes-se-rangent-derriere-melenchon",
+   "stat": {
+    "value": "67 %",
+    "label": "de oui chez les votants écologistes"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/11/bordeaux_in_big/26970392-1-eng-GB/Bordeaux_in_big.png",
+    "credit": "ESA/NASA–T. Pesquet/W. Harald / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "OpenAI",
+   "title": "OpenAI rate ses objectifs de revenus",
+   "body": "Selon le Wall Street Journal, OpenAI a manqué la plupart de ses cibles en novembre. Les ventes aux entreprises sont restées 42 % sous l'objectif.",
+   "why": "Baisses de prix et lancement jugé décevant de GPT-6.2 sont avancés ; GPT-6.3 Astra vient de sortir.",
+   "source": "TechCrunch (d'après le WSJ)",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "stat": {
+    "value": "-42 %",
+    "label": "d'écart avec l'objectif, produit entreprise"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Nvidia",
+   "title": "Nvidia réécrit le code avec des agents IA",
+   "body": "Nanolize reconstruit des projets open source de zéro avec des agents IA. Le code raccourcit de 45 à 59 % en moyenne, sans perte de fonctionnalité.",
+   "why": "Un agent écrit le code, un autre conçoit les tests ; le code est disponible sur GitHub.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "stat": {
+    "value": "-45 à 59 %",
+    "label": "de code en moyenne"
+   },
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Ai2 · Open source",
+   "title": "Ai2 publie Molmo 3, modèle ouvert",
+   "body": "L'Allen Institute for AI sort Molmo 3 en versions 4 et 8 milliards de paramètres, avec poids, code et données d'entraînement.",
+   "why": "Il estime juste les distances dans 83 % des cas, contre 62 % pour Gemini 4 Argon, selon le rapport technique d'Ai2.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "stat": {
+    "value": "83 %",
+    "label": "de distances estimées correctement"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA26676/PIA26676~large.jpg",
+    "credit": "NASA/JPL-Caltech / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ESA · Lune",
+   "title": "L'ESA veut rediriger 263 M€ vers la Lune",
+   "body": "L'agence veut réaffecter 263 M€ libérés par la révision de sa part dans la Lunar Gateway. La décision est attendue mardi à Rome.",
+   "why": "Objectif : astronautes européens sur la Lune, missions robotiques et transport d'équipages, dans 10 Md€ d'ambitions sur dix ans.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/13/esa-reorganise-ses-programmes-lunaires-et-vise-10-milliards-pour-lautonomie-spatiale-europ",
+   "stat": {
+    "value": "263 M€",
+    "label": "à réorienter vers les programmes lunaires"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel · France",
+   "title": "Géminides : seconde chance cette nuit",
+   "body": "Après le pic de la nuit du 13 au 14, celle du 14 au 15 reste favorable : le croissant de Lune se couche tôt dans la soirée.",
+   "why": "À l'œil nu, sous un ciel sombre et dégagé ; l'essaim reste actif jusqu'au 20 décembre.",
+   "source": "Cité de l'espace",
+   "url": "https://www.cite-espace.com/actualites-spatiales/pluie-de-meteores-des-geminides-nos-conseils-dobservation-pour-2026/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/geminids_main.jpg",
+    "credit": "NASA/MSFC/Danielle Moser / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Égypte",
+   "title": "Pyramide de Sahourê : la vraie chambre retrouvée",
+   "body": "Une équipe égypto-allemande a identifié à Abousir la chambre funéraire d'origine du pharaon, avec des fragments de son sarcophage en basalte.",
+   "why": "La salle prise pour la tombe depuis 1837 n'était qu'une antichambre ; la vraie chambre avait été pillée dans l'Antiquité.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/13/pyramide-de-sahure-une-equipe-egypto-allemande-revele-la-vraie-chambre-funeraire",
+   "stat": {
+    "value": "4 500 ans",
+    "label": "âge approximatif de la pyramide"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/03/lake_nasser_egypt/24001599-1-eng-GB/Lake_Nasser_Egypt.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ligue 1",
+   "title": "L'OM s'impose à Lyon et file deuxième",
+   "body": "Marseille gagne 2-1 au Groupama Stadium dimanche soir : doublé d'Amine Gouiri, but de Zachary Athekame pour l'OL (27e).",
+   "why": "L'OM est 2e avec 27 points ; Lyon, 4e, n'a plus qu'un point d'avance sur le Paris FC.",
+   "source": "Foot01",
+   "url": "https://www.foot01.com/ligue1/ol-om-marseille-soffre-lolympico-et-prend-ses-aises",
+   "stat": {
+    "value": "1-2",
+    "label": "score final de l'Olympico, 14e journée"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/10/bouches-du-rhone_france/24502939-1-eng-GB/Bouches-du-Rhone_France.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma",
+   "title": "Dune 3 et Avengers sortent mercredi",
+   "body": "Dune : Troisième partie (Denis Villeneuve) et Avengers: Doomsday (frères Russo) arrivent en salles le 16 décembre, avec Carmen, l'oiseau rebelle en animation.",
+   "why": "Deux grosses sorties le même jour en France.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/agenda/sem-2026-12-16/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Lun.-mar.",
+     "G20 à Miami, Poutine en visio"
+    ],
+    [
+     "Mardi",
+     "Décision de l'ESA sur la Lune, à Rome"
+    ],
+    [
+     "Cette nuit",
+     "Géminides : seconde chance"
+    ]
+   ]
+  }
+ ]
+}
