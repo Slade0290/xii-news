@@ -1,0 +1,366 @@
+{
+ "dateLabel": "Mercredi 16 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Russie · Ukraine",
+   "title": "Le plus grand échange de prisonniers",
+   "body": "500 prisonniers de chaque camp ont été échangés dans la région de Homel, en Biélorussie, avec une médiation des États-Unis et des Émirats arabes unis. C'est le plus important échange depuis le début de l'invasion.",
+   "why": "Rare signe de détente alors que les efforts de paix restent au point mort.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "1 000",
+    "label": "prisonniers échangés, 500 de chaque côté"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Nvidia · Chine",
+   "title": "Nvidia suspend des puces vers la Chine",
+   "body": "Nvidia a stoppé les livraisons de quatre cartes IA conformes aux règles américaines d'exportation, dont les L20 et RTX Pro 6000D, et annulé les envois de décembre de la RTX Pro 5500, d'après Reuters.",
+   "why": "ByteDance, Alibaba et Tencent en avaient commandé plus de 3 millions. Le motif et la durée de l'arrêt ne sont pas précisés.",
+   "source": "The Decoder (d'après Reuters)",
+   "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "35 Md$",
+    "label": "de commandes chinoises de cartes IA (plus de 3 millions d'unités)"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "G20 · Floride",
+   "title": "G20 : le Brésil refuse de signer",
+   "body": "Le G20 de Doral s'achève sur une déclaration finale qui ne mentionne ni le climat, ni la guerre en Ukraine, ni les droits de douane. Elle demande une navigation libre dans le détroit d'Ormuz, Bab al-Mandab et la mer Noire.",
+   "why": "Les États-Unis passent la présidence du G20 au Royaume-Uni pour 2027.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/09/miami_melange/23476891-2-eng-GB/Miami_melange.jpg",
+    "credit": "ESA/NASA–T. Pesquet/W. Harold / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Iran · Ormuz",
+   "title": "Téhéran promet de briser le blocus américain",
+   "body": "Le responsable iranien Mohsen Rezaei affirme que des mesures sont en cours pour neutraliser le blocus naval américain. Les Gardiens de la révolution accusent Washington de ne pas garantir la sécurité de la navigation.",
+   "why": "Le détroit d'Ormuz reste au cœur des tensions et du transport d'énergie.",
+   "source": "Al Jazeera (live)",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Russie · Ukraine",
+   "title": "Moscou annonce trois trêves de 48 heures",
+   "body": "La Russie a annoncé lundi trois pauses de 48 heures dans les hostilités, autour de Noël et du Nouvel An. Volodymyr Zelensky dit que Kyiv soutient ces trêves.",
+   "why": "Les efforts pour mettre fin à la guerre restent bloqués, les deux camps étant très éloignés.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_2020-10-31.jpg/1600px-%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_2020-10-31.jpg",
+    "credit": "Wavemeart / CC BY-SA 4.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "AstraZeneca · Rhythm",
+   "title": "AstraZeneca rachète Rhythm pour 10,1 Md$",
+   "body": "AstraZeneca va acquérir le laboratoire Rhythm Pharmaceuticals à 128 $ par action en numéraire. Les actionnaires peuvent toucher jusqu'à 14 $ de plus si un jalon réglementaire est atteint.",
+   "why": "Une grosse opération pour renforcer l'offre du groupe dans les maladies rares.",
+   "source": "StockTitan (communiqué)",
+   "url": "https://www.stocktitan.net/news/RYTM/astra-zeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-erdrh9bxvwwe.html",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "10,1 Md$",
+    "label": "valeur de Rhythm, à 128 $ par action"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Rocket Lab · Iridium",
+   "title": "Feu vert américain pour Rocket Lab-Iridium",
+   "body": "La FCC a approuvé le rachat d'Iridium Communications par Rocket Lab. La finalisation est attendue vers le 17 décembre.",
+   "why": "Le spécialiste des lancements met la main sur un grand opérateur de satellites.",
+   "source": "StockTitan (communiqué)",
+   "url": "https://www.stocktitan.net/news/RKLB/fcc-approves-rocket-lab-s-acquisition-of-iridium-olctr0mn8hyk.html",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Vulcan_Centaur_rollout_(Peregrine).jpg/1600px-Vulcan_Centaur_rollout_(Peregrine).jpg",
+    "credit": "NASA / Ben Smegelsky / domaine public"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Meta · Livres",
+   "title": "Meta voulait scanner 20 millions de livres",
+   "body": "Des documents judiciaires dévoilés décrivent « Project Vellum », un plan de Meta pour numériser jusqu'à 20 millions de livres afin d'entraîner ses modèles Muse-Spark. Meta et ses sous-traitants auraient réservé tous les scanners neufs pendant deux mois.",
+   "why": "Le procès sur l'usage des livres pour entraîner des IA se poursuit.",
+   "source": "The Decoder (d'après Politico)",
+   "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "20 M",
+    "label": "de livres visés par le projet"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI · ChatGPT",
+   "title": "ChatGPT prend les commandes de votre ordinateur",
+   "body": "OpenAI lance Skydive : ChatGPT pilote les applications du bureau à la voix ou au texte, en suivant un flux vidéo continu. Disponible sur l'app macOS, Windows est prévu sans date.",
+   "why": "Les tâches passent d'environ 11 à 2 minutes avec une précision similaire, selon OpenAI.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/GRC-2015-C-00595/GRC-2015-C-00595~medium.jpg",
+    "credit": "NASA GRC / domaine public"
+   },
+   "stat": {
+    "value": "2 min",
+    "label": "par tâche, contre 11 min avant (test OpenAI)"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google · Gemini",
+   "title": "Gemini pilote votre Mac, même en gratuit",
+   "body": "Google ouvre aux comptes gratuits le « Computer Use » de Gemini sur Mac : l'IA remplit des formulaires ou compare des devis pendant que l'écran reste libre. Lancement en anglais aux États-Unis, en Inde, au Japon et en Corée.",
+   "why": "Les agents IA qui agissent à votre place arrivent dans l'offre gratuite.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_blooming_california/24853620-1-eng-GB/Earth_from_Space_Blooming_California.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Corée du Sud · IA",
+   "title": "Séoul lance une IA gratuite financée par l'État",
+   "body": "« AI for All », bâtie avec SK Telecom, KT et Kakao sur des modèles nationaux, ouvre le 15 décembre avec un test public jusqu'au 30. L'État prévoit environ 189 M$ de dépenses en 2027.",
+   "why": "Un pays tente de rivaliser avec ChatGPT grâce à un service public.",
+   "source": "The Decoder (d'après Reuters)",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2023/04/earth_from_space_seoul_south_korea/24817240-1-eng-GB/Earth_from_Space_Seoul_South_Korea.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "189 M$",
+    "label": "prévus par l'État en 2027"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "WIRobotics · CES",
+   "title": "ALLEX-02, humanoïde sur roues, au CES 2027",
+   "body": "La start-up sud-coréenne WIRobotics dévoilera ALLEX-02 au CES 2027 : environ 1,80 m, quatre roues directrices et des mains qui sentent les forces sans capteurs tactiles dédiés.",
+   "why": "Des modèles de recherche sont prévus en 2027, une version de série en 2028.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/humanoid-can-sense-forces-across-its-body",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/47000/47687/ISS026-E-006255_lrg.jpg",
+    "credit": "NASA (ISS026-E-6255, Las Vegas) / domaine public"
+   },
+   "stat": {
+    "value": "52",
+    "label": "degrés de liberté"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "UBTech · Walker S3",
+   "title": "Des humanoïdes testés en sauvetage de mineurs",
+   "body": "Cinq robots Walker S3 d'UBTech ont participé à un sauvetage simulé en grotte aux côtés de secouristes : ils rampent dans un passage étroit et aident un mineur à grimper.",
+   "why": "Il s'agit d'un test de capacités, pas d'un déploiement réel.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/ubtech-humanoids-help-rescue-trapped-miners",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Space Force",
+   "title": "Falcon 9 : mission militaire cette nuit",
+   "body": "Un Falcon 9 doit décoller de Vandenberg avec USSF-491, huitième mission du réseau de données de la Space Force. Fenêtre de 4 h à partir de 3 h 21 (Paris), jeudi 17 décembre ; le booster vole pour la 19e fois.",
+   "why": "Le contrat des satellites vaut 2,29 Md$ pour SpaceX.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force, Tech. Sgt. Jim Araos / domaine public"
+   },
+   "stat": {
+    "value": "3 h 21",
+    "label": "heure de Paris, ouverture de la fenêtre de tir"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ariane 6 · MetOp-SG B1",
+   "title": "Ariane 6 lance un satellite météo jeudi",
+   "body": "Ariane 6 doit décoller de Kourou jeudi 17 décembre à 19 h 36 (heure de la côte Est), soit 1 h 36 vendredi à Paris, avec MetOp-SG B1 pour EUMETSAT, en orbite polaire.",
+   "why": "Deuxième satellite de la nouvelle génération MetOp, après MetOp-SG A1 en août 2025.",
+   "source": "Astronomy.com",
+   "url": "https://www.astronomy.com/whats-launching-this-week/europes-next-weather-satellite-rides-ariane-6/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1600px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Steve Jurvetson / CC BY 2.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Système solaire",
+   "title": "Une planète cachée au-delà de Neptune ?",
+   "body": "Une étude de la Royal Astronomical Society propose l'existence d'une « Planète X2 » de 1,5 à 2 masses terrestres, à 350-500 unités astronomiques du Soleil. Rien n'a encore été détecté.",
+   "why": "L'observatoire Rubin pourrait tester cette hypothèse.",
+   "source": "ScienceDaily (RAS)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA22915/PIA22915~large.jpg",
+    "credit": "NASA/JPL-Caltech / domaine public"
+   },
+   "stat": {
+    "value": "1,5-2",
+    "label": "masses terrestres pour la Planète X2 hypothétique"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "NASA · Roman",
+   "title": "Roman dévoile la nébuleuse d'Orion en détail",
+   "body": "Le télescope spatial Roman a photographié la nébuleuse d'Orion, à environ 1 500 années-lumière, en huit champs assemblés couvrant 1 800 années-lumière carrées.",
+   "why": "Roman, lancé en août, doit entrer en pleine activité scientifique d'ici le 1er janvier 2027.",
+   "source": "ScienceDaily (NASA)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJQWS2TX2REXHGQ32X7EJ7V1.jpg/jcr:content/renditions/2000x2000.jpg",
+    "credit": "NASA, ESA, STScI, W. Blair (JHU) / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Nintendo · eShop",
+   "title": "Nintendo durcit les règles de l'eShop Switch",
+   "body": "Nintendo a mis à jour ses règles pour les développeurs : huit règles visent les clones, les marketings trompeurs et les jeux sans intérêt ludique. Elles s'appliquent dès le 6 janvier 2027 sur Switch et Switch 2, y compris aux jeux déjà publiés.",
+   "why": "Les sanctions vont du masquage dans les listes au retrait du développeur.",
+   "source": "Jeuxvideo.com",
+   "url": "https://www.jeuxvideo.com/news/2120421/nintendo-en-a-marre-des-jeux-pourris-sur-switch-2-de-nouvelles-mesures-vont-entrer-en-vigueur.htm",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/10/kyoto_and_osaka/17836143-2-eng-GB/Kyoto_and_Osaka.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "6 janv.",
+    "label": "2027, entrée en vigueur des règles"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "PlayStation · Jeux",
+   "title": "PlayStation songe à des jeux plus courts",
+   "body": "Luis Villegas, directeur technique de PlayStation Studios, s'interroge : les joueurs veulent-ils des jeux de 200 à 300 heures ? Sony étudie des jeux plus denses et plus courts, alors que les budgets AAA dépassent 200 M$.",
+   "why": "Les coûts de production poussent les studios à repenser la durée.",
+   "source": "Jeuxvideo.com",
+   "url": "https://www.jeuxvideo.com/news/2120123/playstation-trouve-les-jeux-modernes-trop-longs-et-veut-des-jeux-plus-courts.htm",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Handball · Euro féminin",
+   "title": "Les Bleues arrachent le nul contre la Suède",
+   "body": "L'équipe de France de handball fait 28-28 contre la Suède à l'Euro féminin, grâce à un but de Valentini à une seconde du terme.",
+   "why": "Les Bleues affrontent la Croatie ce mercredi à 15 h 30 et doivent gagner pour rester en course.",
+   "source": "equipe-france.fr",
+   "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-valentini-arrache-le-nul-face-a-la-suede-a-une-seconde-du-terme",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss023e050542/iss023e050542~large.jpg",
+    "credit": "NASA / S. Noguchi / domaine public"
+   },
+   "stat": {
+    "value": "28-28",
+    "label": "France-Suède, Euro féminin"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Squash · Mondiaux",
+   "title": "Squash : succès des Bleus, revers des Bleues",
+   "body": "Aux Mondiaux par équipes, la France masculine s'impose 3-0 contre le Japon, tandis que les Françaises s'inclinent 1-2. Les deux équipes affrontent le Canada en huitièmes de finale mercredi.",
+   "why": "Les deux équipes restent en lice pour la suite du tournoi.",
+   "source": "equipe-france.fr",
+   "url": "https://www.equipe-france.fr/squash/championnats-du-monde-par-equipes-2026-apres-le-japon-les-deux-equipes-de-france-defieront-le-canada-en-huitiemes",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/10/bouches-du-rhone_france/24502939-1-eng-GB/Bouches-du-Rhone_France.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "3-0",
+    "label": "France-Japon chez les hommes"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Mercredi",
+   "title": "Avengers: Doomsday et Dune 3 sortent aujourd'hui",
+   "body": "Ce mercredi 16 décembre, « Avengers: Doomsday » (frères Russo) et « Dune : Troisième partie » (Denis Villeneuve) arrivent en salles, tous deux d'une durée de 2 h 31.",
+   "why": "Deux grosses sagas de science-fiction sur le même jour.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236088.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   },
+   "stat": {
+    "value": "2 h 31",
+    "label": "durée de chacun des deux films"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "15 h 30",
+     "Handball : Croatie-France à l'Euro féminin (France 4, beIN SPORTS 2)"
+    ],
+    [
+     "Journée",
+     "Squash : France-Canada en huitièmes des Mondiaux par équipes"
+    ],
+    [
+     "Journée",
+     "Échange de prisonniers Russie-Ukraine : bilan final attendu"
+    ],
+    [
+     "3 h 21",
+     "Nuit prochaine : lancement SpaceX USSF-491 (heure de Paris)"
+    ]
+   ]
+  }
+ ]
+}
