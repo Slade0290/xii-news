@@ -1,0 +1,344 @@
+{
+ "dateLabel": "Jeudi 17 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "France · Justice",
+   "title": "Le Pen : la Cour de cassation dit non",
+   "body": "La Cour de cassation a refusé de transmettre au Conseil constitutionnel les questions soulevées par la défense de Marine Le Pen sur les lois appliquées dans son affaire. L'appel de sa condamnation sera examiné le 4 mars 2027.",
+   "why": "Une décision est attendue environ un mois après, avant le premier tour de la présidentielle prévu le 18 avril 2027.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "4 mars 2027",
+    "label": "date de l'examen de l'appel"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Epstein",
+   "title": "Trump oppose son veto à la loi Epstein",
+   "body": "Donald Trump a mis son veto, peu avant l'échéance de minuit, à une loi obligeant le ministère de la Justice à publier davantage de documents sur Jeffrey Epstein. Le texte avait été adopté à une large majorité par le Sénat et la Chambre.",
+   "why": "Le Congrès peut passer outre un veto à la majorité des deux tiers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Golfe d'Aden · Djibouti",
+   "title": "Un pétrolier coule après une attaque",
+   "body": "Un pétrolier a sombré après une attaque à 33 milles nautiques au nord-est de Djibouti. Sur 23 membres d'équipage, 19 ont été secourus ; l'UKMTO n'a nommé ni le navire ni l'auteur.",
+   "why": "La route maritime de la mer Rouge reste sous tension.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/11/the_gulf/18905683-2-eng-GB/The_Gulf.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "19 sur 23",
+    "label": "membres d'équipage secourus"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Argentine · Élections",
+   "title": "L'Argentine suspend les primaires de 2027",
+   "body": "La Chambre des députés a voté par 139 voix contre 113 la suspension pendant un an des primaires présidentielles. Le Sénat avait approuvé la mesure fin novembre. L'élection générale a lieu en octobre 2027.",
+   "why": "La mesure change le calendrier du scrutin de 2027.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2006/10/envisat_image_of_paraguay/9969728-2-eng-GB/Envisat_image_of_Paraguay.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "139-113",
+    "label": "vote de la Chambre des députés"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Arabie saoudite · Yémen",
+   "title": "Attaque houthie sur une centrale saoudienne",
+   "body": "Une attaque des houthis contre une centrale électrique de la région de Jazan, dans le sud de l'Arabie saoudite, a causé une coupure limitée. Le ministère de l'Énergie ne signale aucune victime et dit que le courant est rétabli.",
+   "why": "Les infrastructures énergétiques restent visées dans la région.",
+   "source": "Al Jazeera (live)",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_riyadh_saudi_arabia/26376673-1-eng-GB/Earth_from_Space_Riyadh_Saudi_Arabia.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2024) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Google · FTC",
+   "title": "Google paie 1 Md$ pour régler avec la FTC",
+   "body": "Google accepte de verser 1 milliard de dollars pour clore une plainte de la FTC sur la collecte de données d'enfants de moins de 13 ans via Gemini. Les écoles pourront désactiver les fonctions d'IA de Google Search.",
+   "why": "C'est le plus gros règlement de ce type aux États-Unis, devant celui de TikTok (400 M$).",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_blooming_california/24853620-1-eng-GB/Earth_from_Space_Blooming_California.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "1 Md$",
+    "label": "règlement record avec la FTC"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Ramp · Levée",
+   "title": "Ramp lève 3 Md$ et vaut 78 Md$",
+   "body": "La start-up de gestion des dépenses Ramp lève 3 milliards de dollars à une valorisation de 78 milliards. C'est sa troisième levée de l'année, après 1,85 Md$ à 60 Md$ il y a deux mois.",
+   "why": "Ramp vise 2,5 Md$ de revenu annualisé d'ici fin 2026.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "78 Md$",
+    "label": "valorisation après la levée"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Cognition · Zellic",
+   "title": "Cognition rachète le spécialiste cyber Zellic",
+   "body": "L'éditeur de l'agent de code Devin rachète Zellic, connu pour ses audits de sécurité dans la crypto, ainsi que l'agent d'audit V12. Le montant n'est pas communiqué.",
+   "why": "C'est sa deuxième acquisition en cybersécurité en moins de deux mois.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google · Cybersécurité",
+   "title": "Google lance Titanium, une IA de cybersécurité",
+   "body": "Google dévoile Titanium, son premier modèle de pointe dédié à la cybersécurité, d'abord réservé à des partenaires. Selon Google, des chercheurs y ont trouvé plus de 100 failles inconnues en 48 heures.",
+   "why": "Les IA deviennent des outils majeurs pour trouver des failles.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (données Copernicus 2015) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "100+",
+    "label": "failles zero-day trouvées en 48 h, selon Google"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google DeepMind · Musique",
+   "title": "Lyria 4 transforme un air fredonné en chanson",
+   "body": "Le modèle musical Lyria 4 de Google DeepMind crée des morceaux jusqu'à cinq minutes en 48 kHz et sait traduire des chansons en six langues. Il arrive dans Flow Music, YouTube Shorts et l'API Gemini.",
+   "why": "Les abonnés Google AI Ultra y accèdent en premier dans l'app Gemini.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2023/04/earth_from_space_seoul_south_korea/24817240-1-eng-GB/Earth_from_Space_Seoul_South_Korea.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "5 min",
+    "label": "durée maximale d'un morceau généré"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Humanoïdes · Marché",
+   "title": "25 000 humanoïdes livrés en six mois",
+   "body": "Environ 25 000 humanoïdes ont été expédiés au premier semestre 2026, soit +432 %, selon IDC cité par The Robot Report. Presque tous sont fabriqués en Chine.",
+   "why": "Le revenu associé est estimé à 740 M$.",
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "+432 %",
+    "label": "expéditions d'humanoïdes au 1er semestre 2026"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "DEEP Robotics · Hangzhou",
+   "title": "Des humanoïdes testés pour régler la circulation",
+   "body": "À Hangzhou, des robots DR02 de DEEP Robotics ont été testés pour guider piétons et trafic dans le froid et sous la pluie. Le DR02 porte 10 kg et fonctionne de -20 à 55 °C.",
+   "why": "Il s'agit d'un test, pas d'un déploiement général.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robot-braves-cold-heavy-rain",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_kunshan_china/26341015-1-eng-GB/Earth_from_Space_Kunshan_China.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2024) / CC BY 4.0"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ariane 6 · MetOp-SG B1",
+   "title": "Ariane 6 lance un satellite météo cette nuit",
+   "body": "Ariane 6 doit décoller de Kourou jeudi 17 décembre à 21 h 36 (heure locale), soit vendredi 18 à 1 h 36 à Paris, avec MetOp-SG B1 pour EUMETSAT, en orbite polaire.",
+   "why": "C'est le 11e vol d'Ariane 6, selon le CNES.",
+   "source": "CNES",
+   "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/NHQ202112230018/NHQ202112230018~large.jpg",
+    "credit": "NASA / Bill Ingalls / domaine public"
+   },
+   "stat": {
+    "value": "1 h 36",
+    "label": "vendredi 18 décembre, heure de Paris"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Chine · Préhistoire",
+   "title": "Des outils vieux de 146 000 ans en Chine",
+   "body": "Des outils de pierre du site de Lingjing, dans le centre de la Chine, ont été datés de 146 000 ans par la calcite. L'estimation précédente était d'environ 126 000 ans. Ils sont attribués à Homo juluensis.",
+   "why": "L'étude paraît dans le Journal of Human Evolution.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Ahu_Tongariki.jpg/1600px-Ahu_Tongariki.jpg",
+    "credit": "Rivi / CC BY-SA 3.0 via Wikimedia Commons"
+   },
+   "stat": {
+    "value": "146 000 ans",
+    "label": "âge des outils de Lingjing"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Santé · Vaccins",
+   "title": "Les vaccins Covid ont rapporté jusqu'à 809 $ par dollar",
+   "body": "Selon une étude de PLOS Medicine, un dollar investi dans la vaccination Covid a rapporté entre 59,70 et 809 $ la première année, dans 173 pays. Les dépenses mondiales ont atteint 79,4 Md$.",
+   "why": "Ce sont des estimations économiques, avec une large fourchette.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "809 $",
+    "label": "gain maximal estimé par dollar dépensé"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Tainted Grail · Questline",
+   "title": "Tainted Grail revient avec un standalone",
+   "body": "Questline annonce A King Foretold, un jeu autonome tiré de Tainted Grail, prévu au printemps 2027 sur PS5, Xbox Series et PC. Une démo est annoncée pour février.",
+   "why": "Il promet environ 50 donjons et 20 à 25 heures de jeu.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/skyrim-like-tainted-grail-annonce-a-king-foretold-standalone-728891",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   },
+   "stat": {
+    "value": "Printemps 2027",
+    "label": "sortie prévue"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Pearl Abyss · DokeV",
+   "title": "DokeV dévoile de nouvelles images de gameplay",
+   "body": "Pearl Abyss montre une nouvelle vidéo de DokeV, jeu d'aventure en monde ouvert inspiré de la culture coréenne. Il ne sortira pas avant 2028.",
+   "why": "Plus de communication est prévue en 2027.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/dokev-nouvelles-informations-video-gameplay-pearl-abyss-728898",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2023/04/earth_from_space_seoul_south_korea/24817240-1-eng-GB/Earth_from_Space_Seoul_South_Korea.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Handball · Euro féminin",
+   "title": "Les Bleues écrasent la Croatie et filent en demie",
+   "body": "L'équipe de France féminine bat la Croatie 23-15 à Katowice, avec 15 arrêts de Hatadou Sako. L'Allemagne ayant battu les Pays-Bas, les Bleues sont qualifiées.",
+   "why": "Demi-finale contre la Norvège vendredi 18 décembre à 20 h 30.",
+   "source": "equipe-france.fr",
+   "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-sako-et-les-bleues-battent-la-croatie-et-restent-en-course-pour-les-demies",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss023e050542/iss023e050542~large.jpg",
+    "credit": "NASA / S. Noguchi / domaine public"
+   },
+   "stat": {
+    "value": "23-15",
+    "label": "France-Croatie, Euro féminin"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Squash · Mondiaux",
+   "title": "Squash : les Bleus en quarts, les Bleues out",
+   "body": "Aux Mondiaux par équipes à Cheongju, les Bleus battent le Canada 2-0 et iront en quarts contre Hong Kong. Les Bleues s'inclinent 1-2 et joueront pour la 9e place.",
+   "why": "C'est la première fois depuis 2012 que les Françaises sortent du top 8.",
+   "source": "equipe-france.fr",
+   "url": "https://www.equipe-france.fr/squash/championnats-du-monde-par-equipes-2026-les-bleus-en-quarts-de-finale-les-bleues-viseront-la-neuvieme-place",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/10/bouches-du-rhone_france/24502939-1-eng-GB/Bouches-du-Rhone_France.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "2-0",
+    "label": "France-Canada chez les hommes"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Netflix · Cinéma",
+   "title": "La Forteresse infinie, n°1 sur Netflix deux mois de suite",
+   "body": "Le premier volet de la trilogie reste le film d'animation japonais le plus regardé sur Netflix en octobre et novembre. En salles, il avait réuni 1,76 million d'entrées en France.",
+   "why": "Il a rapporté 793,5 M$ dans le monde.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237504.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   },
+   "stat": {
+    "value": "1,76 M",
+    "label": "entrées en France en salles"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Jeudi",
+     "Squash : France-Hong Kong en quarts des Mondiaux par équipes (hommes)"
+    ],
+    [
+     "1 h 36",
+     "Nuit de jeudi à vendredi : Ariane 6 lance MetOp-SG B1 (heure de Paris)"
+    ],
+    [
+     "Vendredi",
+     "Handball : France-Norvège en demi-finale de l'Euro, 20 h 30"
+    ]
+   ]
+  }
+ ]
+}
