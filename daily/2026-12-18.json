@@ -1,0 +1,239 @@
+{
+ "dateLabel": "Vendredi 18 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Russie · Ukraine",
+   "title": "Plus gros échange de prisonniers de la guerre",
+   "body": "Russie et Ukraine ont échangé 502 prisonniers de chaque côté mercredi, à la frontière biélorusse, sous l'œil d'émissaires américains. Le total sur deux jours dépasse 2 000.",
+   "why": "C'est le plus grand échange du conflit, mais les points clés de la paix restent non réglés.",
+   "source": "AP via OPB",
+   "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/9000/9098/europe_AMO_2008243_lrg.jpg",
+    "credit": "NASA / J. Schmaltz, MODIS / domaine public"
+   },
+   "stat": {
+    "value": "502",
+    "label": "prisonniers échangés par camp mercredi"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "UE · TikTok",
+   "title": "1,9 Md€ d'amende pour TikTok",
+   "body": "La Commission européenne sanctionne TikTok pour son design jugé addictif, au titre du règlement sur les services numériques. La plateforme dit qu'elle fera appel.",
+   "why": "C'est la plus lourde amende DSA à ce jour ; TikTok doit présenter un plan de changements d'ici fin mai 2027.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/brussels_belgium/24382245-1-eng-GB/Brussels_Belgium.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "1,91 Md€",
+    "label": "amende, la plus élevée du DSA"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis · Chine",
+   "title": "Washington veut désactiver les puces envoyées en Chine",
+   "body": "Devant le Sénat, le ministre du Commerce Howard Lutnick dit préparer une règle obligeant les fabricants à pouvoir bloquer à distance les puces sous contrôle d'exportation. Il l'attend dans le mois.",
+   "why": "La règle viserait Nvidia, Intel et AMD, dans un dossier de contrebande de puces qui secoue Washington.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Cybersécurité",
+   "title": "Cyera lève 1 Md$ et vaut 20 Md$",
+   "body": "La start-up new-yorkaise de sécurité des données lève 1 milliard de dollars, menée par Cyberstarts, avec Goldman Sachs, Accel, Sequoia et Blackstone.",
+   "why": "Sa valorisation passe de 12 à 20 Md$ en six mois, signe de la ruée vers la sécurité des agents IA.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "20 Md$",
+    "label": "valorisation de Cyera (contre 12 en juin)"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Énergie · Google",
+   "title": "4,8 Md$ de prêt public pour la géothermie",
+   "body": "Le département de l'Énergie prête jusqu'à 4,8 Md$ à Fervo pour la centrale de Cape Station (Utah). Google a déjà acheté 400 MW de sa production.",
+   "why": "Les géants du numérique cherchent de l'électricité ferme pour leurs data centers.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/02/houston_texas/21850737-1-eng-GB/Houston_Texas.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Mistral · Open source",
+   "title": "Mistral sort Flash 5 et Nano",
+   "body": "La start-up française publie deux modèles ouverts : Flash 5 (422 milliards de paramètres) et Nano, annoncé pour tourner sur un seul GPU H100.",
+   "why": "Mistral cherche à contrer l'avance des modèles ouverts chinois.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "422 Md",
+    "label": "paramètres pour Mistral Flash 5"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Thinking Machines",
+   "title": "Une IA qui écoute et parle en même temps",
+   "body": "Thinking Machines lance en aperçu limité Inkling Interaction, un modèle voix, vidéo et partage d'écran. Une démo gratuite est ouverte aux États-Unis.",
+   "why": "L'interaction en temps réel devient le nouveau terrain de bataille des assistants.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_blooming_california/24853620-1-eng-GB/Earth_from_Space_Blooming_California.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Anthropic · Claude",
+   "title": "Claude lance des tâches à la voix",
+   "body": "Le mode vocal de Claude peut désormais démarrer des tâches (présentation, document, tableur) pendant qu'on continue de parler. La dictée couvre 60 langues.",
+   "why": "L'assistant vocal passe de la conversation à l'action.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA26676/PIA26676~large.jpg",
+    "credit": "NASA/JPL-Caltech / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Tesla · Robotaxi",
+   "title": "Un Cybercab sans passager percute une barrière",
+   "body": "Un Cybercab vide a heurté une barrière mardi à Round Rock, au Texas, sans faire de blessé. La police a demandé les vidéos à Tesla.",
+   "why": "La NHTSA suit le dossier alors que le service s'étend à Austin, Dallas et Miami.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/02/houston_texas/21850737-1-eng-GB/Houston_Texas.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Industrie",
+   "title": "Autofac veut automatiser les petites canalisations",
+   "body": "La start-up sort de l'ombre avec 4,5 M$ levés auprès de Root Ventures pour une usine automatisée de conduites de fluides.",
+   "why": "L'inspection représente environ 80 % du temps de production, selon son fondateur.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_kunshan_china/26341015-1-eng-GB/Earth_from_Space_Kunshan_China.jpg",
+    "credit": "ESA (Copernicus Sentinel 2024) / CC BY 4.0"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Space Force",
+   "title": "Falcon 9 lance huit satellites militaires de données",
+   "body": "SpaceX a lancé depuis Vandenberg la mission USSF-491, 8e du réseau de données de la Space Force. Le booster a volé pour la 19e fois.",
+   "why": "Ce réseau spatial est bâti sur la plateforme Starshield de SpaceX.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/200907110003HQ/200907110003HQ~medium.jpg",
+    "credit": "NASA / Bill Ingalls / domaine public"
+   },
+   "stat": {
+    "value": "19e",
+    "label": "vol du booster B1093"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Longévité",
+   "title": "Moins de protéines pour vivre plus longtemps ?",
+   "body": "Des chercheurs de Pennington Biomedical avancent dans Cell Metabolism que la restriction de protéines, plus que de calories, pourrait agir sur la longévité via l'hormone FGF21.",
+   "why": "C'est une hypothèse : les bénéfices chez l'humain restent à démontrer.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Game Awards",
+   "title": "Les dates des jeux annoncés aux Game Awards",
+   "body": "Until Dawn 2 sortira le 28 janvier 2027, Metro 2039 le 4 février et Tomb Raider: Legacy of Atlantis le 12 février.",
+   "why": "Le début 2027 s'annonce chargé pour les joueurs.",
+   "source": "OutNow",
+   "url": "https://outnow.ch/fr/Actualites/2026/12/17/The-Game-Awards-2026-retour-sur-les-annonces",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Handball · Euro féminin",
+   "title": "Les Bleues défient la Norvège en demi-finale",
+   "body": "Après leur victoire 23-15 sur la Croatie à Katowice, les Bleues affrontent la Norvège, tenante du titre, ce soir à 20 h 30 sur France 3 et beIN Sports.",
+   "why": "Une place en finale de l'Euro est en jeu.",
+   "source": "Stéphane Larue News",
+   "url": "https://stephanelarue.com/euro-handball-france-norvege-vendredi-20h30-france-3-bein-sports/",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss023e050542/iss023e050542~large.jpg",
+    "credit": "NASA / S. Noguchi / domaine public"
+   },
+   "stat": {
+    "value": "20 h 30",
+    "label": "coup d'envoi ce soir, France 3"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma",
+   "title": "Avengers: Doomsday déboule dans les salles",
+   "body": "Le film des frères Russo, avec Robert Downey Jr. en Docteur Fatalis, est sorti mercredi 16 décembre en France.",
+   "why": "Il arrive en même temps que Carmen, l'oiseau rebelle et Léo, le chant des océans.",
+   "source": "Sortiraparis",
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/guides/67450-dune-avengers-carmen-this-wednesday-s-cinema-releases",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "20 h 30",
+     "Handball : Bleues – Norvège, France 3 et beIN Sports"
+    ],
+    [
+     "Jusqu'au 20/12",
+     "Les Géminides sont encore actives dans le ciel"
+    ]
+   ]
+  }
+ ]
+}
