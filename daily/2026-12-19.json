@@ -1,0 +1,250 @@
+{
+ "dateLabel": "Samedi 19 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "France · Budget",
+   "title": "Le budget 2027 est définitivement adopté",
+   "body": "L'Assemblée a rejeté vendredi les quatre dernières motions de censure, ce qui valide les budgets de l'État et de la Sécurité sociale pour 2027. Le Premier ministre Sébastien Lecornu a utilisé sept fois le 49.3 en moins de deux semaines.",
+   "why": "C'est le premier budget adopté depuis 2024 ; des députés, dont ceux de Renaissance, veulent saisir le Conseil constitutionnel.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "7",
+    "label": "recours au 49.3 en moins de deux semaines"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "ONU · Succession",
+   "title": "L'ONU s'oriente vers un chef par intérim",
+   "body": "Faute d'accord sur un successeur à António Guterres, dont le mandat s'achève le 31 décembre, le Conseil de sécurité envisage un intérim. La Guyanaise Catherine Pollard est citée par des diplomates ; il se réunit lundi.",
+   "why": "C'est la première fois depuis 1961 que l'ONU n'a pas de successeur désigné à temps, après 11 votes sans issue depuis juillet.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "11",
+    "label": "votes sans résultat depuis juillet"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Roumanie · Mer Noire",
+   "title": "Trois navires frappés par des drones",
+   "body": "Trois navires marchands ont été touchés vendredi par des drones au large de Sulina, près de la frontière ukrainienne. Les secours sont intervenus et deux F-16 roumains ont surveillé la zone.",
+   "why": "Les autorités n'ont pas dit d'où venaient les drones ; Bucarest parle d'une escalade irresponsable liée à la guerre en Ukraine.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/35000/35872/caucasus_tmo_2008308_lrg.jpg",
+    "credit": "NASA / MODIS Rapid Response Team / domaine public"
+   },
+   "stat": {
+    "value": "3",
+    "label": "navires touchés vendredi"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google · OpenAI · Meta",
+   "title": "Google, OpenAI et Meta lancent de nouveaux modèles",
+   "body": "Google lance Gemini Helium, un modèle de milieu de gamme. OpenAI remplace le modèle vocal de ChatGPT par GPT-Live-1.2. Meta publie Muse Glimmer 1.5, un modèle ouvert de 30 milliards de paramètres.",
+   "why": "Seul le modèle de Meta est diffusé sous licence ouverte.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "30 Md",
+    "label": "paramètres pour Muse Glimmer 1.5 de Meta"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI · ChatGPT",
+   "title": "Le mode vocal de ChatGPT regarde la vidéo",
+   "body": "GPT-Live-1.2 remplace le modèle de la voix de ChatGPT et gère mieux le bruit. Sa fonction vidéo « full-duplex » regarde la vidéo et génère la parole en même temps, dans ChatGPT et l'API.",
+   "why": "OpenAI affirme égaler ou battre ses rivaux sur quatre tests vidéo.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA / Ames / Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Amazon Leo",
+   "title": "Falcon 9 vise 24 satellites Amazon Leo",
+   "body": "SpaceX prépare ce samedi, fenêtre ouverte à 9 h 53 (heure de Paris), le lancement de 24 satellites Amazon Leo depuis Cap Canaveral. Le premier étage en sera à son 30e vol.",
+   "why": "C'est le 4e des 13 vols Falcon 9 réservés par Amazon ; la météo est jugée favorable à 55 %.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force / domaine public"
+   },
+   "stat": {
+    "value": "24",
+    "label": "satellites Amazon Leo à bord"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Starship",
+   "title": "Un premier booster Starship en Floride",
+   "body": "SpaceX a installé jeudi le Super Heavy Booster 24 sur le pas de tir 39A du centre spatial Kennedy, une première hors du Texas. Il s'agit de tests au sol.",
+   "why": "Le premier lancement depuis la Floride est prévu début 2027, sans date ferme ; le vol 16 est visé au plus tôt le 20 décembre depuis le Texas.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1600px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Steve Jurvetson / CC BY 2.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Vieillissement · IA",
+   "title": "Votre voix trahirait l'âge de votre cerveau",
+   "body": "Une IA a analysé la parole de 2 928 personnes en Amérique latine : l'écart entre « âge de la voix » et âge réel est lié à l'âge cérébral et à la démence. Étude de Trinity College Dublin, dans Science Advances.",
+   "why": "Ce n'est pas un outil de diagnostic : l'étude ne peut pas prédire un déclin futur.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "2 928",
+    "label": "participants analysés"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Nutrition · Régime",
+   "title": "Maigrir vite entame davantage les protéines",
+   "body": "Chez 18 hommes obèses, les protéines représentaient 8,5 % du poids perdu avec un régime très hypocalorique, contre 4,2 % avec un régime modéré. Étude de l'université Curtin, dans Clinical Nutrition.",
+   "why": "Petit échantillon, uniquement masculin et sans traitement de type GLP-1.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss063e107043/iss063e107043~large.jpg",
+    "credit": "NASA / domaine public"
+   },
+   "stat": {
+    "value": "8,5 %",
+    "label": "du poids perdu en protéines (régime très hypocalorique)"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Nintendo · Zelda",
+   "title": "Un Nintendo Direct consacré au film Zelda",
+   "body": "Nintendo diffusera le 22 décembre sur sa chaîne YouTube un Direct dédié au film The Legend of Zelda, avec une première grande bande-annonce attendue. Aucune annonce de jeu n'est promise.",
+   "why": "Le film est attendu en avril 2027.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/nintedo-direct-zelda-film-bande-annonce-728976",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/10/kyoto_and_osaka/17836143-2-eng-GB/Kyoto_and_Osaka.jpg",
+    "credit": "ESA (Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "22 déc.",
+    "label": "Nintendo Direct dédié au film"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Amazon · IO Interactive",
+   "title": "007 First Light aura une suite",
+   "body": "Amazon et IO Interactive ont annoncé une suite à 007 First Light, sans date. Le jeu a dépassé 5 millions d'exemplaires et un DLC gratuit est prévu en février 2027.",
+   "why": "Une version Switch 2 est annoncée pour le 18 mars 2027.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/007-first-light-suite-officialisee-amazon-io-interactive-728978",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   },
+   "stat": {
+    "value": "5 M",
+    "label": "exemplaires vendus de 007 First Light"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Handball · Euro féminin",
+   "title": "Les Bleues en finale de l'Euro après prolongation",
+   "body": "La France a battu la Norvège 33-32 après prolongation en demi-finale à Katowice, après avoir été menée 26-28. Grâce Zaadi Deuna a marqué 6 buts.",
+   "why": "Finale dimanche 20 décembre à 18 h contre l'Allemagne, vainqueur de la Hongrie 29-25.",
+   "source": "Équipe de France",
+   "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-les-bleues-renversent-la-norvege-et-filent-en-finale-de-leuro",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss023e050542/iss023e050542~large.jpg",
+    "credit": "NASA / S. Noguchi / domaine public"
+   },
+   "stat": {
+    "value": "33-32",
+    "label": "France – Norvège après prolongation"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Kaamelott",
+   "title": "Kaamelott revient avec Franck Dubosc",
+   "body": "Les premières images de Kaamelott – Deuxième Volet, partie 2 sont dévoilées. Le film, repoussé du 11 novembre 2026, sort finalement le 10 mars 2027 ; Franck Dubosc y joue un chasseur de dragons.",
+   "why": "Un troisième volet reste prévu, selon AlloCiné.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237913.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   },
+   "stat": {
+    "value": "10 mars",
+    "label": "sortie au cinéma en 2027"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Série · HBO",
+   "title": "Harry Potter, la série, arrive le 25 décembre",
+   "body": "Les premières critiques de la série HBO sont très positives. Les deux premiers épisodes arrivent le 25 décembre sur HBO Max, puis un épisode par semaine jusqu'au 5 février.",
+   "why": "La saison 1 compte 8 épisodes.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/geek/ed/news/harry-potter-serie-hbo-premiers-avis-728946",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "9 h 53",
+     "Amazon Leo : fenêtre de lancement de 24 satellites par Falcon 9"
+    ],
+    [
+     "Demain 18 h",
+     "Finale de l'Euro de handball : France – Allemagne"
+    ],
+    [
+     "Dès demain",
+     "Starship vol 16 visé au plus tôt le 20 décembre"
+    ]
+   ]
+  }
+ ]
+}
