@@ -1,0 +1,98 @@
+{
+ "dateLabel": "Samedi 19 décembre 2026",
+ "carousel": [
+  "post_01.jpg",
+  "post_02.jpg",
+  "post_03.jpg",
+  "post_04.jpg",
+  "post_05.jpg",
+  "post_06.jpg",
+  "post_07.jpg",
+  "post_08.jpg",
+  "post_09.jpg",
+  "post_10.jpg",
+  "post_11.jpg",
+  "post_12.jpg",
+  "post_13.jpg"
+ ],
+ "stories": [
+  "story_01.jpg",
+  "story_02.jpg",
+  "story_03.jpg",
+  "story_04.jpg",
+  "story_05.jpg",
+  "story_06.jpg",
+  "story_07.jpg",
+  "story_08.jpg",
+  "story_09.jpg",
+  "story_10.jpg",
+  "story_11.jpg",
+  "story_12.jpg"
+ ],
+ "caption": "XII NEWS · Samedi 19 décembre 2026\nLe monde en 12 infos ce matin. Swipe 👉\n\n01 · BREAKING : Le budget 2027 est définitivement adopté\n   Source : Ouest-France (ouest-france.fr)\n02 · GÉOPOLITIQUE : L'ONU s'oriente vers un chef par intérim\n   Source : Al Jazeera (aljazeera.com)\n03 · GÉOPOLITIQUE : Trois navires frappés par des drones\n   Source : Al Jazeera (aljazeera.com)\n04 · IA : Google, OpenAI et Meta lancent de nouveaux modèles\n   Source : SiliconANGLE (siliconangle.com)\n05 · IA : Le mode vocal de ChatGPT regarde la vidéo\n   Source : SiliconANGLE (siliconangle.com)\n06 · ESPACE : Falcon 9 vise 24 satellites Amazon Leo\n   Source : Spaceflight Now (spaceflightnow.com)\n07 · ESPACE : Un premier booster Starship en Floride\n   Source : Spaceflight Now (spaceflightnow.com)\n08 · SCIENCE & SANTÉ : Votre voix trahirait l'âge de votre cerveau\n   Source : ScienceDaily (sciencedaily.com)\n09 · SCIENCE & SANTÉ : Maigrir vite entame davantage les protéines\n   Source : ScienceDaily (sciencedaily.com)\n10 · JEUX VIDÉO : Un Nintendo Direct consacré au film Zelda\n   Source : Gameblog (gameblog.fr)\n11 · SPORT : Les Bleues en finale de l'Euro après prolongation\n   Source : Équipe de France (equipe-france.fr)\n12 · CULTURE & CINÉ : Kaamelott revient avec Franck Dubosc\n   Source : AlloCiné (allocine.fr)\n\n🔗 Les liens de toutes les sources sont en commentaire\n📲 Version longue : lien en bio\n🤖 Brief préparé avec l'aide d'une IA, chaque info est sourcée.\n\n#xiinews #actu #revuedepresse #geopolitique #tech #IA #robotique #espace #science #jeuxvideo #sport #cinema",
+ "comments": [
+  "🔗 Sources du jour\n01 · Ouest-France : https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b\n02 · Al Jazeera : https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general\n03 · Al Jazeera : https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing\n04 · SiliconANGLE : https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/\n05 · SiliconANGLE : https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/\n06 · Spaceflight Now : https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/\n07 · Spaceflight Now : https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/\n08 · ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261213035442.htm\n09 · ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261216074037.htm\n10 · Gameblog : https://www.gameblog.fr/jeu-video/ed/news/nintedo-direct-zelda-film-bande-annonce-728976\n11 · Équipe de France : https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-les-bleues-renversent-la-norvege-et-filent-en-finale-de-leuro\n12 · AlloCiné : https://www.allocine.fr/article/fichearticle_gen_carticle=1000237913.html"
+ ],
+ "sources": [
+  {
+   "title": "Le budget 2027 est définitivement adopté",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
+  },
+  {
+   "title": "L'ONU s'oriente vers un chef par intérim",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+  },
+  {
+   "title": "Trois navires frappés par des drones",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+  },
+  {
+   "title": "Google, OpenAI et Meta lancent de nouveaux modèles",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+  },
+  {
+   "title": "Le mode vocal de ChatGPT regarde la vidéo",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+  },
+  {
+   "title": "Falcon 9 vise 24 satellites Amazon Leo",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+  },
+  {
+   "title": "Un premier booster Starship en Floride",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
+  },
+  {
+   "title": "Votre voix trahirait l'âge de votre cerveau",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+  },
+  {
+   "title": "Maigrir vite entame davantage les protéines",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
+  },
+  {
+   "title": "Un Nintendo Direct consacré au film Zelda",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/nintedo-direct-zelda-film-bande-annonce-728976"
+  },
+  {
+   "title": "Les Bleues en finale de l'Euro après prolongation",
+   "source": "Équipe de France",
+   "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-les-bleues-renversent-la-norvege-et-filent-en-finale-de-leuro"
+  },
+  {
+   "title": "Kaamelott revient avec Franck Dubosc",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237913.html"
+  }
+ ]
+}
