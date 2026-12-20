@@ -1,0 +1,242 @@
+{
+ "dateLabel": "Dimanche 20 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Iran · Ormuz",
+   "title": "Washington n'est pas près de finir la guerre en Iran",
+   "body": "Marco Rubio affirme que les États-Unis ne sont pas plus proches d'une fin de la guerre contre l'Iran, tout en jugeant le trafic pétrolier à Ormuz largement rétabli (80 % selon Al Jazeera). Le chef militaire iranien Ali Abdollahi met en garde contre un risque accru pour les troupes américaines si les combats reprennent.",
+   "why": "Les forces de sécurité iraniennes disent que quatre pétroliers ont heurté des mines dans le détroit.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/11/the_gulf/18905683-2-eng-GB/The_Gulf.jpg",
+    "credit": "ESA (Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "80 %",
+    "label": "du trafic pétrolier à Ormuz rétabli, selon Al Jazeera"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Israël · Manifestation",
+   "title": "Israël : la plus grande manifestation contre le gouvernement",
+   "body": "Des milliers de personnes ont manifesté à Tel Aviv contre le gouvernement du Premier ministre Gadi Eisenkot, en place depuis début décembre. La police dénombre 29 agents blessés et plus de 20 arrestations.",
+   "why": "Benjamin Netanyahu, désormais chef de l'opposition, a appelé par vidéo à manifester de nouveau samedi prochain.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/06/earth_from_space_eastern_mediterranean/24921267-1-eng-GB/Earth_from_Space_Eastern_Mediterranean.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "29",
+    "label": "policiers blessés, selon la police"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Yémen · Arabie saoudite",
+   "title": "Les Houthis revendiquent des frappes sur l'Arabie saoudite",
+   "body": "Les Houthis disent avoir frappé une deuxième fois une centrale électrique de la région de Jazan et appellent à évacuer les ports saoudiens de la mer Rouge. Riyad parle d'un incendie de transformateur ayant privé quelques clients d'électricité, sans blessé.",
+   "why": "Le Koweït et Bahreïn ont condamné ces attaques ; les combats se sont intensifiés au Yémen depuis le 10 décembre.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_riyadh_saudi_arabia/26376673-1-eng-GB/Earth_from_Space_Riyadh_Saudi_Arabia.jpg",
+    "credit": "ESA (Copernicus Sentinel 2024) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "3",
+    "label": "centrales de Jazan visées selon les Houthis"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Cuba · États-Unis",
+   "title": "Cuba avertit d'un « enfer sur terre » en cas d'attaque",
+   "body": "Le président Miguel Díaz-Canel dit que Cuba ne cherche pas la guerre mais se défendra, tout en se disant prêt au dialogue. Donald Trump a évoqué vendredi un changement « très spectaculaire et positif » à Cuba d'ici deux ans.",
+   "why": "Les États-Unis ont imposé un blocus pétrolier à l'île ; La Havane annonce un PIB en recul de 12 % cette année.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/09/miami_melange/23476891-2-eng-GB/Miami_melange.jpg",
+    "credit": "ESA/NASA–T. Pesquet/W. Harold / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "-12 %",
+    "label": "de PIB en 2026, selon le gouvernement cubain"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Bangladesh · Hasina",
+   "title": "Sept morts au Bangladesh lors de heurts",
+   "body": "Au moins sept personnes sont mortes et plus de 60 ont été blessées samedi lors d'affrontements entre forces de sécurité et partisans de l'ex-Première ministre Sheikh Hasina, à Gopalganj et Madaripur, selon la presse locale.",
+   "why": "Hasina, réfugiée en Inde, dit vouloir rentrer d'ici le 31 décembre.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/07/gulf_of_martaban_myanmar/23385922-1-eng-GB/Gulf_of_Martaban_Myanmar.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "7",
+    "label": "morts, 61 blessés selon Prothom Alo"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Renfe · Cyberattaque",
+   "title": "Renfe victime d'une cyberattaque, des données exposées",
+   "body": "L'opérateur ferroviaire public espagnol confirme l'accès non autorisé d'un tiers à certains systèmes, avec des données personnelles d'utilisateurs de son site compromises. L'attaque aurait débuté le 11 décembre.",
+   "why": "Renfe n'a pas précisé le nombre de personnes touchées ; aucune donnée de carte bancaire n'a été constatée.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/madrid_spain/24382831-1-eng-GB/Madrid_Spain.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Anthropic · Recherche",
+   "title": "Anthropic bride ses modèles pour la recherche en IA",
+   "body": "Le cofondateur Sam McCandlish annonce que la prochaine version d'Opus bloquera la recherche sur le pré-entraînement, avec un repli visible vers un modèle plus ancien. Anthropic invoque le risque de gains de calcul qui accéléreraient trop les modèles.",
+   "why": "Des critiques, dont Tim Sweeney et David Sacks, y voient une mesure anticoncurrentielle.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "FAA · Contrôle aérien",
+   "title": "Un lanceur d'alerte critique l'IA dans le contrôle aérien",
+   "body": "Le contrôleur Michael Rejent dit au Congrès que le déploiement hâtif de l'outil d'IA SMART déroute ses collègues, avec plusieurs cas où ses recommandations contredisaient les experts locaux.",
+   "why": "Le patron de la FAA, Bryan Bedford, voudrait que l'IA assure certaines tâches de supervision.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Astrobiologie · Mars",
+   "title": "Des tardigrades pourraient survivre 1 000 ans sur Mars",
+   "body": "Des chercheurs de Penn State ont testé près de 6 000 tardigrades déshydratés pendant 28 jours dans des conditions martiennes simulées. Protégés des UV, ils pourraient survivre plus de 1 000 ans à l'état dormant.",
+   "why": "La réactivation dans le sol martien serait bien plus difficile, et le sol simulé diffère du vrai.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24744/PIA24744.jpg",
+    "credit": "NASA/JPL-Caltech / domaine public"
+   },
+   "stat": {
+    "value": "1 000 ans",
+    "label": "de survie estimée, à l'abri des UV"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Alzheimer · IA",
+   "title": "Une IA repérerait l'Alzheimer par la parole en 1 minute",
+   "body": "Des chercheurs de Penn State développent un outil qui analyse des transcriptions de parole (mots, répétitions, fluidité) pour détecter un déclin cognitif. Il reste en développement et doit être testé en maisons de retraite.",
+   "why": "Ce n'est pas un outil clinique validé.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "< 1 min",
+    "label": "d'analyse annoncée, contre 10 à 15 min"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Epic Games Store · Noël",
+   "title": "1000xRESIST est offert sur l'Epic Games Store",
+   "body": "Le quatrième jeu gratuit du calendrier de Noël de l'Epic Games Store est 1000xRESIST, un jeu de science-fiction sur PC. Il est offert jusqu'au 21 décembre.",
+   "why": "Le calendrier compte 16 jeux gratuits au total.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2026-4-728994",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   },
+   "stat": {
+    "value": "16",
+    "label": "jeux gratuits au calendrier de Noël"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Squash · Mondiaux",
+   "title": "Les Bleus du squash vice-champions du monde",
+   "body": "La France a perdu 2-0 contre l'Égypte en finale des Mondiaux par équipes à Cheongju (Corée du Sud). Victor Crouin et Melvil Scianimanico se sont inclinés.",
+   "why": "C'est la première finale des Bleus depuis 2009 ; l'Égypte décroche un cinquième titre de suite.",
+   "source": "Équipe de France",
+   "url": "https://www.equipe-france.fr/squash/championnats-du-monde-par-equipes-2026-les-bleus-vice-champions-du-monde-apres-leur-defaite-en-finale-face-a-legypte",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_seoul_south_korea/24817240-1-eng-GB/Earth_from_Space_Seoul_South_Korea.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "0-2",
+    "label": "France – Égypte en finale"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Combiné nordique",
+   "title": "Lubin Martin signe son premier top 10 en Coupe du monde",
+   "body": "À 20 ans, le Haut-Savoyard termine 7e du Gundersen de Ramsau (Autriche), après avoir gagné trois places en ski de fond. Les six Français finissent dans les 30 premiers.",
+   "why": "Stefan Rettenegger s'impose devant le Norvégien Jens Lurås Oftebro.",
+   "source": "Équipe de France",
+   "url": "https://www.equipe-france.fr/combine-nordique/coupe-du-monde-2026-2027-septieme-a-ramsau-lubin-martin-signe-son-premier-top-10-en-coupe-du-monde",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2006/03/white_scandinavia_as_seen_by_envisat/10187859-2-eng-GB/White_Scandinavia_as_seen_by_Envisat.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "7e",
+    "label": "premier top 10 pour Lubin Martin"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Sorties",
+   "title": "Angry Birds et Rocky en salles mercredi",
+   "body": "Parmi les sorties du mercredi 23 décembre : le film d'animation Angry Birds – La grande envolée et I Play Rocky, biopic réalisé par Peter Farrelly.",
+   "why": "Une semaine de fêtes chargée pour les salles.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/agenda/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "18 h",
+     "Finale de l'Euro de handball féminin : France – Allemagne"
+    ],
+    [
+     "Demain",
+     "Fin de la gratuité de 1000xRESIST sur l'Epic Games Store"
+    ]
+   ]
+  }
+ ]
+}
