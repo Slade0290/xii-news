@@ -1,0 +1,284 @@
+{
+ "dateLabel": "Lundi 21 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Iran · Ormuz",
+   "title": "Deux pétroliers touchent des mines à Ormuz",
+   "body": "Les forces iraniennes affirment que deux pétroliers de plus ont heurté des mines et pris feu dans le détroit d'Ormuz dimanche. Le ministre Abbas Araghchi assure que l'Iran ne pliera pas face aux sanctions américaines.",
+   "why": "Le détroit d'Ormuz est un passage clé du pétrole mondial.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Malaisie · Politique",
+   "title": "La coalition BN lâche le gouvernement Anwar",
+   "body": "Le Barisan Nasional, mené par Ahmad Zahid Hamidi, annonce retirer tous ses ministres du gouvernement du Premier ministre Anwar Ibrahim. Ce dernier garde une courte majorité grâce à 13 députés d'opposition et indépendants.",
+   "why": "Sans le BN, Anwar n'a plus les deux tiers requis pour réviser la Constitution ; des législatives anticipées sont possibles.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss073e0763824/iss073e0763824~large.jpg",
+    "credit": "NASA / domaine public"
+   },
+   "stat": {
+    "value": "13",
+    "label": "députés d'opposition et indépendants promettent de le soutenir"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Liban · Hezbollah",
+   "title": "Fusillade à Beyrouth après un rassemblement du Hezbollah",
+   "body": "Une fusillade a fait un mort et 23 blessés à Beyrouth à la sortie d'un grand rassemblement de partisans du Hezbollah. Le président Joseph Aoun rejette l'idée que Washington ou Riyad dicteraient ses décisions.",
+   "why": "Le chef du Hezbollah, Naim Qassem, promet de poursuivre les manifestations tant que ses demandes ne sont pas satisfaites.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss063e067994/iss063e067994~large.jpg",
+    "credit": "NASA / domaine public"
+   },
+   "stat": {
+    "value": "23",
+    "label": "blessés dans la fusillade de Beyrouth"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · Russie",
+   "title": "Zaporijjia frappée, des trêves prévues à Noël",
+   "body": "Selon Volodymyr Zelensky, des attaques russes ont tué 4 personnes et fait 65 blessés à Zaporijjia. Moscou et Kiev ont convenu de trêves de trois jours du 24 au 26 décembre, puis du 6 au 8 janvier.",
+   "why": "Kiev a aussi visé le pont de Crimée, dont la circulation a été suspendue selon le responsable russe Sergueï Axionov.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "65",
+    "label": "blessés à Zaporijjia, selon Zelensky"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis · Défense",
+   "title": "Le Sénat bloque le budget de défense",
+   "body": "Un vote de procédure sur la loi de défense (NDAA, 1 150 Md$) échoue par 56 voix contre 42, soit 4 de moins que les 60 requises. C'est le quatrième rejet au Congrès ce mois-ci, après trois votes à la Chambre.",
+   "why": "La loi est adoptée chaque année depuis 1961 ; les démocrates veulent encadrer le financement de la guerre en Iran.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "56-42",
+    "label": "vote sur la loi de défense, 60 voix requises"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Icahn Enterprises · Dette",
+   "title": "Carl Icahn passe sous le milliard de dollars",
+   "body": "À 90 ans, l'investisseur voit sa fortune, jadis d'environ 25 Md$, tomber sous 1 Md$. Icahn Enterprises a moins de 1 Md$ de liquidités pour environ 4 Md$ de dettes, et Moody's a encore abaissé sa note.",
+   "why": "Le groupe doit rembourser 1,4 Md$ d'obligations en mai ; son fils Brett a démissionné cette semaine.",
+   "source": "Business Standard (NYT)",
+   "url": "https://www.business-standard.com/world-news/carl-icahn-s-fortune-falls-below-1-bn-as-his-empire-faces-collapse-126122000820_1.html",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "< 1 Md$",
+    "label": "fortune de Carl Icahn, contre 25 Md$ à son pic"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Sénat US · Puces IA",
+   "title": "Le Sénat resserre l'export de puces IA",
+   "body": "Le Sénat américain a adopté à l'unanimité un texte qui bloquerait l'export des puces d'IA les plus puissantes vers des adversaires comme la Chine ou l'Iran, et imposerait de suivre leur localisation. La Chambre pourrait s'en saisir lundi.",
+   "why": "Il reprend l'AI Overwatch Act, le Chip Security Act et le Match Act, issus d'une loi de défense bloquée.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA / Ames / Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Boston Dynamics · Atlas",
+   "title": "Atlas réussit 98 % d'un test chez Hyundai",
+   "body": "Le robot humanoïde Atlas a mené à bien 98 % d'un essai de tri de pièces automobiles dans l'usine Hyundai de Géorgie, en une semaine de test. Il reste environ deux fois trop lent, avec une intervention humaine toutes les 20 minutes.",
+   "why": "Boston Dynamics vise la préparation à la production en 2027 et un déploiement chez Hyundai dès 2028.",
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA / JSC / domaine public"
+   },
+   "stat": {
+    "value": "98 %",
+    "label": "de l'essai de tri de pièces réussi"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ariane 6 · Kourou",
+   "title": "Ariane 6 retente Metop-SGB1 cette nuit",
+   "body": "Après des reports (anomalie au sol le 17 décembre, vents en altitude le 19), Arianespace vise un lancement lundi à 21 h 36 heure de Kourou, soit 1 h 36 dans la nuit de lundi à mardi à Paris. Le satellite météo ira en orbite polaire à 800 km.",
+   "why": "Metop-SGB1 est un satellite européen de prévision météo et de suivi du climat, opéré par EUMETSAT.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA17099/PIA17099~orig.jpg",
+    "credit": "NASA / JPL / ASTER Science Team / domaine public"
+   },
+   "stat": {
+    "value": "1 h 36",
+    "label": "heure de Paris du lancement prévu, mardi 22 décembre"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Starship",
+   "title": "Starship : le vol 16 reporté après une fuite",
+   "body": "Le lancement du vol 16 de Starship, prévu dimanche à 21 h 01 UTC depuis Starbase, a été annulé à cause d'une fuite dans le système de propergol. La mission devait durer 22 h 30 et déployer 24 satellites Starlink V3.",
+   "why": "Nouvelle date de lancement non communiquée à ce stade.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1600px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Steve Jurvetson / CC BY 2.0 via Wikimedia Commons"
+   },
+   "stat": {
+    "value": "24",
+    "label": "satellites Starlink V3 prévus au programme"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Nutrition · Obésité",
+   "title": "Maigrir trop vite fait perdre plus de protéines",
+   "body": "Dans une petite étude sur 18 hommes obèses, un régime très hypocalorique entraînait une perte de protéines de 8,5 % du poids perdu, contre 4,2 % avec un régime hypocalorique modéré, au début de l'amaigrissement.",
+   "why": "Étude de l'Institut Rowett parue dans Clinical Nutrition ; échantillon réduit et uniquement masculin.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "8,5 %",
+    "label": "de protéines dans le poids perdu, régime très strict"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Abeilles · Parasite",
+   "title": "Le sperme d'abeille protège contre un parasite",
+   "body": "Des chercheurs de l'Université de Californie à Riverside ont analysé 165 composés et identifié trois acides antifongiques (benzoïque, citrique, oxalique) et une protéine. En labo, des abeilles supplémentées avaient environ 73 % d'infection en moins.",
+   "why": "Résultats obtenus en laboratoire uniquement, pas encore testés en ruche (PNAS).",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_blooming_california/24853620-1-eng-GB/Earth_from_Space_Blooming_California.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "-73 %",
+    "label": "d'infection chez les abeilles supplémentées, en labo"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Nintendo · Switch 2",
+   "title": "Switch 2 : jusqu'à -98 % sur les jeux",
+   "body": "Les promotions festives de l'eShop durent jusqu'au 10 janvier 2027, avec une seconde vague dès le 31 décembre. Hogwarts Legacy passe à 5,99 € au lieu de 59,99 €, Resident Evil Requiem à 39,99 €.",
+   "why": "AAA Games Ultimate Collection est à 1,99 € au lieu de 79,99 €.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/nintendo-switch-2-promos-festives-2026-728971",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/10/kyoto_and_osaka/17836143-2-eng-GB/Kyoto_and_Osaka.jpg",
+    "credit": "ESA (Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "-98 %",
+    "label": "sur AAA Games Ultimate Collection"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Liga · Barça",
+   "title": "Barcelone, à dix, domine la Real Sociedad 3-0",
+   "body": "Réduit à dix dès la 37e minute après l'exclusion de Gerard Martin, le Barça s'impose 3-0 au Camp Nou, avec un doublé de Raphinha et un but de João Cancelo (51e).",
+   "why": "Le Barça compte désormais 11 points d'avance en tête de la Liga.",
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/06/barcelona_spain/22069144-1-eng-GB/Barcelona_Spain.jpg",
+    "credit": "ESA (Copernicus Sentinel 2017) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "3-0",
+    "label": "Barcelone - Real Sociedad"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Cricket · Inde",
+   "title": "L'Inde remporte la série face au Sri Lanka",
+   "body": "Au troisième match, à Ahmedabad, l'Inde bat le Sri Lanka par neuf guichets en poursuivant 312 runs, avec 16 balles d'avance. Shubman Gill (172 non éliminé) et Virat Kohli (107 non éliminé) font la différence.",
+   "why": "L'Inde remporte la série 2-1.",
+   "source": "Al Jazeera (AFP)",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss073e0685684/iss073e0685684~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Séries · Disney+",
+   "title": "Disney+ : Ahsoka saison 2 le 20 janvier",
+   "body": "Disney+ détaille ses sorties de janvier 2027 : Wedding Nightmare, deuxième partie, le 8 janvier, et Star Wars : Ahsoka saison 2 le 20 janvier.",
+   "why": "Gameblog décrit Ahsoka comme une suite très attendue depuis trois ans.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/geek/ed/news/disney-plus-toutes-sorties-confirmees-janvier-2027-728975",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   },
+   "stat": {
+    "value": "20 janv.",
+    "label": "date de Star Wars : Ahsoka saison 2"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Lundi",
+     "La Chambre des représentants pourrait voter les contrôles d'export de puces IA"
+    ],
+    [
+     "Lundi",
+     "Le Barisan Nasional retire ses ministres du gouvernement malaisien"
+    ],
+    [
+     "1 h 36",
+     "Ariane 6 vise Metop-SGB1 (nuit de lundi à mardi, heure de Paris)"
+    ]
+   ]
+  }
+ ]
+}
