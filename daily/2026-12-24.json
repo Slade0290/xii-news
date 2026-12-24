@@ -1,0 +1,286 @@
+{
+ "dateLabel": "Jeudi 24 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "ONU · Succession",
+   "title": "L'ONU nomme une secrétaire générale par intérim",
+   "body": "La Guyanienne Catherine Pollard, 66 ans, a prêté serment mercredi pour deux mois à partir du 1er janvier. Le Conseil de sécurité n'a pas réussi à désigner le successeur de Guterres en 11 votes depuis juillet.",
+   "why": "Elle sera la première femme à diriger l'ONU en 81 ans.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+   "stat": {
+    "value": "11",
+    "label": "votes sans succès au Conseil de sécurité depuis juillet"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flags_onu_geneva2.jpg",
+    "credit": "Yann Forget / CC BY-SA 2.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Irak · Pétrole",
+   "title": "L'Irak suspend ses exportations de pétrole",
+   "body": "Trois pétroliers ont été touchés par des drones près du port de Bassora, selon un responsable irakien de la sécurité. Le pays n'a pas pu exporter de pétrole mercredi.",
+   "why": "Le pétrole représente environ 90 % des revenus de l'État irakien.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+   "stat": {
+    "value": "90 %",
+    "label": "des revenus de l'État irakien viennent du pétrole"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/11/the_gulf/18905683-2-eng-GB/The_Gulf.jpg",
+    "credit": "ESA (Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Iran · Israël",
+   "title": "Trump exclut une offensive immédiate contre l'Iran",
+   "body": "Après sa rencontre mardi à Mar-a-Lago avec le Premier ministre israélien Gadi Eisenkot, Donald Trump dit qu'aucune offensive conjointe n'est prévue pour l'instant. Il n'envisage pas d'aide militaire à Israël après l'accord actuel, qui expire en 2028.",
+   "why": "C'était le premier voyage à l'étranger d'Eisenkot depuis son entrée en fonction.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/President%27s_Park_(The_White_House_WHHO8571.jpg/1600px-President%27s_Park_(The_White_House_WHHO8571.jpg",
+    "credit": "National Park Service / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Gaza · Sécurité",
+   "title": "Une force internationale à Gaza d'ici février",
+   "body": "Josh Gruenbaum, conseiller du Conseil de la paix soutenu par les États-Unis, annonce le déploiement de la force de stabilisation d'ici février 2027. Il lie la reconstruction au désarmement du Hamas, que le Hamas critique.",
+   "why": "Des pays de la région ont promis plus de 10 Md$ pour la reconstruction.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+   "stat": {
+    "value": "+10 Md$",
+    "label": "promis par des pays de la région pour la reconstruction"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/06/earth_from_space_eastern_mediterranean/24921267-1-eng-GB/Earth_from_Space_Eastern_Mediterranean.jpg",
+    "credit": "ESA (Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Anglo American · Chili",
+   "title": "Le Chili ferme la mine de cuivre Los Bronces",
+   "body": "Le régulateur minier a ordonné mercredi l'arrêt de la mine d'Anglo American, près de Santiago, après des rejets dans un affluent du Mapocho entre fin novembre et le 19 décembre.",
+   "why": "Les rivières touchées contribuent à l'eau potable de plus de 7 millions d'habitants.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+   "stat": {
+    "value": "164 000 t",
+    "label": "de cuivre produites en 2025, au minimum"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/12/earth_from_space_pariacaca_mountain_range_peru/27027349-1-eng-GB/Earth_from_Space_Pariacaca_Mountain_Range_Peru.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Wall Street · Dow Jones",
+   "title": "Le Dow Jones repasse au-dessus de 50 000",
+   "body": "Mercredi 23 décembre, le Dow Jones termine à 50 106,46 points (+0,65 %), le S&P 500 gagne 0,8 % et le Nasdaq 1,1 %. Nvidia rebondit de 4,4 % après sa chute de la veille.",
+   "why": "La Bourse de New York ferme à 13 h jeudi (heure locale) et reste fermée vendredi.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "stat": {
+    "value": "50 106",
+    "label": "points : clôture du Dow Jones"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Roblox · FTC",
+   "title": "La FTC attaque Roblox en justice",
+   "body": "La FTC, avec la Pennsylvanie et l'Utah, accuse Roblox et son PDG de tromper les parents sur la protection des enfants, notamment sur le chat. La plainte a été déposée lundi dans l'Utah.",
+   "why": "Roblox conteste et affirme avoir été parmi les premiers à exiger une vérification d'âge avant le chat.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Congrès · Puces IA",
+   "title": "Le Congrès vote les contrôles d'export de puces IA",
+   "body": "Le Sénat a adopté le texte à l'unanimité dimanche 20 décembre, la Chambre par 331 voix contre 0 lundi. Il réunit trois lois sur l'exportation de puces et d'équipements d'IA.",
+   "why": "Le texte attend désormais la signature de Donald Trump.",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp",
+   "stat": {
+    "value": "331-0",
+    "label": "votes à la Chambre des représentants"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Meta · WhatsApp · Inde",
+   "title": "Meta Muse sur WhatsApp visé en Inde",
+   "body": "Une association indienne demande à l'autorité de la concurrence de bloquer Muse sur WhatsApp tant que les assistants IA concurrents en sont exclus. Sa plainte fait 505 pages.",
+   "why": "L'Inde est le premier marché de WhatsApp, avec plus de 500 millions d'utilisateurs.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "stat": {
+    "value": "500 M",
+    "label": "d'utilisateurs de WhatsApp en Inde, au minimum"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Cognition · Devin",
+   "title": "Devin, l'agent de code, arrive sur iPhone",
+   "body": "Cognition lance l'application iOS de Devin : démarrer des sessions, recevoir des notifications et fusionner des pull requests depuis le mobile. Elle est gratuite, avec des abonnements à 25,99 et 259,99 $ par mois.",
+   "why": "Cognition annonce plus de 1,4 Md$ de revenu annualisé.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+   "cat": "robot",
+   "kicker": "Figure · Humanoïdes",
+   "title": "Figure met 400 humanoïdes au lave-vaisselle",
+   "body": "L'entreprise a ouvert The Loop : 400 robots Figure 03 s'entraînent jour et nuit à charger un lave-vaisselle. Leurs essais remontent toutes les cinq minutes pour mettre à jour le modèle.",
+   "why": "Figure n'a publié ni taux de réussite ni date de démarrage.",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning",
+   "stat": {
+    "value": "400",
+    "label": "robots Figure 03 en entraînement"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA / JSC / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Lucid · Uber · Robotaxis",
+   "title": "Lucid livre ses premiers robotaxis Gravity",
+   "body": "Lucid a expédié en Californie un premier lot de robotaxis Gravity pour Uber et Nuro. Le lancement public, avec trajets gratuits, est prévu au premier trimestre 2027.",
+   "why": "Lucid vise 10 000 Gravity pour Uber et une production en série en 2028.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Starship",
+   "title": "Starship : vaisseau et booster rattrapés",
+   "body": "Après le 16e vol lancé lundi 21 décembre, SpaceX a rattrapé le booster puis le vaisseau avec la même tour au Texas, une première.",
+   "why": "SpaceX n'a pas annoncé de date pour réutiliser les deux étages.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "stat": {
+    "value": "2 sur 2",
+    "label": "étages rattrapés par la tour en deux jours"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1600px-SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "credit": "Steve Jurvetson / CC BY 2.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Santé · Cœur",
+   "title": "Statines chez les jeunes : un bénéfice possible",
+   "body": "Une étude de Hong Kong sur 19 900 adultes de 18 à 39 ans à haut risque associe la prise continue de statines à moins d'événements cardiovasculaires majeurs sur cinq ans.",
+   "why": "Étude observationnelle : elle ne prouve pas la causalité, et le risque de myopathie augmente légèrement.",
+   "source": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/12/261223070714.htm",
+   "stat": {
+    "value": "19 900",
+    "label": "jeunes adultes suivis"
+   },
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Kenya · Ebola",
+   "title": "Le Kenya est déclaré libre d'Ebola",
+   "body": "Le ministère kényan de la Santé a annoncé mercredi 42 jours sans nouveau cas. Le pays avait enregistré 9 cas, dont 2 décès, depuis le 6 octobre.",
+   "why": "La surveillance renforcée se poursuit pendant 90 jours.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+   "stat": {
+    "value": "42 jours",
+    "label": "sans nouveau cas"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Hollow Knight · Silksong",
+   "title": "Silksong : Steelslayer, extension gratuite en 2027",
+   "body": "Team Cherry annonce Steelslayer, deuxième extension gratuite de Hollow Knight: Silksong, avec de nouveaux boss et outils. Elle suit Sea of Sorrow, sortie le 11 décembre.",
+   "why": "L'extension sera gratuite pour tous les joueurs.",
+   "source": "Game Informer",
+   "url": "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Boxe · Dubaï",
+   "title": "Jake Paul affronte Cédric Doumbé ce soir",
+   "body": "Le combat de boxe Most Valuable Promotions à Dubaï est l'affiche du jour, à 20 h heure de Paris, en direct sur DAZN.",
+   "why": "Aucun match de football n'est annoncé en direct ce 24 décembre.",
+   "source": "Matchs.tv",
+   "url": "https://matchs.tv/jour/24-decembre/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/abu_dhabi/22040628-1-eng-GB/Abu_Dhabi.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Sorties",
+   "title": "Jumanji et Angry Birds arrivent en salles",
+   "body": "Deux films sont sortis mercredi 23 décembre : Jumanji : Bienvenue dans notre monde, de Jake Kasdan (2 h 01), avec Dwayne Johnson, Jack Black et Kevin Hart, et Angry Birds : La grande envolée.",
+   "why": "Angry Birds : La grande envolée est un film d'animation familial de 1 h 38.",
+   "source": "Pathé",
+   "url": "https://www.pathe.fr/films/jumanji-bienvenue-dans-notre-monde-43166",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "4 h 00",
+     "NBA : Lakers – Nuggets (Prime Video)"
+    ],
+    [
+     "19 h 00",
+     "Wall Street ferme à 13 h, heure de New York"
+    ],
+    [
+     "20 h 00",
+     "Boxe à Dubaï : Jake Paul face à Cédric Doumbé (DAZN)"
+    ]
+   ]
+  }
+ ]
+}
