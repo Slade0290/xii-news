@@ -1,0 +1,98 @@
+{
+ "dateLabel": "Jeudi 24 décembre 2026",
+ "carousel": [
+  "post_01.jpg",
+  "post_02.jpg",
+  "post_03.jpg",
+  "post_04.jpg",
+  "post_05.jpg",
+  "post_06.jpg",
+  "post_07.jpg",
+  "post_08.jpg",
+  "post_09.jpg",
+  "post_10.jpg",
+  "post_11.jpg",
+  "post_12.jpg",
+  "post_13.jpg"
+ ],
+ "stories": [
+  "story_01.jpg",
+  "story_02.jpg",
+  "story_03.jpg",
+  "story_04.jpg",
+  "story_05.jpg",
+  "story_06.jpg",
+  "story_07.jpg",
+  "story_08.jpg",
+  "story_09.jpg",
+  "story_10.jpg",
+  "story_11.jpg",
+  "story_12.jpg"
+ ],
+ "caption": "XII NEWS · Jeudi 24 décembre 2026\nLe monde en 12 infos ce matin. Swipe 👉\n\n01 · BREAKING : L'ONU nomme une secrétaire générale par intérim\n   Source : Euronews (euronews.com)\n02 · BREAKING : L'Irak suspend ses exportations de pétrole\n   Source : Al Jazeera (aljazeera.com)\n03 · GÉOPOLITIQUE : Trump exclut une offensive immédiate contre l'Iran\n   Source : Euronews (euronews.com)\n04 · GÉOPOLITIQUE : Une force internationale à Gaza d'ici février\n   Source : Al Jazeera (aljazeera.com)\n05 · ENTREPRISES : Le Chili ferme la mine de cuivre Los Bronces\n   Source : Al Jazeera (aljazeera.com)\n06 · IA : Le Congrès vote les contrôles d'export de puces IA\n   Source : Fox News (foxnews.com)\n07 · ROBOTIQUE : Figure met 400 humanoïdes au lave-vaisselle\n   Source : Humanoids Daily (humanoidsdaily.com)\n08 · ESPACE : Starship : vaisseau et booster rattrapés\n   Source : TechCrunch (techcrunch.com)\n09 · SCIENCE & SANTÉ : Statines chez les jeunes : un bénéfice possible\n   Source : ScienceDaily (sciencedaily.com)\n10 · JEUX VIDÉO : Silksong : Steelslayer, extension gratuite en 2027\n   Source : Game Informer (gameinformer.com)\n11 · SPORT : Jake Paul affronte Cédric Doumbé ce soir\n   Source : Matchs.tv (matchs.tv)\n12 · CULTURE & CINÉ : Jumanji et Angry Birds arrivent en salles\n   Source : Pathé (pathe.fr)\n\n🔗 Les liens de toutes les sources sont en commentaire\n📲 Version longue : lien en bio\n🤖 Brief préparé avec l'aide d'une IA, chaque info est sourcée.\n\n#xiinews #actu #revuedepresse #geopolitique #tech #IA #robotique #espace #science #jeuxvideo #sport #cinema",
+ "comments": [
+  "🔗 Sources du jour\n01 · Euronews : https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general\n02 · Al Jazeera : https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports\n03 · Euronews : https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot\n04 · Al Jazeera : https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official\n05 · Al Jazeera : https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis\n06 · Fox News : https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp\n07 · Humanoids Daily : https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning\n08 · TechCrunch : https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/\n09 · ScienceDaily : https://sciencedaily.com/releases/2026/12/261223070714.htm\n10 · Game Informer : https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year\n11 · Matchs.tv : https://matchs.tv/jour/24-decembre/\n12 · Pathé : https://www.pathe.fr/films/jumanji-bienvenue-dans-notre-monde-43166"
+ ],
+ "sources": [
+  {
+   "title": "L'ONU nomme une secrétaire générale par intérim",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+  },
+  {
+   "title": "L'Irak suspend ses exportations de pétrole",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+  },
+  {
+   "title": "Trump exclut une offensive immédiate contre l'Iran",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot"
+  },
+  {
+   "title": "Une force internationale à Gaza d'ici février",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+  },
+  {
+   "title": "Le Chili ferme la mine de cuivre Los Bronces",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+  },
+  {
+   "title": "Le Congrès vote les contrôles d'export de puces IA",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp"
+  },
+  {
+   "title": "Figure met 400 humanoïdes au lave-vaisselle",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning"
+  },
+  {
+   "title": "Starship : vaisseau et booster rattrapés",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+  },
+  {
+   "title": "Statines chez les jeunes : un bénéfice possible",
+   "source": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/12/261223070714.htm"
+  },
+  {
+   "title": "Silksong : Steelslayer, extension gratuite en 2027",
+   "source": "Game Informer",
+   "url": "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year"
+  },
+  {
+   "title": "Jake Paul affronte Cédric Doumbé ce soir",
+   "source": "Matchs.tv",
+   "url": "https://matchs.tv/jour/24-decembre/"
+  },
+  {
+   "title": "Jumanji et Angry Birds arrivent en salles",
+   "source": "Pathé",
+   "url": "https://www.pathe.fr/films/jumanji-bienvenue-dans-notre-monde-43166"
+  }
+ ]
+}
