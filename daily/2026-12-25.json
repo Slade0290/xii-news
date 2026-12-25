@@ -1,0 +1,295 @@
+{
+ "dateLabel": "Vendredi 25 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Iran · Ormuz",
+   "title": "Selon l'Iran, 14 pétroliers ont heurté des mines",
+   "body": "L'armée iranienne affirme que deux pétroliers de plus ont touché des mines à l'est du détroit d'Ormuz, soit 14 incidents en deux jours. Washington dément.",
+   "why": "Le détroit voit passer une grande part du pétrole mondial : un risque pour les prix et la sécurité maritime.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "stat": {
+    "value": "14",
+    "label": "incidents en deux jours, selon l'armée iranienne"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Chine",
+   "title": "Washington et Pékin prolongent leur trêve commerciale",
+   "body": "Les deux pays repoussent l'expiration de la trêve au 10 juillet 2027, au lieu du 10 janvier. Pékin a confirmé jeudi l'annonce faite par les États-Unis.",
+   "why": "Cela évite un retour immédiat des droits de douane élevés entre les deux premières économies.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "stat": {
+    "value": "10 juil. 2027",
+    "label": "nouvelle échéance de la trêve"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Serbie · Gouvernement",
+   "title": "Un ex-banquier central chargé de former le gouvernement",
+   "body": "Dejan Soskic, 59 ans, ancien gouverneur de la banque centrale, a été désigné par le mouvement étudiant. Le président par intérim lui a demandé de former l'exécutif.",
+   "why": "La liste étudiante, victorieuse le 25 octobre, détient 140 des 250 sièges du Parlement.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
+   "stat": {
+    "value": "140/250",
+    "label": "sièges de la liste étudiante au Parlement"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/prague_czech_republic/24383011-1-eng-GB/Prague_Czech_Republic.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Malaisie · Politique",
+   "title": "Le roi ordonne aux ministres démissionnaires de rester",
+   "body": "Le palais demande aux ministres partis cette semaine de rester en poste. Le parti Barisan Nasional a quitté la coalition lundi et réclame des élections anticipées.",
+   "why": "Le Premier ministre Anwar Ibrahim affirme garder 126 députés sur 218.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss073e0763824/iss073e0763824~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · SpaceX",
+   "title": "SpaceX dit avoir bridé Starlink en Ukraine",
+   "body": "SpaceX invoque un usage non autorisé de drones sur des terminaux grand public. Kyiv conteste et affirme n'avoir jamais été prévenu d'un abus.",
+   "why": "Starlink est un outil de communication clé pour l'armée ukrainienne.",
+   "source": "Al Jazeera (AP, Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+   "stat": {
+    "value": "129 km/h",
+    "label": "vitesse par défaut fixée par SpaceX, selon l'entreprise"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Meta · Pays-Bas",
+   "title": "Un tribunal néerlandais interdit les lunettes de Meta",
+   "body": "Le tribunal d'Amsterdam interdit leur vente aux Pays-Bas pour risque d'atteinte à la vie privée. Meta fera appel.",
+   "why": "Une astreinte de 100 000 € par jour est prévue à partir du 18 janvier, plafonnée à 10 M€.",
+   "source": "Al Jazeera (AP, Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "stat": {
+    "value": "100 000 €",
+    "label": "d'astreinte par jour, dès le 18 janvier"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2019/10/the_netherlands/20813141-1-eng-GB/The_Netherlands.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "EssilorLuxottica",
+   "title": "EssilorLuxottica rachète le canadien New Look Vision",
+   "body": "Le groupe ajoute près de 500 magasins en Amérique du Nord. New Look a réalisé environ 380 millions d'euros de chiffre d'affaires en 2025. Prix non communiqué.",
+   "why": "Finalisation attendue au second semestre 2027 : le géant des lunettes renforce son réseau de distribution.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+   "stat": {
+    "value": "~500",
+    "label": "magasins ajoutés au Canada et aux États-Unis"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/150000/150754/iss066e138984_lrg.jpg",
+    "credit": "NASA Earth Observatory / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Persuasion",
+   "title": "5 minutes de chatbot font changer d'avis",
+   "body": "Dans une expérience menée auprès de 1 730 Américains, près d'un participant sur trois a abandonné une croyance fausse après un échange avec un chatbot basé sur GPT-4o.",
+   "why": "Le robot convainc davantage quand on le prend pour un expert humain.",
+   "source": "ScienceDaily (PNAS Nexus)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "stat": {
+    "value": "29 %",
+    "label": "des participants ont abandonné leur croyance fausse"
+   },
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA / Ames / Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Apps · MCP",
+   "title": "Things s'ouvre à ChatGPT et Claude",
+   "body": "L'application de tâches Things prend en charge le protocole MCP en bêta publique, avec un serveur local et un serveur cloud. Claude, ChatGPT et Grok sont cités.",
+   "why": "Les assistants IA peuvent créer et modifier des tâches directement dans l'app.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss074e0437596/iss074e0437596~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "AXIBO · Humanoïde",
+   "title": "AXLE, humanoïde sur roues à 30 000 $",
+   "body": "Le Canadien AXIBO présente AXLE : 160 cm, 55 kg, deux bras et trois heures d'autonomie. Encore au stade de prototype, il vise la recherche.",
+   "why": "Disponibilité visée au premier trimestre 2027, pour les développeurs et les labos.",
+   "source": "Humanoid.guide",
+   "url": "https://humanoid.guide/welcome-axle/",
+   "stat": {
+    "value": "30 000 $",
+    "label": "prix annoncé, disponibilité visée T1 2027"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA / JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ISS · Sortie",
+   "title": "Sortie d'urgence sur l'ISS pour changer une pompe",
+   "body": "Anil Menon et Joshua Kutryk ont réalisé jeudi la première sortie pour remplacer une pompe de refroidissement tombée en panne lundi. Un connecteur coincé a compliqué le travail.",
+   "why": "Une deuxième sortie est prévue samedi 26 décembre pour installer la pompe de rechange.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+   "stat": {
+    "value": "10e",
+    "label": "sortie extravéhiculaire de l'année sur l'ISS"
+   },
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/08/iss073e0420568orig.jpg",
+    "credit": "NASA / Nichole Ayers / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Santé · Fibres",
+   "title": "Les fibres font baisser la tension, voici pourquoi",
+   "body": "Des chercheurs de Monash montrent, chez la souris, que les fibres acidifient le côlon : des lymphocytes T détectent le signal et freinent l'inflammation qui fait monter la tension.",
+   "why": "Piste pour de futurs traitements de l'hypertension ; résultats précliniques, publiés dans Nature Cardiovascular Research.",
+   "source": "ScienceDaily (Monash)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Epic Games Store",
+   "title": "Sea of Stars offert sur l'Epic Games Store",
+   "body": "Le RPG au tour par tour Sea of Stars : Sunset Edition est le neuvième jeu gratuit de Noël. Il est à récupérer les 24 et 25 décembre, dès 17 h.",
+   "why": "Dernier cadeau de la série de jeux gratuits de fin d'année.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2026-9-729218",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "PlayStation · PS Plus",
+   "title": "Astro Bot rejoint le PS Plus Extra",
+   "body": "Le jeu de Team Asobi, primé aux Game Awards 2024, est inclus ce mois-ci dans PS Plus Extra et Premium.",
+   "why": "Sans supplément pour les abonnés ; la démo Astro's Playroom reste gratuite sur PS5.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-extra-premium-astro-bot-meilleur-jeu-ps5-dispo-728894",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "NBA · Noël",
+   "title": "Wembanyama et les Spurs défient les Knicks",
+   "body": "Le match de Noël Spurs-Knicks est programmé à 18 h 10 (heure de Paris) sur beIN Sports 1. Victor Wembanyama tourne à 31,6 points et 12,7 rebonds de moyenne.",
+   "why": "Les deux équipes s'étaient affrontées en finale NBA 2026.",
+   "source": "Echos du Net",
+   "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match",
+   "stat": {
+    "value": "18 h 10",
+    "label": "coup d'envoi, heure de Paris"
+   },
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/87000/87299/iss046e005093.jpg",
+    "credit": "NASA (ISS046-E-5093) / domaine public"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "HBO Max · Série",
+   "title": "Harry Potter, la série, arrive aujourd'hui",
+   "body": "« Harry Potter à l'école des sorciers » débute sur HBO Max en France ce vendredi à 9 h, avec deux premiers épisodes. Les suivants arriveront chaque semaine dès le 4 janvier.",
+   "why": "Abonnements à 6,99 €, 10,99 € ou 15,99 € par mois, tous incluant la série.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238774.html",
+   "stat": {
+    "value": "9 h",
+    "label": "mise en ligne des 2 premiers épisodes"
+   },
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (données Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Box-office",
+   "title": "Jumanji 4 signe un record de démarrage",
+   "body": "« Jumanji : Bienvenue dans notre monde » réalise 159 159 entrées pour ses débuts en France, le meilleur départ de la saga. Angry Birds suit avec 40 749 entrées.",
+   "why": "C'est un meilleur début que Next Level (103 369) et Welcome to the Jungle (102 547).",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238819.html",
+   "stat": {
+    "value": "159 159",
+    "label": "entrées en première période, source CBO"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "body": "",
+   "why": "",
+   "list": [
+    [
+     "9 h",
+     "Harry Potter, la série, sur HBO Max"
+    ],
+    [
+     "17 h",
+     "Sea of Stars gratuit sur l'Epic Games Store"
+    ],
+    [
+     "18 h 10",
+     "NBA : Spurs-Knicks, puis Celtics-Heat à 20 h 40 et Lakers-76ers à 23 h 10"
+    ]
+   ]
+  }
+ ]
+}
