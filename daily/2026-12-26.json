@@ -1,0 +1,208 @@
+{
+ "dateLabel": "Samedi 26 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine · Russie",
+   "title": "Missiles sur Kyiv dès la fin de la trêve",
+   "body": "Environ une heure après l'expiration de la trêve de Noël de 48 heures, le maire Vitali Klitschko a signalé une attaque de missiles balistiques sur Kyiv. Une infrastructure a été touchée, avec des coupures d'eau et d'électricité signalées.",
+   "why": "Deux autres trêves de 48 heures sont prévues, à partir du 30 décembre et du 5 janvier.",
+   "stat": {
+    "value": "48 h",
+    "label": "durée de la trêve de Noël, expirée à 23 h 01 à Kyiv"
+   },
+   "source": "Al Jazeera (AFP, Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Iran · Ormuz",
+   "title": "Deux pétroliers en feu près d'Ormuz, dit Téhéran",
+   "body": "La marine iranienne affirme que deux pétroliers ont heurté des mines à l'est du détroit d'Ormuz et brûlent. Une frappe aérienne a aussi touché un navire au port yéménite de Ras Isa, tenu par les Houthis.",
+   "why": "La guerre en Iran continue de menacer la navigation dans le Golfe.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Cuba · États-Unis",
+   "title": "Un navire de guerre américain près de Cuba",
+   "body": "Des passagers d'un paquebot ont filmé l'USS Hershel « Woody » Williams à 12 km des côtes cubaines ; Reuters dit avoir vérifié la vidéo. Donald Trump dit qu'il décidera d'ici deux semaines environ d'une éventuelle action militaire.",
+   "why": "Trinidad-et-Tobago a annoncé retirer son personnel diplomatique de Cuba.",
+   "stat": {
+    "value": "12 km",
+    "label": "distance du navire américain aux côtes cubaines"
+   },
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss055e005471/iss055e005471~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Japon · États-Unis",
+   "title": "Tokyo relève l'aide aux troupes américaines",
+   "body": "Le Japon engage un record de 1 660 milliards de yens (10,25 Md$) sur cinq ans, de 2027 à 2031, pour accueillir les forces américaines, contre 1 100 milliards pour la période précédente.",
+   "why": "Washington avait d'abord demandé jusqu'à 3 000 milliards de yens.",
+   "stat": {
+    "value": "10,25 Md$",
+    "label": "soutien record sur cinq ans aux troupes américaines"
+   },
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/02/earth_from_space_tokyo_japan/26591205-1-eng-GB/Earth_from_Space_Tokyo_Japan.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2024) / CC BY 4.0"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Irak · Armes",
+   "title": "Bagdad veut reprendre le contrôle des armes",
+   "body": "Le Premier ministre Ali al-Zaidi dit que les forces de sécurité seront présentes dans tout l'Irak. Son gouvernement vise à régler la question des armes hors contrôle d'ici six mois.",
+   "why": "Il veut aussi séparer les factions des Forces de mobilisation populaire.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/sts060-92-082/sts060-92-082~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Glovo · Uber Eats",
+   "title": "Grève des livreurs en Espagne à Noël",
+   "body": "Le syndicat CC.OO. a appelé à 33 heures de grève, jusqu'à 9 h samedi, chez Glovo, Uber Eats et Just Eat. Il revendique plus de 45 000 livreurs concernés ; Glovo a suspendu le service dans certaines zones.",
+   "why": "Le mouvement doit reprendre du 1er janvier au 2 janvier à 9 h.",
+   "stat": {
+    "value": "45 000",
+    "label": "livreurs concernés selon le syndicat CC.OO."
+   },
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/madrid_spain/24382831-1-eng-GB/Madrid_Spain.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "États-Unis · Chine",
+   "title": "Trump va signer la loi sur les puces IA",
+   "body": "Le Congrès a adopté à l'unanimité une loi qui impose un suivi des puces avancées exportées. Trump dit qu'il la signera ; Pékin promet des contre-mesures « résolues ».",
+   "why": "Le Japon et les Pays-Bas ont exprimé des réserves ; Trump a jusqu'au 1er janvier pour signer.",
+   "stat": {
+    "value": "1,2 M$",
+    "label": "amende maximale, contre 300 000 $ jusqu'ici"
+   },
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Unitree · Chine",
+   "title": "Des humanoïdes Unitree testés sur une chaîne auto",
+   "body": "Unitree teste ses humanoïdes G1-D à deux bras sur la ligne d'un équipementier chinois de sièges, appuie-têtes et accoudoirs. Résultats « préliminaires » : précision, vitesse et durée de vie à peu près conformes.",
+   "why": "Selon Unitree, un poste appris peut servir sur un autre avec peu de données.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA / JSC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ISS · Sortie",
+   "title": "ISS : seconde sortie réparation dimanche",
+   "body": "Le 24 décembre, Anil Menon et Joshua Kutryk n'ont pas pu débrancher un raccord d'ammoniac resté bloqué. La deuxième sortie pour changer la pompe de refroidissement en panne est reportée à dimanche 27 décembre.",
+   "why": "La pompe, d'environ 350 kg, est en panne depuis lundi : une boucle de refroidissement sur deux est coupée.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/08/iss073e0420568orig.jpg",
+    "credit": "NASA / Nichole Ayers / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Epic Games Store",
+   "title": "Deathloop gratuit sur l'Epic Games Store",
+   "body": "Pour son calendrier de Noël, Epic offre Deathloop (Arkane) du 25 décembre à 17 h au 26 décembre à 17 h. Gameblog cite une note de 4,5/5 sur Steam.",
+   "why": "Dernière ligne droite : à récupérer avant 17 h aujourd'hui.",
+   "stat": {
+    "value": "24 h",
+    "label": "fenêtre pour réclamer le jeu"
+   },
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeux-gratuits-noel-2026-10-729237",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "NBA · Spurs",
+   "title": "Wembanyama : 41 points, les Spurs battent les Knicks",
+   "body": "Pour la revanche des Finales NBA le jour de Noël, les Spurs ont battu les Knicks 93-91 à New York. Victor Wembanyama termine avec 41 points et 13 rebonds.",
+   "why": "Il devient le plus jeune joueur à signer plusieurs matchs à 40 points un jour de Noël ; San Antonio est à 27-6.",
+   "stat": {
+    "value": "41 pts",
+    "label": "Wembanyama, avec 13 rebonds, contre les Knicks"
+   },
+   "source": "NBA.com (AP)",
+   "url": "https://www.nba.com/news/victor-wembanyama-uses-another-huge-game-on-christmas-day-to-make-sure-the-spurs-finish-the-knicks-this-time",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Sorties",
+   "title": "Cinéma : cinq sorties le 30 décembre",
+   "body": "Mercredi 30 décembre arrivent en salles You Can See Everything, Avis de tempête, The Last Pickpocket in New York, Les Cœurs affamés et L'Homme qui s'envola.",
+   "why": "Jumanji : Bienvenue dans notre monde, Angry Birds et I Play Rocky sont sortis le 23 décembre.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "ESA / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "17 h",
+     "Fin de la gratuité de Deathloop sur Epic Games Store"
+    ],
+    [
+     "Dimanche 27",
+     "Deuxième sortie dans l'espace pour la pompe de l'ISS"
+    ],
+    [
+     "Avant le 1er janv.",
+     "Trump doit signer la loi sur les puces IA"
+    ]
+   ]
+  }
+ ]
+}
