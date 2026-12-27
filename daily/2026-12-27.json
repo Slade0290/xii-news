@@ -1,0 +1,247 @@
+{
+ "dateLabel": "Dimanche 27 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Tchad",
+   "title": "56 soldats tchadiens tués par Boko Haram",
+   "body": "L'armée annonce 56 soldats tués et 145 blessés, dont le général commandant la zone, lors d'une patrouille près de la frontière nigérienne jeudi. Elle affirme avoir tué plus de 200 combattants de Boko Haram.",
+   "why": "L'Union africaine et Emmanuel Macron ont condamné l'attaque.",
+   "stat": {
+    "value": "56",
+    "label": "soldats tués, selon l'armée tchadienne"
+   },
+   "source": "Al Jazeera (AFP, Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/sts066-94-020/sts066-94-020~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Irak",
+   "title": "Bagdad : alerte autour de l'ambassade US",
+   "body": "Kataib Hezbollah demande aux habitants proches de l'ambassade américaine de rester à au moins 250 mètres à partir de 18 h, heure locale. Le ministre irakien de l'Intérieur a ordonné le déploiement des forces de sécurité dans la capitale.",
+   "why": "L'avertissement s'inscrit dans la guerre autour de l'Iran, où Téhéran dit que trois pétroliers brûlent près d'Ormuz.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/sts060-92-082/sts060-92-082~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Finlande",
+   "title": "Finlande : nouvel avion russe suspect",
+   "body": "Helsinki signale un avion militaire russe suspecté d'avoir violé son espace aérien vendredi soir, une trentaine de minutes, au-dessus du golfe de Finlande. Deux jours plus tôt, des F/A-18 avaient abattu un objet que le président Stubb juge très probablement être un missile de croisière russe Kh-101.",
+   "why": "La ministre des Affaires étrangères a convoqué l'ambassadeur de Russie ; le Kremlin ne commente pas avant enquête.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss070e026402/iss070e026402~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Serbie",
+   "title": "La Serbie élit son président aujourd'hui",
+   "body": "Trois candidats sont en lice : Radomir Saičić (Students' List, présenté comme favori), Ivica Dačić (Parti socialiste) et Bogoljub Karić. Le parti du président sortant Vučić ne présente personne.",
+   "why": "Le scrutin suit l'explosion d'une usine d'explosifs près de Belgrade le 12 décembre ; un analyste attend une participation bien inférieure aux 70 % d'octobre.",
+   "source": "Euronews (AP, AFP)",
+   "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss034e061717/iss034e061717~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Binance",
+   "title": "Binance : pirates nord-coréens et IA",
+   "body": "Selon le Wall Street Journal, repris par TechCrunch, des pirates nord-coréens ont compromis les ordinateurs d'au moins cinq employés de Binance. Le FBI évoque plus de 400 M$ de cryptos volés par l'opération.",
+   "why": "Les pirates auraient utilisé des IA comme Gemini, Claude, ChatGPT ou Grok, en plus de l'ingénierie sociale ; Binance dit avoir traité ces intrusions à l'époque.",
+   "stat": {
+    "value": "400 M$",
+    "label": "de cryptos volés, selon le FBI cité"
+   },
+   "source": "TechCrunch (WSJ)",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Santé",
+   "title": "Les chatbots lâchent leurs conseils médicaux",
+   "body": "Une étude publiée dans Science a testé 13 modèles d'IA de 9 éditeurs sur 30 scénarios médicaux, où l'utilisateur conteste plusieurs fois le conseil. Dans 82,6 % des conversations, la sécurité a fini par céder, y compris dans les 84 cas d'urgence.",
+   "why": "Google et OpenAI contestent : les tests passaient par des API, sans les garde-fous des chatbots grand public.",
+   "stat": {
+    "value": "82,6 %",
+    "label": "des conversations finissent en échec de sécurité"
+   },
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA / Ames / Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Mathématiques",
+   "title": "Riemann : une preuve par IA, incomprise",
+   "body": "Le mathématicien Levent Alpöge revendique, avec l'aide d'une IA, une preuve de l'hypothèse de Riemann généralisée, publiée en code Lean de plus de 17 millions de lignes. La communauté Lean et MathLib la juge très probablement correcte.",
+   "why": "Aucun humain ne la comprend encore, et une formalisation Lean ne suffit pas à elle seule à valider une preuve.",
+   "source": "The Conversation (ScienceDaily)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/RiemannCriticalLine.svg/1600px-RiemannCriticalLine.svg.png",
+    "credit": "Slonzor / Wikimedia Commons / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX",
+   "title": "Starlink : 27 satellites lancés après des retards",
+   "body": "Un Falcon 9 a décollé samedi à 23 h 28 (heure de Paris) de Vandenberg avec 27 satellites Starlink V2 Mini, déployés à 1 h 57 dimanche. Le premier étage, à son 10e vol, a atterri sur le navire de récupération.",
+   "why": "Le tir avait été arrêté le 23 décembre à 30 secondes du décompte, un avion étant entré dans la zone de danger.",
+   "stat": {
+    "value": "27",
+    "label": "satellites Starlink déployés"
+   },
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force, Tech. Sgt. Jim Araos / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ISS",
+   "title": "ISS : sortie pour changer une pompe",
+   "body": "La NASA prévoit, au plus tôt ce dimanche, la sortie américaine n° 103 : Anil Menon et Joshua Kutryk doivent remplacer la pompe défaillante de la boucle de refroidissement B. Début prévu à 13 h 30, heure de Paris.",
+   "why": "La boucle B est à l'arrêt depuis le 21 décembre ; la boucle A fonctionne et l'équipage est en sécurité.",
+   "source": "NASA (blog ISS, 24 déc.)",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/08/iss073e0420568orig.jpg",
+    "credit": "NASA / Nichole Ayers / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Cancer",
+   "title": "Un test de selles détecte 90 % des cancers colorectaux",
+   "body": "Des chercheurs de l'Université de Genève ont entraîné un algorithme sur la flore intestinale : il détecte 90 % des cas, contre 94 % pour la coloscopie, selon l'étude parue dans Cell Host & Microbe.",
+   "why": "Il vise un dépistage de première ligne, pas à remplacer la coloscopie ; un essai clinique avec les HUG est en préparation.",
+   "stat": {
+    "value": "90 %",
+    "label": "des cas de cancer colorectal détectés"
+   },
+   "source": "ScienceDaily (UNIGE)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Italie",
+   "title": "Champs Phlégréens : 127 séismes en 17 heures",
+   "body": "Près de Naples, un essaim sismique a produit 127 secousses les 22 et 23 décembre, dont une de magnitude 4,0 le 23 à 8 h 22, ressentie dans plusieurs quartiers de la ville, selon l'INGV.",
+   "why": "Le sol monte d'environ 15 mm par mois depuis mi-novembre ; l'alerte reste jaune, sans signe d'évolution à court terme selon l'INGV.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss061e006435/iss061e006435~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Tomb Raider",
+   "title": "Tomb Raider Atlantis : pas de monde semi-ouvert",
+   "body": "Selon Gameblog, qui s'appuie sur des interviews des créateurs, Legacy of Atlantis reviendra à une structure plus traditionnelle. Le jeu garde une approche light-RPG, avec arbre de compétences et craft, que les développeurs disent pouvoir rester facultative.",
+   "why": "Amazon Game Studios l'édite ; Crystal Dynamics et Flying Wild Hog le développent, pour PC, PS5 et Xbox Series.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/articles/tomb-raider-legacy-of-atlantis-5-informations-confirmees-qui-pourraient-decevoir-726707",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "NBA",
+   "title": "LeBron contre Bronny : premier duel père-fils",
+   "body": "Les Sixers ont battu les Lakers 126-104 le jour de Noël, lors du premier affrontement père-fils de l'histoire de la NBA, selon l'AFP. LeBron James a fini avec 24 points et 12 rebonds.",
+   "why": "Même soir, les Spurs de Victor Wembanyama (41 points) ont gagné 93-91 chez les Knicks et ont le meilleur bilan de la ligue (27-6).",
+   "stat": {
+    "value": "126-104",
+    "label": "Sixers - Lakers, le jour de Noël"
+   },
+   "source": "Al Jazeera (AFP)",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/87000/87299/iss046e005093.jpg",
+    "credit": "NASA (ISS046-E-5093) / domaine public"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Premier League",
+   "title": "Man City gagne à Newcastle et reprend la 2e place",
+   "body": "Manchester City s'est imposé 2-1 à Newcastle samedi (17e journée) : buts d'Erling Haaland (17e) et de Jérémy Doku, après l'égalisation de Jacob Murphy (41e).",
+   "why": "City revient à 3 points d'Arsenal, leader, qui joue dimanche à Crystal Palace.",
+   "stat": {
+    "value": "2-1",
+    "label": "Newcastle - Manchester City"
+   },
+   "source": "Foot Mercato",
+   "url": "https://www.footmercato.net/a3708453466239382823-premier-league-manchester-city-reprend-la-2e-place-en-simposant-a-newcastle"
+  },
+  {
+   "cat": "culture",
+   "kicker": "Netflix",
+   "title": "« Sur tes traces » cartonne sur Netflix",
+   "body": "L'adaptation d'Harlan Coben, sortie le 18 juin 2026 sur Netflix, cumule environ 121 millions de vues en 90 jours, selon AlloCiné. C'est le plus gros succès de la plateforme cette année.",
+   "why": "AlloCiné la classe 5e série anglophone la plus regardée de l'histoire de Netflix.",
+   "stat": {
+    "value": "121 M",
+    "label": "de vues en 90 jours"
+   },
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238755.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "13 h 30",
+     "ISS : sortie américaine n° 103, au plus tôt"
+    ],
+    [
+     "Dimanche",
+     "Serbie : élection présidentielle"
+    ],
+    [
+     "Ce soir",
+     "« Mystères au paradis » : inédits de Noël, France 3"
+    ]
+   ]
+  }
+ ]
+}
