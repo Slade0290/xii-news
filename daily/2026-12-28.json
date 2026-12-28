@@ -1,0 +1,251 @@
+{
+ "dateLabel": "Lundi 28 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Liban",
+   "title": "Trois explosions secouent la banlieue de Beyrouth",
+   "body": "Trois explosions ont détruit des immeubles dans le fief du Hezbollah, quartier de Madi, vers 1 h 21 heure locale lundi. Deux sources de sécurité libanaises citées par Reuters accusent Israël ; des sources militaires israéliennes, citées par des médias israéliens, démentent.",
+   "why": "Israël a tué samedi le chef militaire du Hezbollah, Mohammad Ali Sharaf : la tension monte au Liban. Aucun bilan n'est connu à ce stade.",
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss063e067994/iss063e067994~large.jpg",
+    "credit": "iss063e067994~large.jpg"
+   },
+   "stat": {
+    "value": "3",
+    "label": "explosions successives en quelques minutes"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Serbie",
+   "title": "Saicic projeté vainqueur de la présidentielle serbe",
+   "body": "Selon l'institut Crta, Radomir Saicic, candidat soutenu par le mouvement étudiant, obtiendrait 83,7 % des voix, de quoi éviter un second tour. Le SNS de Vučić a boycotté le scrutin.",
+   "why": "Un nouveau gouvernement, dirigé par Dejan Soskic, est attendu en janvier après la démission de Vučić en septembre.",
+   "source": "Al Jazeera (AFP, AP, Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss034e061717/iss034e061717~large.jpg",
+    "credit": "iss034e061717~large.jpg"
+   },
+   "stat": {
+    "value": "83,7 %",
+    "label": "des voix pour Saicic, projection de l'institut Crta"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Bangladesh",
+   "title": "Bangladesh : émeutes avant le retour de Hasina",
+   "body": "Un policier a été tué par balle dimanche à Jessore lors de violences que la police attribue à des partisans de la Ligue Awami, interdite. Sheikh Hasina est attendue lundi au poste-frontière de Benapole.",
+   "why": "Le procureur en chef affirme qu'elle sera arrêtée immédiatement ; elle a été condamnée à mort par contumace pour la répression de 2024.",
+   "source": "Al Jazeera (AFP, Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/07/gulf_of_martaban_myanmar/23385922-1-eng-GB/Gulf_of_Martaban_Myanmar.jpg",
+    "credit": "Gulf_of_Martaban_Myanmar.jpg"
+   },
+   "stat": {
+    "value": "26",
+    "label": "morts depuis mi-novembre, selon la police et des ONG"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Cuba",
+   "title": "Cuba : les Caraïbes proposent une médiation",
+   "body": "La majorité des dirigeants de la CARICOM met en garde contre une action militaire américaine et se dit prête à servir d'intermédiaire, si Washington et La Havane l'acceptent.",
+   "why": "Trump dit qu'il décidera dans les prochaines semaines ; le président cubain Díaz-Canel affirme que Cuba ne capitulera pas.",
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss055e005471/iss055e005471~large.jpg",
+    "credit": "iss055e005471~large.jpg"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis / Chine",
+   "title": "Trump laisse passer la loi sur les puces",
+   "body": "Trump ne signera pas l'Export Controls Modernization Act mais ne le bloquera pas : le texte doit entrer en vigueur début janvier. Il a été voté par 331 voix contre 0 à la Chambre.",
+   "why": "Pékin demande de ne pas l'appliquer et menace de riposter ; certaines amendes pourraient passer de 300 000 à 1,2 million de dollars.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "stat": {
+    "value": "331-0",
+    "label": "vote de la Chambre des représentants"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Vodafone",
+   "title": "Cyberattaque chez Vodafone : des clients touchés",
+   "body": "Une cyberattaque survenue le 22 décembre a exposé des informations limitées sur certains clients, selon l'opérateur. Moins de 25 000 clients sont concernés, d'après Vodafone cité via The Guardian.",
+   "why": "Vodafone dit avoir prévenu clients, autorités et régulateurs, et n'avoir détecté aucune autre activité suspecte.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "London_UK.jpg"
+   },
+   "stat": {
+    "value": "< 25 000",
+    "label": "clients concernés, selon Vodafone"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Google",
+   "title": "Google bride Gemini sur la cryptographie",
+   "body": "Google met à jour sa politique pour empêcher ses derniers modèles Gemini de casser des schémas cryptographiques très répandus, à commencer par Carbon et Neon. Seules des requêtes précises sont visées.",
+   "why": "Le portage de code vers la cryptographie post-quantique reste autorisé ; Google admet des refus parfois inutiles et promet d'affiner.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "aitken_cooling_2-1.jpeg"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Chine",
+   "title": "Huawei et Seres robotisent une usine à Chongqing",
+   "body": "Seres Group et Huawei appliquent IA et robotique à une grande usine automobile de Chongqing, dans le sud-ouest de la Chine, pour un investissement de plus de 12,5 milliards de yuans.",
+   "why": "L'IA est à la fois un argument de vente et un frein à l'export pour Seres, selon le South China Morning Post.",
+   "source": "RobotToday (SCMP)",
+   "url": "https://robottoday.com/industry-briefing/seres-and-huawei-apply-ai-and-robotics-to-car-manufacturing-in-chongqing/21304",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_kunshan_china/26341015-1-eng-GB/Earth_from_Space_Kunshan_China.jpg",
+    "credit": "Earth_from_Space_Kunshan_China.jpg"
+   },
+   "stat": {
+    "value": "12,5 Md¥",
+    "label": "d'investissement annoncé, plus de"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ISS",
+   "title": "ISS : la pompe défaillante est remplacée",
+   "body": "Dimanche, Anil Menon et Joshua Kutryk ont déconnecté une conduite d'ammoniac bloquée ; la pompe défaillante de 354 kg a été retirée et remplacée par une pompe de rechange.",
+   "why": "Une troisième sortie, mardi, doit rebrancher les conduites pour rétablir la boucle de refroidissement B.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/08/iss073e0420568orig.jpg",
+    "credit": "iss073e0420568orig.jpg"
+   },
+   "stat": {
+    "value": "354 kg",
+    "label": "pompe défaillante retirée de la station"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Lune",
+   "title": "La Lune cache l'histoire des supernovas",
+   "body": "Une équipe de l'Université d'Hawaï à Mānoa a modélisé le brassage du sol lunaire : il conserverait 80 à 100 millions d'années d'histoire, contre 10 millions pour les fonds marins terrestres.",
+   "why": "Le modèle reproduit le fer-60 mesuré dans des carottes Apollo et pourrait guider les futures carottes d'Artemis.",
+   "source": "ScienceDaily (Université d'Hawaï)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA-LRO-Moon-mosaic.png"
+   },
+   "stat": {
+    "value": "100 M",
+    "label": "d'années d'archive possibles dans le sol lunaire"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Steam",
+   "title": "Deadlock, jeu le plus attendu sur Steam",
+   "body": "Selon SteamDB, Deadlock arrive en tête des jeux les plus ajoutés en liste de souhaits sur Steam, devant Dear Passengers et Light No Fire. Fable est 4e et The Witcher 4 10e.",
+   "why": "Le classement mesure les souhaits des joueurs PC, pas des ventes.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/steam-liste-jeux-plus-attendus-2027-par-les-joueurs-729094",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "1600px-Black_and_white_Playstation_5_base_edition_with_contr"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Epic Games",
+   "title": "Monument Valley 3 offert sur Epic",
+   "body": "D'après une fuite relayée par Gameblog, le 12e jeu gratuit de l'opération de Noël est Monument Valley 3, disponible du 27 au 28 décembre. L'opération compte 16 jeux jusqu'à fin décembre.",
+   "why": "Une dernière surprise est attendue le 31 décembre.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2026-12-729243",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "1600px-Xbox-console.jpg"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "NBA",
+   "title": "La NBA approuve une équipe à Las Vegas",
+   "body": "Le conseil des gouverneurs a approuvé à l'unanimité une offre de 13 milliards de dollars pour une franchise d'expansion à Las Vegas, qui débuterait en 2029-30.",
+   "why": "Ce serait la 31e équipe et la première expansion de la ligue depuis plus de 20 ans ; Seattle reste candidate.",
+   "source": "Al Jazeera (AP, Reuters)",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/47000/47687/ISS026-E-006255_lrg.jpg",
+    "credit": "ISS026-E-006255_lrg.jpg"
+   },
+   "stat": {
+    "value": "13 Md$",
+    "label": "dont 10,5 Md$ de frais d'expansion"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Premier League",
+   "title": "Man United sort de la zone rouge",
+   "body": "Tielemans et Rashford ont marqué à quatre minutes d'écart juste après la pause : United bat Nottingham Forest 2-0 et passe 17e de Premier League.",
+   "why": "Derniers à Noël, les Red Devils signent leur premier clean sheet de la saison et reçoivent Sunderland mercredi.",
+   "source": "Al Jazeera (AFP, AP)",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone",
+   "stat": {
+    "value": "2-0",
+    "label": "Man United - Nottingham Forest"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Ciné",
+   "title": "Ciné : Clavier, Attal et Moretti mercredi",
+   "body": "Mercredi 30 décembre sortent notamment « Avis de tempête » (Ludovic Bernard, avec Christian Clavier), « L'Homme qui s'envola » (Olivier Ducray, avec Yvan Attal) et « Les Cœurs affamés » (Nanni Moretti).",
+   "why": "Au programme aussi : le documentaire « You Can See Everything » de Nathan Fielder, avec Amanda Seyfried.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/agenda/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/04/paris_by_night/9912230-2-eng-GB/Paris_by_night.jpg",
+    "credit": "Paris_by_night.jpg"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Bangladesh",
+     "Retour annoncé de Sheikh Hasina par Benapole, sous menace d'arrestation"
+    ],
+    [
+     "Serbie",
+     "Résultats officiels de la présidentielle"
+    ],
+    [
+     "Epic",
+     "Dernier jour de l'offre Monument Valley 3"
+    ]
+   ]
+  }
+ ]
+}
