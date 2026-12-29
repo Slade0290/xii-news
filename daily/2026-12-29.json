@@ -1,0 +1,264 @@
+{
+ "dateLabel": "Mardi 29 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "États-Unis · Cuba",
+   "title": "Frappe américaine sur La Havane",
+   "body": "Des F-35 ont frappé lundi un site militaire et un chantier naval à La Havane, selon Pete Hegseth. Marco Rubio parle d'une frappe « ciblée et réussie » contre un programme de drones cubain.",
+   "why": "Aucun bilan vérifiable de façon indépendante n'a été publié, et l'existence du programme reste à confirmer.",
+   "source": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/marco-rubio-trump-cuba-drone-programme-strike-1841265",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss055e005471/iss055e005471~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine · Russie",
+   "title": "Kyiv redoute une frappe de 70 missiles",
+   "body": "Le renseignement militaire ukrainien affirme que Moscou prépare une nouvelle attaque massive avant la trêve du Nouvel An. Lundi, des frappes russes ont fait quatre morts et privé Kyiv d'électricité.",
+   "why": "Énergie, eau et transports seraient les cibles probables.",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+   "stat": {
+    "value": "70",
+    "label": "missiles que Moscou pourrait lancer, selon Kyiv"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Cuba · Réactions",
+   "title": "Cuba : Pékin et Moscou condamnent la frappe",
+   "body": "La Chine a condamné fermement la frappe et la Russie y voit un acte d'agression. Emmanuel Macron la juge contraire au droit international, le Brésil affiche sa solidarité avec Cuba.",
+   "why": "Aux États-Unis, des élus des deux bords interrogent l'absence d'aval du Congrès.",
+   "source": "Reuters (Boursorama)",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/09/miami_melange/23476891-2-eng-GB/Miami_melange.jpg",
+    "credit": "ESA/NASA–T. Pesquet/W. Harold / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Ukraine · Diplomatie",
+   "title": "Kyiv saisit l'ONU avant la trêve",
+   "body": "Le chef de la diplomatie ukrainienne Andrii Sybiha annonce l'envoi de notes à l'ONU, l'OSCE, l'UE et l'OTAN. Volodymyr Zelensky accuse Moscou de vouloir saper la deuxième trêve de fin d'année.",
+   "why": "Il fait aussi état de nouveaux engagements sur la défense aérienne, sans détails.",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_2020-10-31.jpg/1600px-%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_2020-10-31.jpg",
+    "credit": "Wavemeart / CC BY-SA 4.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Prysmian · TKH",
+   "title": "Prysmian rachète la fibre optique de TKH",
+   "body": "Le câblier italien Prysmian acquiert les activités de fibre optique du néerlandais TKH Group pour une valeur d'entreprise de 225 millions d'euros. La finalisation est attendue au premier semestre 2027.",
+   "why": "L'activité visée devrait réaliser 126 millions d'euros de chiffre d'affaires en 2026.",
+   "source": "Prysmian",
+   "url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+   "stat": {
+    "value": "225 M€",
+    "label": "valeur d'entreprise de l'opération"
+   },
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2019/10/the_netherlands/20813141-1-eng-GB/The_Netherlands.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Wall Street · Puces",
+   "title": "Wall Street recule, les puces lâchent",
+   "body": "Les indices américains ont fini en baisse lundi, après la frappe sur Cuba et la faiblesse des valeurs de puces. Nvidia, Micron et AMD ont reculé en séance.",
+   "why": "Le S&P 500 termine à 7 418,97 points ; le Nasdaq perd environ 0,4 %.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
+   "stat": {
+    "value": "-0,16 %",
+    "label": "S&P 500 lundi, à 7 418,97 points"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/02/earth_from_space_tokyo_japan/26591205-1-eng-GB/Earth_from_Space_Tokyo_Japan.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2024) / CC BY 4.0"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "OpenAI · Mathématiques",
+   "title": "OpenAI revendique une preuve sur BSD",
+   "body": "OpenAI affirme que son IA a prouvé la forme forte de la conjecture de Birch et Swinnerton-Dyer, l'un des problèmes du millénaire. Les résultats sont publiés sur GitHub.",
+   "why": "Aucune des deux preuves n'a encore été vérifiée de façon indépendante.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/RiemannCriticalLine.svg/1600px-RiemannCriticalLine.svg.png",
+    "credit": "Slonzor / Wikimedia Commons / domaine public"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Tencent · Open weights",
+   "title": "Tencent sort Hy4.1 Flash, modèle ouvert",
+   "body": "Tencent publie un modèle ouvert de 220 milliards de paramètres, dont 12 milliards actifs par requête, avec un million de jetons de contexte. Il obtient 74,9 % sur le test OSWorld 2.1.",
+   "why": "Il coûte bien moins cher par tâche que DeepSeek, mais reste derrière sur ce test (83,3 % annoncés).",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "stat": {
+    "value": "74,9 %",
+    "label": "score sur OSWorld 2.1, +6,8 points"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2024/10/earth_from_space_kunshan_china/26341015-1-eng-GB/Earth_from_Space_Kunshan_China.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2024) / CC BY 4.0"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Vega C · IRIDE",
+   "title": "Vega C met six satellites radar en orbite",
+   "body": "Le lanceur Vega C a décollé lundi de Kourou à 9 h 44 UTC avec six satellites radar Nimbus pour le programme italien IRIDE. L'ESA a confirmé les signaux des six.",
+   "why": "C'est la troisième et dernière mission Vega C de 2026.",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "stat": {
+    "value": "6",
+    "label": "satellites Nimbus déployés par Vega C"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA17099/PIA17099~orig.jpg",
+    "credit": "NASA / JPL / ASTER Science Team / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "ISS · Sortie",
+   "title": "ISS : troisième sortie pour la pompe",
+   "body": "Anil Menon (NASA) et Joshua Kutryk (CSA) sortent de nouveau mardi pour finir les travaux sur la pompe de refroidissement défaillante. La sortie est prévue à 7 h 30 à New York, soit 13 h 30 à Paris.",
+   "why": "La NASA a confirmé cette troisième sortie lundi soir.",
+   "source": "SpacePolicyOnline",
+   "url": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-29-2026-earth-orbit-730-am-et-coverage-begins-600-am-et/",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/08/iss073e0420568orig.jpg",
+    "credit": "NASA / Nichole Ayers / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Paléoanthropologie · Chine",
+   "title": "Un os de Dénisovien révèle ses secrets",
+   "body": "Dans la grotte de Bianfu (Yunnan), des analyses de protéines ont identifié trois fragments d'hominine, dont le premier radius de Dénisovien confirmé. Les restes ont environ 134 000 à 148 000 ans.",
+   "why": "Bianfu devient le site dénisovien le plus riche hors de la grotte de Denisova.",
+   "source": "ScienceDaily (Nature)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "stat": {
+    "value": "3",
+    "label": "fragments d'hominine identifiés sur plus de 60 000 os"
+   },
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/02/the-cities-of-southeast-china-glitter-brightly-49644009528-o.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Cancer · Vitamine D",
+   "title": "Vitamine D : 13 % de décès en moins ?",
+   "body": "Selon une analyse du centre allemand DKFZ, corriger un déficit en vitamine D pourrait réduire d'environ 13 % la mortalité par cancer chez les personnes carencées.",
+   "why": "L'étude ne trouve aucun effet sur le nombre de nouveaux cancers, ni chez les personnes non carencées.",
+   "source": "ScienceDaily (European Journal of Cancer)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Fable · RPG",
+   "title": "Fable : la romance sans limite",
+   "body": "Selon Game Informer, Fable permettra un nombre illimité de romances, avec des conséquences en cas d'infidélité. Le jeu sort le 23 février 2027 sur PS5, Xbox Series et PC.",
+   "why": "Un divorce coûterait la moitié de votre or.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/fable-romance-declarations-729266",
+   "stat": {
+    "value": "23 fév.",
+    "label": "date de sortie de Fable, en 2027"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Jurassic Park Survival",
+   "title": "Jurassic Park Survival est toujours en vie",
+   "body": "Saber Interactive confirme que le jeu, annoncé aux Game Awards 2023, est toujours en développement avec Amblin Entertainment. Plateformes : PS5, Xbox Series et PC.",
+   "why": "Aucune fenêtre de sortie n'est encore donnée.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/jurassic-park-survival-donne-nouvelles-apres-long-silence-explications-729268",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ski alpin · Bormio",
+   "title": "Odermatt dos au mur à Bormio",
+   "body": "Avant la descente de lundi, Marco Odermatt comptait 272 points de retard sur le Brésilien Lucas Pinheiro Braathen, leader du général. Le super-G de Bormio se court mardi.",
+   "why": "Pinheiro Braathen a déjà gagné six courses en onze épreuves.",
+   "source": "La Libre (AFP)",
+   "url": "https://www.lalibre.be/sports/omnisports/2026/12/27/marco-odermatt-se-retrouve-dos-au-mur-a-bormio-SP7BX7DDO5EW3BYLZM4MJCBYVQ/",
+   "stat": {
+    "value": "-272",
+    "label": "points de retard d'Odermatt avant Bormio"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2019/05/milan_italy/19383469-1-eng-GB/Milan_Italy.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2018) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Netflix · Janvier 2027",
+   "title": "Netflix dévoile son programme de janvier",
+   "body": "Au menu : The Take avec Robert Pattinson et Denzel Washington le 15 janvier, Le Problème à 3 corps saison 2 le 14 et Ginny & Georgia saison 4 le 21.",
+   "why": "Le film Soul de Pixar rejoint aussi la plateforme le 1er janvier.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/geek/ed/news/netflix-sorties-films-series-janvier-2027-729251",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "13 h 30",
+     "ISS : troisième sortie de Menon et Kutryk (7 h 30 à New York)"
+    ],
+    [
+     "Matin",
+     "Bormio : super-G messieurs de Coupe du monde de ski"
+    ],
+    [
+     "Jour",
+     "Kyiv redoute une frappe russe massive avant la trêve"
+    ]
+   ]
+  }
+ ]
+}
