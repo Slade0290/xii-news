@@ -1,0 +1,234 @@
+{
+ "dateLabel": "Mercredi 30 décembre 2026",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine · Russie",
+   "title": "Missiles balistiques sur Kyiv avant la trêve",
+   "body": "Dans la nuit, Kyiv a été visée par des missiles balistiques : un bâtiment de services sociaux a été touché et des débris sont tombés sur des garages d'immeubles. Des coupures de courant brèves ont été signalées.",
+   "why": "Une trêve du Nouvel An est prévue du 30 décembre au 1er janvier.",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "ONU · Cuba",
+   "title": "Réunion d'urgence de l'ONU sur Cuba",
+   "body": "Le Conseil de sécurité devait se réunir mardi à 15 h GMT, à la demande de la Russie et de la Chine, après la frappe américaine de lundi sur La Havane. Cuba dément toute menace militaire contre les États-Unis.",
+   "why": "Le secrétaire général de l'ONU juge la frappe contraire au droit international.",
+   "source": "Arab News (AFP)",
+   "url": "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3018103",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss055e005471/iss055e005471~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis · Cuba",
+   "title": "Frappe sur Cuba : le Congrès réagit",
+   "body": "Le chef des démocrates de la Chambre, Hakeem Jeffries, annonce une résolution sur les pouvoirs de guerre. Le sénateur Chuck Schumer estime que l'administration n'a montré aucune menace directe ou imminente.",
+   "why": "Des experts jugent limitée la portée du drone présenté par Washington (37 à 80 miles).",
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Fusions-acquisitions",
+   "title": "Record mondial pour les fusions-acquisitions",
+   "body": "Les fusions-acquisitions mondiales atteignent 5,2 billions de dollars en 2026, en hausse de 15 %, selon LSEG. SpaceX a racheté xAI pour 250 milliards de dollars, la plus grosse opération de l'histoire.",
+   "why": "Les banquiers s'attendent à une nouvelle grosse année en 2027.",
+   "source": "Reuters (via Moneywise)",
+   "url": "https://moneywise.com/news/top-stories/spacex-xai-mergers-acquisitions-2026-2027-outlook",
+   "stat": {
+    "value": "5,2 Bn$",
+    "label": "fusions-acquisitions mondiales en 2026 (+15 %)"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/07/earth_from_space_new_york/24991656-1-eng-GB/Earth_from_Space_New_York.jpg",
+    "credit": "ESA (Copernicus Sentinel 2022) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "OpenAI · Bourse",
+   "title": "L'entrée en Bourse d'OpenAI se complique",
+   "body": "Selon un rapport du Financial Times relayé par SiliconANGLE, la croissance d'OpenAI patine et ses coûts grimpent : 13,5 milliards de dollars de dépenses au dernier trimestre. L'introduction visée à 1 000 milliards de dollars est repoussée au premier semestre 2027.",
+   "why": "Le revenu annualisé resterait autour de 50 milliards de dollars.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan",
+   "stat": {
+    "value": "13,5 Md$",
+    "label": "dépenses d'OpenAI au dernier trimestre"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/04/earth_from_space_blooming_california/24853620-1-eng-GB/Earth_from_Space_Blooming_California.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2023) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Meta · IA",
+   "title": "Le patron IA de Meta dévoile ses craintes",
+   "body": "Le New York Times publie des propos privés d'Alexandr Wang, tenus à l'été 2026 devant des fondateurs de startups : l'IA pourrait faire mieux que les humains pour bâtir des entreprises. Il s'est excusé pour certains termes et dénonce des extraits hors contexte.",
+   "why": "Ces propos contrastent avec le discours public de Mark Zuckerberg sur l'IA au service des travailleurs.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/GRC-2015-C-00595/GRC-2015-C-00595~medium.jpg",
+    "credit": "NASA GRC / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "SpaceX · Space Force",
+   "title": "Falcon 9 vise un réseau de données militaire",
+   "body": "SpaceX doit lancer cette nuit, vers 2 h 28 à Paris, des satellites du Space Data Network pour l'US Space Force depuis Vandenberg. Le booster volera pour la 16e fois.",
+   "why": "Ce serait le 134e lancement de Falcon 9 de l'année.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "stat": {
+    "value": "134e",
+    "label": "lancement Falcon 9 de 2026, prévu cette nuit"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/200907110003HQ/200907110003HQ~medium.jpg",
+    "credit": "NASA / Bill Ingalls / domaine public"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Ciel · France",
+   "title": "Dernier quartier de Lune ce soir",
+   "body": "La Lune atteint son dernier quartier mercredi 30 décembre à 19 h 59, heure de Paris. Elle se lève après minuit : la nuit prochaine, vers 1 h 31, éclairée à environ 43 %.",
+   "why": "Le terminateur révèle bien les reliefs : Apennins, Copernic, Tycho.",
+   "source": "Pleine-lune.org",
+   "url": "https://pleine-lune.org/actus/dernier-quartier-de-lune-du-30-decembre-2026-horaires-et-observation-du-ciel-avant-l-aube/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/earths-moon/outreach-materials/NASA-LRO-Moon-mosaic.png",
+    "credit": "NASA / LRO / SVS / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Cancer du sein",
+   "title": "Une faille dans les cancers du sein résistants",
+   "body": "Des chercheurs du MD Anderson ont repéré une faiblesse dans les cancers du sein résistants aux traitements, liée à la protéine FRA1. Des inhibiteurs d'ERK ont été testés sur des modèles animaux.",
+   "why": "Étude préclinique : elle doit être confirmée avant tout usage clinique.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+   "stat": {
+    "value": "83 000",
+    "label": "cellules analysées, issues de 18 biopsies"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss061e006435/iss061e006435~large.jpg",
+    "credit": "NASA / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Paléoanthropologie",
+   "title": "Des fossiles dénisoviens dévoilés en Chine",
+   "body": "Dans la grotte de Bianfu (Yunnan), des chercheurs confirment trois fragments osseux dénisoviens, dont le premier radius connu, et deux dents. L'étude est publiée dans Nature.",
+   "why": "C'est le site le plus riche en fossiles dénisoviens hors de la grotte de Denisova.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Sekiro · Anime",
+   "title": "Sekiro: No Defeat arrive le 6 janvier",
+   "body": "L'adaptation animée de Sekiro: Shadows Die Twice débute le 6 janvier 2027 sur Crunchyroll, avec 8 épisodes diffusés chaque semaine. Le trailer vient de sortir.",
+   "why": "La disponibilité en France et l'heure de mise en ligne ne sont pas confirmées.",
+   "source": "Le Joueur",
+   "url": "https://www.le-joueur.fr/sekiro-no-defeat-devoile-son-trailer-et-sa-date-6-janvier-sur-crunchyroll/",
+   "stat": {
+    "value": "8",
+    "label": "épisodes, diffusés chaque semaine"
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Premier League",
+   "title": "Everton et Manchester City se neutralisent",
+   "body": "Mardi soir en Premier League, Everton et Manchester City ont fait 0-0. Dans l'autre affiche, Tottenham et Brighton ont fait 1-1.",
+   "why": "Aucun club français n'était en action en Ligue 1 mardi.",
+   "source": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/2026-12-29",
+   "stat": {
+    "value": "0-0",
+    "label": "Everton - Manchester City"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (données Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Football · Portugal",
+   "title": "Benfica bat Sporting dans le choc",
+   "body": "Benfica s'impose 3-1 face au Sporting en championnat portugais, avec des buts de Pavlidis et Prestianni et un contre son camp de Gonçalo Inácio.",
+   "why": "Zalazar avait ouvert le score pour le Sporting dès la 5e minute.",
+   "source": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/2026-12-29",
+   "stat": {
+    "value": "3-1",
+    "label": "Benfica - Sporting"
+   },
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/madrid_spain/24382831-1-eng-GB/Madrid_Spain.jpg",
+    "credit": "ESA (Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Cinéma · Sorties",
+   "title": "Avis de tempête et Nanni Moretti en salles",
+   "body": "Ce mercredi sortent Avis de tempête, avec Christian Clavier, où la Joconde voyage à bord du paquebot France en 1962, et Les Cœurs affamés de Nanni Moretti. Le documentaire You Can See Everything, sur Elizabeth Holmes, est aussi à l'affiche.",
+   "why": "Le documentaire de 2 h 54 est le mieux noté de la semaine par la presse et les spectateurs sur AlloCiné.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000236785.html",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8708/lanight_iss06_E-36913_dem_lrg.jpg",
+    "credit": "NASA / Jesse Allen / domaine public"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "19 h 59",
+     "Dernier quartier de Lune (heure de Paris)"
+    ],
+    [
+     "Ukraine",
+     "Trêve du Nouvel An annoncée du 30 décembre au 1er janvier"
+    ],
+    [
+     "Cinéma",
+     "Sorties du mercredi : Avis de tempête, Les Cœurs affamés"
+    ]
+   ]
+  }
+ ]
+}
