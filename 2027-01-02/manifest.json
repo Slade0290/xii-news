@@ -1,0 +1,98 @@
+{
+ "dateLabel": "Samedi 2 janvier 2027",
+ "carousel": [
+  "post_01.jpg",
+  "post_02.jpg",
+  "post_03.jpg",
+  "post_04.jpg",
+  "post_05.jpg",
+  "post_06.jpg",
+  "post_07.jpg",
+  "post_08.jpg",
+  "post_09.jpg",
+  "post_10.jpg",
+  "post_11.jpg",
+  "post_12.jpg",
+  "post_13.jpg"
+ ],
+ "stories": [
+  "story_01.jpg",
+  "story_02.jpg",
+  "story_03.jpg",
+  "story_04.jpg",
+  "story_05.jpg",
+  "story_06.jpg",
+  "story_07.jpg",
+  "story_08.jpg",
+  "story_09.jpg",
+  "story_10.jpg",
+  "story_11.jpg",
+  "story_12.jpg"
+ ],
+ "caption": "XII NEWS · Samedi 2 janvier 2027\nLe monde en 12 infos ce matin. Swipe 👉\n\n01 · BREAKING : Frappes américaines et israéliennes sur l'Iran\n   Source : Euronews (euronews.com)\n02 · BREAKING : Trêve du Nouvel An : six civils tués\n   Source : Al Jazeera (aljazeera.com)\n03 · GÉOPOLITIQUE : L'UE bannit le GNL russe\n   Source : Euronews (euronews.com)\n04 · GÉOPOLITIQUE : Washington ferme la porte aux voitures chinoises\n   Source : Al Jazeera (aljazeera.com)\n05 · ENTREPRISES : La FAA prend une option sur une start-up d'IA\n   Source : TechCrunch (techcrunch.com)\n06 · IA : Anthropic dit avoir bloqué une cyberattaque\n   Source : Euronews (euronews.com)\n07 · ROBOTIQUE : Les roboticiens se ruent sur les SPAC\n   Source : TechCrunch (techcrunch.com)\n08 · ESPACE : Falcon 9 : lancement reporté à dimanche\n   Source : Spaceflight Now (spaceflightnow.com)\n09 · SCIENCE & SANTÉ : Trois facteurs de risque, 13 ans de démence en plus\n   Source : ScienceDaily (sciencedaily.com)\n10 · JEUX VIDÉO : PS Plus : quatre jeux dès mardi\n   Source : Gameblog (gameblog.fr)\n11 · SPORT : Ligue 1 : Brest-OM ouvre la 15e journée\n   Source : Foot Mercato (footmercato.net)\n12 · CULTURE & CINÉ : Tabloïd, Werwulf et Le Fils idéal en salles\n   Source : AlloCiné (allocine.fr)\n\n🔗 Les liens de toutes les sources sont en commentaire\n📲 Version longue : lien en bio\n🤖 Brief préparé avec l'aide d'une IA, chaque info est sourcée.\n\n#xiinews #actu #revuedepresse #geopolitique #tech #IA #robotique #espace #science #jeuxvideo #sport #cinema",
+ "comments": [
+  "🔗 Sources du jour\n01 · Euronews : https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation\n02 · Al Jazeera : https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia\n03 · Euronews : https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high\n04 · Al Jazeera : https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears\n05 · TechCrunch : https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/\n06 · Euronews : https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft\n07 · TechCrunch : https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/\n08 · Spaceflight Now : https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/\n09 · ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261215075928.htm\n10 · Gameblog : https://www.gameblog.fr/jeu-video/ed/news/ps-plus-jeux-gratuits-janvier-2027-729396\n11 · Foot Mercato : https://www.footmercato.net/live/2027-01-02\n12 · AlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html"
+ ],
+ "sources": [
+  {
+   "title": "Frappes américaines et israéliennes sur l'Iran",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+  },
+  {
+   "title": "Trêve du Nouvel An : six civils tués",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+  },
+  {
+   "title": "L'UE bannit le GNL russe",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+  },
+  {
+   "title": "Washington ferme la porte aux voitures chinoises",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+  },
+  {
+   "title": "La FAA prend une option sur une start-up d'IA",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+  },
+  {
+   "title": "Anthropic dit avoir bloqué une cyberattaque",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+  },
+  {
+   "title": "Les roboticiens se ruent sur les SPAC",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+  },
+  {
+   "title": "Falcon 9 : lancement reporté à dimanche",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+  },
+  {
+   "title": "Trois facteurs de risque, 13 ans de démence en plus",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm"
+  },
+  {
+   "title": "PS Plus : quatre jeux dès mardi",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-jeux-gratuits-janvier-2027-729396"
+  },
+  {
+   "title": "Ligue 1 : Brest-OM ouvre la 15e journée",
+   "source": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/2027-01-02"
+  },
+  {
+   "title": "Tabloïd, Werwulf et Le Fils idéal en salles",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html"
+  }
+ ]
+}
