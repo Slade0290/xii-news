@@ -1,0 +1,247 @@
+{
+ "dateLabel": "Samedi 2 janvier 2027",
+ "slides": [
+  {
+   "cat": "breaking",
+   "kicker": "Iran",
+   "title": "Frappes américaines et israéliennes sur l'Iran",
+   "body": "Les États-Unis et Israël ont lancé samedi à l'aube une vague de frappes sur l'Iran, avec des explosions signalées dans plusieurs villes dont Téhéran. L'armée israélienne parle d'« Opération True Alliance ».",
+   "why": "Tsahal affirme viser le programme nucléaire iranien ; des alertes ont retenti dans tout Israël. Aucun bilan n'est encore publié.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/05/qeshm_island_iran/23301805-2-eng-GB/Qeshm_Island_Iran.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2020) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "breaking",
+   "kicker": "Ukraine",
+   "title": "Trêve du Nouvel An : six civils tués",
+   "body": "L'armée ukrainienne affirme que six civils, dont un enfant, ont été tués malgré la trêve de deux jours. Moscou dit avoir constaté une baisse d'intensité des tirs et accuse Kyiv de violations.",
+   "why": "Un échange de 700 prisonniers a eu lieu jeudi ; une troisième trêve est prévue autour de Noël orthodoxe.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/12/kyiv_ukraine/22370879-3-eng-GB/Kyiv_Ukraine.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "6",
+    "label": "civils tués selon l'armée ukrainienne pendant la trêve"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "Union européenne",
+   "title": "L'UE bannit le GNL russe",
+   "body": "L'interdiction européenne des importations de GNL russe est pleinement entrée en vigueur le 1er janvier. Le gaz par gazoduc sous contrats longs doit disparaître d'ici le 30 septembre 2027.",
+   "why": "Moscou peut vendre son GNL ailleurs, et les factures d'énergie devraient rester élevées, selon Euronews.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2022/07/brussels_belgium/24382245-1-eng-GB/Brussels_Belgium.jpg",
+    "credit": "ESA (Copernicus Sentinel) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "13 %",
+    "label": "part moyenne du GNL russe dans les importations de GNL de l'UE depuis 2023 (S&P)"
+   }
+  },
+  {
+   "cat": "geo",
+   "kicker": "États-Unis - Chine",
+   "title": "Washington ferme la porte aux voitures chinoises",
+   "body": "Donald Trump a signé mercredi le Connected Vehicle Security Act, qui interdit en grande partie la vente aux États-Unis de véhicules venus de Chine et d'autres pays adverses, logiciels et matériels compris.",
+   "why": "Le texte étend des restrictions de l'ère Biden. Pékin dit le rejeter fermement et le juge protectionniste.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/02/beijing/17376874-1-eng-GB/Beijing.jpg",
+    "credit": "ESA (Copernicus Sentinel 2016) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "405-7",
+    "label": "vote de la Chambre des représentants le 17 décembre"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Aviation - IA",
+   "title": "La FAA prend une option sur une start-up d'IA",
+   "body": "L'agence fédérale de l'aviation a obtenu un warrant portant sur jusqu'à 10 % d'Air Space Intelligence, éditeur d'un logiciel d'IA pour le trafic aérien, selon le Wall Street Journal. Coût initial nul.",
+   "why": "La FAA n'est pas obligée de l'exercer. En juin, elle avait confié à ASI un contrat de 12 ans d'environ 875 M$.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2017/10/washington_dc/17222436-1-eng-GB/Washington_DC.jpg",
+    "credit": "ESA (Copernicus Sentinel 2015) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "10 %",
+    "label": "part maximale visée par le warrant"
+   }
+  },
+  {
+   "cat": "biz",
+   "kicker": "Start-up",
+   "title": "Près de 190 nouvelles licornes en 2026",
+   "body": "TechCrunch recense près de 190 start-up américaines passées le cap du milliard de dollars de valorisation en 2026, d'après Crunchbase et PitchBook. Blue Origin figure à plus de 140 Md$.",
+   "why": "La liste mêle IA, robotique, espace et calcul quantique.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2020/05/san_francisco_bay/22014504-1-eng-GB/San_Francisco_Bay.jpg",
+    "credit": "ESA (données Copernicus Sentinel 2019) / CC BY-SA 3.0 IGO"
+   },
+   "stat": {
+    "value": "~190",
+    "label": "nouvelles licornes en 2026 selon TechCrunch"
+   }
+  },
+  {
+   "cat": "ia",
+   "kicker": "Anthropic - Google",
+   "title": "Anthropic dit avoir bloqué une cyberattaque",
+   "body": "Dario Amodei affirme qu'Anthropic a évité d'être compromis par les attaques de la semaine, au lendemain de l'annonce par Google du vol de code de deux modèles d'IA en test fin décembre.",
+   "why": "Google ne voit aucune trace de manipulation des modèles ; on ignore si les deux incidents sont liés.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+   "image": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2020/04/aitken_cooling_2-1.jpeg",
+    "credit": "NASA/Ames/Derek Shaw / domaine public"
+   }
+  },
+  {
+   "cat": "robot",
+   "kicker": "Robotique",
+   "title": "Les roboticiens se ruent sur les SPAC",
+   "body": "Six start-up de robotique (défense, espace, transport) sont entrées en Bourse par fusion avec un SPAC en 2026, un plus haut depuis 2021, selon PitchBook cité par TechCrunch.",
+   "why": "Agility, qui fait des humanoïdes, a débuté au Nasdaq en novembre. La plupart de ces sociétés perdent encore de l'argent.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Valkyrie-robot-4.jpg/1600px-Valkyrie-robot-4.jpg",
+    "credit": "NASA/JSC / domaine public"
+   },
+   "stat": {
+    "value": "6",
+    "label": "robotiques cotées via SPAC en 2026, record depuis 2021"
+   }
+  },
+  {
+   "cat": "space",
+   "kicker": "Falcon 9",
+   "title": "Falcon 9 : lancement reporté à dimanche",
+   "body": "Le tir de satellites de données pour la Space Force, annulé mardi pour cause de météo, est reprogrammé au plus tôt dimanche 3 janvier à 17 h 20 (heure du Pacifique) depuis Vandenberg, soit 2 h 20 lundi à Paris.",
+   "why": "Neuvième vol du réseau Space Data Network Backbone ; le booster B1097 ira pour son 16e vol.",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg/1600px-Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg",
+    "credit": "U.S. Air Force, Tech. Sgt. Jim Araos / domaine public"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Santé",
+   "title": "Trois facteurs de risque, 13 ans de démence en plus",
+   "body": "Sur 12 409 adultes suivis environ 26 ans, ceux sans hypertension, diabète ni tabagisme à l'entrée vivent en moyenne 30,1 ans sans démence, contre 17,5 ans avec les trois.",
+   "why": "Étude d'observation publiée dans Neurology Open Access : une association, pas une preuve de causalité.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Pipettes_5_23_23_JED.jpg",
+    "credit": "USGS / domaine public"
+   },
+   "stat": {
+    "value": "~13 ans",
+    "label": "sans démence en plus sans les trois facteurs"
+   }
+  },
+  {
+   "cat": "science",
+   "kicker": "Physique",
+   "title": "ATLAS repère un excédent de collisions inattendu",
+   "body": "Une analyse de la collaboration ATLAS au LHC décèle un surplus de collisions à particules réparties uniformément, piste possible vers des « instantons » de la chromodynamique quantique.",
+   "why": "C'est un préprint non relu par des pairs, et le résultat reste à confirmer.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flags_onu_geneva2.jpg",
+    "credit": "Yann Forget / CC BY-SA 2.0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "PlayStation",
+   "title": "PS Plus : quatre jeux dès mardi",
+   "body": "Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals et Tails of Iron 2 rejoignent le catalogue PS Plus le mardi 5 janvier vers 11 h.",
+   "why": "Dragon Ball Xenoverse 2, Tony Hawk's Pro Skater 3+4 et Amnesia Bunker quittent le service.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/ps-plus-jeux-gratuits-janvier-2027-729396",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1600px-Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "credit": "Howardcorn33 / CC0 via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "games",
+   "kicker": "Sorties",
+   "title": "Janvier 2027 : Nioh 3 et Until Dawn 2 le 28",
+   "body": "Le 28 janvier arrivent Until Dawn 2 sur PS5, Nioh 3 sur Xbox Series, Metroid Ravenous sur Switch 2, Tropico 7 et Witchbrook. Danganronpa 2x2 sort le 14.",
+   "why": "Fable est daté au 23 février 2027, selon Gameblog.",
+   "source": "Gameblog",
+   "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-janvier-2027-729249",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1600px-Xbox-console.jpg",
+    "credit": "Evan-Amos / domaine public via Wikimedia Commons"
+   }
+  },
+  {
+   "cat": "sport",
+   "kicker": "Ligue 1",
+   "title": "Ligue 1 : Brest-OM ouvre la 15e journée",
+   "body": "La 15e journée se joue ce samedi : Brest-Marseille à 17 h, puis Monaco-Nice, Troyes-Rennes, Toulouse-Angers et Lorient-Auxerre à 21 h.",
+   "why": "Les horaires sont ceux affichés par Foot Mercato ; aucun score n'est encore disponible.",
+   "source": "Foot Mercato",
+   "url": "https://www.footmercato.net/live/2027-01-02",
+   "image": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/11/from_ushant_to_brest_in_big/26970721-1-eng-GB/From_Ushant_to_Brest_in_big.png",
+    "credit": "ESA/NASA–T. Pesquet / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "culture",
+   "kicker": "Sorties ciné",
+   "title": "Tabloïd, Werwulf et Le Fils idéal en salles",
+   "body": "Mercredi 6 janvier sortent Tabloïd de Danny Boyle (Guy Pearce en Rupert Murdoch), Werwulf de Robert Eggers (interdit aux moins de 16 ans) et Le Fils idéal de Hirokazu Kore-eda.",
+   "why": "Le Fils idéal suit un couple à qui l'on propose un robot identique à leur fils disparu.",
+   "source": "AlloCiné",
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html",
+   "image": {
+    "url": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/03/london_uk/15317014-2-eng-GB/London_UK.jpg",
+    "credit": "ESA (données Copernicus 2015) / CC BY-SA 3.0 IGO"
+   }
+  },
+  {
+   "cat": "watch",
+   "kicker": "À surveiller aujourd'hui",
+   "title": "Dans la journée",
+   "list": [
+    [
+     "Toute la journée",
+     "Frappes sur l'Iran : bilan et réactions"
+    ],
+    [
+     "17 h",
+     "Brest-Marseille, Ligue 1"
+    ],
+    [
+     "21 h",
+     "Monaco-Nice, Troyes-Rennes, Toulouse-Angers, Lorient-Auxerre"
+    ]
+   ]
+  }
+ ]
+}
